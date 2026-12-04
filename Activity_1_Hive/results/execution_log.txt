@@ -1,0 +1,13 @@
+engine: DuckDB 1.1.3 (HiveQL translation)
+mode: SIMULATED
+D6    ok       0.000 ms  CREATE EXTERNAL TABLE sales_data
+D7    ok       0.000 ms  CREATE EXTERNAL TABLE customers_dim
+Q1    ok       4.442 ms  Total revenue per product category
+Q2    ok       1.121 ms  Monthly revenue trend across 2025
+Q3    ok       0.800 ms  Top 10 products by revenue
+Q4    ok       0.851 ms  Revenue by region
+Q5    ok       0.568 ms  Average order value per payment method
+Q6    ok       0.679 ms  Loyal customers (>= 8 orders in the year)
+Q7    ok       0.405 ms  Hive INSERT OVERWRITE DIRECTORY - revenue per channel (delimited text) (INSERT OVERWRITE DIRECTORY)
+Q8    ok       1.473 ms  Star-schema JOIN - revenue per customer segment
+Q9    ok       1.603 ms  Window function - rank categories inside every region

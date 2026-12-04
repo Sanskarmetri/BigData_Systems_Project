@@ -1,0 +1,3 @@
+window_id: 13605
+source: tty:/dev/ttys003
+note: auto-detected Terminal window 13605 via /dev/ttys003

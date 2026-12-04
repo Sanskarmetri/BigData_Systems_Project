@@ -1,0 +1,108 @@
+{
+  "activity_number": 3,
+  "activity": "Apache Flink - Real-Time Patient Vitals Monitoring",
+  "technology": "Apache Flink DataStream semantics (in-process simulation)",
+  "mode": "SIMULATED",
+  "mode_class": "SIMULATED",
+  "engine": "Apache Flink DataStream API (in-process simulation)",
+  "mode_detail": "Flink DataStream semantics (keyBy -> event-time tumbling windows -> watermark firing -> keyed stateful alert function) emulated in-process in Python. No Flink cluster involved.",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "run_id": "20261202_122014_32320",
+  "started_at": "2026-12-02T12:20:21+05:30",
+  "finished_at": "2026-12-02T12:20:22+05:30",
+  "duration_sec": 0.199,
+  "run_dir": "evidence/execution_runs/20261202_122014_32320/Activity_3_Flink",
+  "terminal_window": {
+    "id": null,
+    "source": "no-tty",
+    "note": "runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)"
+  },
+  "metrics": {
+    "events_processed": 12000,
+    "patients": 10,
+    "windows": 1000,
+    "alerts": 179,
+    "episodes": 8,
+    "alert_counts": {
+      "tachypnea": 46,
+      "tachycardia": 45,
+      "hypoxia": 31,
+      "hypotension": 31,
+      "bradycardia": 26
+    }
+  },
+  "checks": [
+    {
+      "name": "Mode is clearly labelled",
+      "expected": "SIMULATED",
+      "actual": "SIMULATED",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Patient stream records generated",
+      "expected": 12000,
+      "actual": 12000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Events processed",
+      "expected": 12000,
+      "actual": 12000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Patients monitored",
+      "expected": 10,
+      "actual": 10,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Event-time windows fired",
+      "expected": 1000,
+      "actual": 1000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Windows left pending",
+      "expected": 0,
+      "actual": 0,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Alerts raised",
+      "expected": 179,
+      "actual": 179,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Clinical episodes merged",
+      "expected": 8,
+      "actual": 8,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "check_summary": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "output_files": [
+    "Activity_3_Flink/results/flink_results.json",
+    "Activity_3_Flink/results/window_stats.csv",
+    "Activity_3_Flink/results/alerts.json",
+    "Activity_3_Flink/results/alerts.csv",
+    "Activity_3_Flink/results/patient_stream.jsonl"
+  ],
+  "screenshots": [],
+  "screenshot_note": "runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)",
+  "error": null
+}

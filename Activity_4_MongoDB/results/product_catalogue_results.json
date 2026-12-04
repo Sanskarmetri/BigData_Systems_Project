@@ -1,0 +1,342 @@
+{
+  "activity": "Activity 4 - MongoDB E-Commerce Product Catalogue",
+  "mode": "REAL_MONGODB",
+  "mode_detail": "Live MongoDB server at mongodb://localhost:27017",
+  "engine": "MongoDB 7.0.45",
+  "uri": "mongodb://localhost:27017",
+  "database": "ecommerce_db",
+  "collection": "products",
+  "generated_at": "2026-12-02T06:50:22+00:00",
+  "operations": {
+    "create": {
+      "inserted": 300,
+      "validation_rejected": 0,
+      "batches": 3,
+      "insert_ms": 12.8,
+      "intentional_bad_document_errors": [
+        "missing:brand",
+        "missing:added_on",
+        "sku:must match SKU-####",
+        "category:unknown",
+        "status:unknown",
+        "warehouse:unknown",
+        "stock:must be numeric",
+        "price:must be positive",
+        "rating:must be in [0,5]",
+        "tags:must be a list of strings"
+      ]
+    },
+    "read": {
+      "filtered_electronics": [
+        {
+          "sku": "SKU-0197",
+          "name": "Cedar 4K Webcam",
+          "price": 24808.92,
+          "stock": 21
+        },
+        {
+          "sku": "SKU-0060",
+          "name": "Cedar Smart Watch",
+          "price": 21890.27,
+          "stock": 244
+        },
+        {
+          "sku": "SKU-0086",
+          "name": "Vertex Smart Watch",
+          "price": 21880.61,
+          "stock": 20
+        },
+        {
+          "sku": "SKU-0145",
+          "name": "Orbit Gaming Mouse",
+          "price": 21851.03,
+          "stock": 9
+        },
+        {
+          "sku": "SKU-0079",
+          "name": "Vertex USB-C Hub",
+          "price": 21392.29,
+          "stock": 126
+        }
+      ],
+      "top_rated_active": [
+        {
+          "sku": "SKU-0129",
+          "name": "Solstice Portable SSD",
+          "rating": 5.0,
+          "reviews": 829
+        },
+        {
+          "sku": "SKU-0166",
+          "name": "Solstice Mechanical Keyboard",
+          "rating": 5.0,
+          "reviews": 645
+        },
+        {
+          "sku": "SKU-0194",
+          "name": "Nimbus Dumbbell Set",
+          "rating": 5.0,
+          "reviews": 638
+        },
+        {
+          "sku": "SKU-0151",
+          "name": "Cedar Deep Learning",
+          "rating": 5.0,
+          "reviews": 153
+        },
+        {
+          "sku": "SKU-0288",
+          "name": "Cedar Jump Rope",
+          "rating": 4.9,
+          "reviews": 1054
+        }
+      ],
+      "distinct_brands": [
+        "Aurora",
+        "Cedar",
+        "Nimbus",
+        "Orbit",
+        "Solstice",
+        "Vertex"
+      ],
+      "active_products": 254,
+      "documents_read": 10
+    },
+    "update": {
+      "update_many_modified": 15,
+      "update_one_modified": 1,
+      "upserted_id": "6b0fbfae8033cd4611cc0338"
+    },
+    "delete": {
+      "delete_one": 0,
+      "delete_many": 0
+    },
+    "indexes": {
+      "created": [
+        "sku_unique",
+        "category_price",
+        "brand",
+        "status"
+      ],
+      "total_including_id": 5
+    }
+  },
+  "aggregations": {
+    "avg_price_and_reviews_by_category": {
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$category",
+            "products": {
+              "$sum": 1
+            },
+            "avg_price": {
+              "$avg": "$price"
+            },
+            "total_reviews": {
+              "$sum": "$reviews"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "avg_price": -1
+          }
+        }
+      ],
+      "rows": [
+        {
+          "_id": "Fashion",
+          "products": 41,
+          "avg_price": 13859.216829268293,
+          "total_reviews": 22076
+        },
+        {
+          "_id": "Books",
+          "products": 40,
+          "avg_price": 13624.076250000002,
+          "total_reviews": 23084
+        },
+        {
+          "_id": "Electronics",
+          "products": 60,
+          "avg_price": 12616.768166666667,
+          "total_reviews": 38655
+        },
+        {
+          "_id": "Beauty",
+          "products": 54,
+          "avg_price": 12436.524074074076,
+          "total_reviews": 35207
+        },
+        {
+          "_id": "Sports",
+          "products": 56,
+          "avg_price": 11808.848214285714,
+          "total_reviews": 35440
+        },
+        {
+          "_id": "Home & Kitchen",
+          "products": 50,
+          "avg_price": 11764.9272,
+          "total_reviews": 27929
+        }
+      ]
+    },
+    "inventory_by_brand": {
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$brand",
+            "products": {
+              "$sum": 1
+            },
+            "stock": {
+              "$sum": "$stock"
+            },
+            "avg_rating": {
+              "$avg": "$rating"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "stock": -1
+          }
+        }
+      ],
+      "rows": [
+        {
+          "_id": "Orbit",
+          "products": 57,
+          "stock": 8344,
+          "avg_rating": 3.8438596491228068
+        },
+        {
+          "_id": "Nimbus",
+          "products": 59,
+          "stock": 6890,
+          "avg_rating": 3.852542372881356
+        },
+        {
+          "_id": "Cedar",
+          "products": 49,
+          "stock": 6617,
+          "avg_rating": 3.9224489795918367
+        },
+        {
+          "_id": "Solstice",
+          "products": 50,
+          "stock": 6287,
+          "avg_rating": 3.98
+        },
+        {
+          "_id": "Vertex",
+          "products": 47,
+          "stock": 5594,
+          "avg_rating": 3.8808510638297875
+        },
+        {
+          "_id": "Aurora",
+          "products": 39,
+          "stock": 5249,
+          "avg_rating": 3.958974358974359
+        }
+      ]
+    },
+    "warehouse_distribution": {
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$warehouse",
+            "products": {
+              "$sum": 1
+            },
+            "avg_price": {
+              "$avg": "$price"
+            }
+          }
+        },
+        {
+          "$sort": {
+            "products": -1
+          }
+        }
+      ],
+      "rows": [
+        {
+          "_id": "MUM-WH3",
+          "products": 78,
+          "avg_price": 12411.91
+        },
+        {
+          "_id": "HYD-WH4",
+          "products": 78,
+          "avg_price": 11487.22076923077
+        },
+        {
+          "_id": "BLR-WH1",
+          "products": 77,
+          "avg_price": 13697.390779220781
+        },
+        {
+          "_id": "DEL-WH2",
+          "products": 68,
+          "avg_price": 12830.586764705882
+        }
+      ]
+    },
+    "products_by_price_band": {
+      "pipeline": [
+        {
+          "$bucket": {
+            "groupBy": "$price",
+            "boundaries": [
+              0,
+              1000,
+              5000,
+              10000,
+              25000,
+              1000000
+            ],
+            "default": "other",
+            "output": {
+              "products": {
+                "$sum": 1
+              },
+              "avg_rating": {
+                "$avg": "$rating"
+              }
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "_id": 0,
+          "products": 14,
+          "avg_rating": 3.8214285714285716
+        },
+        {
+          "_id": 1000,
+          "products": 38,
+          "avg_rating": 4.102631578947369
+        },
+        {
+          "_id": 5000,
+          "products": 61,
+          "avg_rating": 3.734426229508197
+        },
+        {
+          "_id": 10000,
+          "products": 188,
+          "avg_rating": 3.921276595744681
+        }
+      ]
+    }
+  },
+  "timings": {
+    "workload_ms": 45.5
+  },
+  "headline": "300 products inserted, 16 updated, 0 deleted, 4 aggregation pipelines"
+}

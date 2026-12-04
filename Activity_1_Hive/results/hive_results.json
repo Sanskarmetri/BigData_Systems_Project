@@ -1,0 +1,804 @@
+{
+  "activity": "Activity 1 - Hive Sales Analysis",
+  "mode": "SIMULATED",
+  "mode_detail": "HiveQL parsed and executed locally with the embedded DuckDB SQL engine (no Hadoop/Hive cluster involved). Same .hql file runs unchanged on a real HiveServer2 via --real.",
+  "engine": "DuckDB 1.1.3 (HiveQL translation)",
+  "generated_at": "2026-12-02T12:32:38",
+  "source_file": "Activity_1_Hive/queries/sales_analysis.hql",
+  "dataset": {
+    "sales_data": {
+      "path": "Activity_1_Hive/data/sales_data.csv",
+      "rows": 6000
+    },
+    "customers_dim": {
+      "path": "Activity_1_Hive/data/customers_dim.csv",
+      "rows": 450
+    }
+  },
+  "totals": {
+    "statements": 16,
+    "ddl_tables": 2,
+    "queries_executed": 9,
+    "queries_failed": 0,
+    "result_rows": 90
+  },
+  "queries": [
+    {
+      "id": "D6",
+      "title": "CREATE EXTERNAL TABLE sales_data",
+      "kind": "ddl",
+      "sql": "CREATE EXTERNAL TABLE IF NOT EXISTS sales_db.sales_data (\n    order_id        INT,\n    order_date      STRING,\n    customer_id     STRING,\n    region          STRING,\n    country         STRING,\n    category        STRING,\n    product         STRING,\n    units           INT,\n    unit_price      DOUBLE,\n    total_amount    DOUBLE,\n    payment_method  STRING,\n    channel         STRING\n)\nROW FORMAT DELIMITED\nFIELDS TERMINATED BY ','\nSTORED AS TEXTFILE\nLOCATION 'file:///user/hive/warehouse/sales_db.db/sales_data'\nTBLPROPERTIES (\"skip.header.line.count\"=\"1\")",
+      "duckdb_sql": "-- external table -> read_csv_auto('sales_data.csv', header=true)",
+      "status": "ok",
+      "execution_time_ms": 0.0,
+      "row_count": 0,
+      "columns": [
+        "order_id",
+        "order_date",
+        "customer_id",
+        "region",
+        "country",
+        "category",
+        "product",
+        "units",
+        "unit_price",
+        "total_amount",
+        "payment_method",
+        "channel"
+      ],
+      "rows": [],
+      "output_file": null
+    },
+    {
+      "id": "D7",
+      "title": "CREATE EXTERNAL TABLE customers_dim",
+      "kind": "ddl",
+      "sql": "CREATE EXTERNAL TABLE IF NOT EXISTS sales_db.customers_dim (\n    customer_id     STRING,\n    customer_name   STRING,\n    region          STRING,\n    segment         STRING,\n    signup_date     STRING\n)\nROW FORMAT DELIMITED\nFIELDS TERMINATED BY ','\nSTORED AS TEXTFILE\nLOCATION 'file:///user/hive/warehouse/sales_db.db/customers_dim'\nTBLPROPERTIES (\"skip.header.line.count\"=\"1\")",
+      "duckdb_sql": "-- external table -> read_csv_auto('customers_dim.csv', header=true)",
+      "status": "ok",
+      "execution_time_ms": 0.0,
+      "row_count": 0,
+      "columns": [
+        "customer_id",
+        "customer_name",
+        "region",
+        "segment",
+        "signup_date"
+      ],
+      "rows": [],
+      "output_file": null
+    },
+    {
+      "id": "Q1",
+      "title": "Total revenue per product category",
+      "kind": "query",
+      "sql": "SELECT category,\n       ROUND(SUM(total_amount), 2) AS revenue,\n       COUNT(DISTINCT order_id)    AS orders,\n       SUM(units)                  AS units_sold\nFROM sales_db.sales_data\nGROUP BY category\nORDER BY revenue DESC",
+      "duckdb_sql": "SELECT category,\n       ROUND(SUM(total_amount), 2) AS revenue,\n       COUNT(DISTINCT order_id)    AS orders,\n       SUM(units)                  AS units_sold\nFROM sales_data\nGROUP BY category\nORDER BY revenue DESC",
+      "status": "ok",
+      "execution_time_ms": 4.442,
+      "row_count": 6,
+      "columns": [
+        "category",
+        "revenue",
+        "orders",
+        "units_sold"
+      ],
+      "rows": [
+        [
+          "Electronics",
+          2041205.63,
+          1648,
+          4500
+        ],
+        [
+          "Furniture",
+          666020.5,
+          906,
+          2516
+        ],
+        [
+          "Apparel",
+          217336.55,
+          936,
+          2662
+        ],
+        [
+          "Office Supplies",
+          189636.76,
+          1463,
+          4043
+        ],
+        [
+          "Sports",
+          120527.1,
+          470,
+          1389
+        ],
+        [
+          "Grocery",
+          26845.9,
+          577,
+          1593
+        ]
+      ],
+      "output_file": "results/Q1_total_revenue_per_product_category.csv"
+    },
+    {
+      "id": "Q2",
+      "title": "Monthly revenue trend across 2025",
+      "kind": "query",
+      "sql": "SELECT SUBSTR(CAST(order_date AS STRING), 1, 7) AS month,\n       COUNT(*)                                 AS orders,\n       ROUND(SUM(total_amount), 2)              AS revenue\nFROM sales_db.sales_data\nGROUP BY SUBSTR(CAST(order_date AS STRING), 1, 7)\nORDER BY month",
+      "duckdb_sql": "SELECT SUBSTR(CAST(order_date AS VARCHAR), 1, 7) AS month,\n       COUNT(*)                                 AS orders,\n       ROUND(SUM(total_amount), 2)              AS revenue\nFROM sales_data\nGROUP BY SUBSTR(CAST(order_date AS VARCHAR), 1, 7)\nORDER BY month",
+      "status": "ok",
+      "execution_time_ms": 1.121,
+      "row_count": 12,
+      "columns": [
+        "month",
+        "orders",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "2025-01",
+          507,
+          292849.79
+        ],
+        [
+          "2025-02",
+          455,
+          244401.5
+        ],
+        [
+          "2025-03",
+          500,
+          286126.33
+        ],
+        [
+          "2025-04",
+          487,
+          259089.65
+        ],
+        [
+          "2025-05",
+          470,
+          265672.26
+        ],
+        [
+          "2025-06",
+          498,
+          249795.62
+        ],
+        [
+          "2025-07",
+          515,
+          305650.08
+        ],
+        [
+          "2025-08",
+          526,
+          298734.55
+        ],
+        [
+          "2025-09",
+          492,
+          266293.84
+        ],
+        [
+          "2025-10",
+          521,
+          289241.24
+        ],
+        [
+          "2025-11",
+          483,
+          223175.93
+        ],
+        [
+          "2025-12",
+          546,
+          280541.65
+        ]
+      ],
+      "output_file": "results/Q2_monthly_revenue_trend_across_2025.csv"
+    },
+    {
+      "id": "Q3",
+      "title": "Top 10 products by revenue",
+      "kind": "query",
+      "sql": "SELECT product,\n       category,\n       SUM(units)                  AS units_sold,\n       ROUND(SUM(total_amount), 2) AS revenue\nFROM sales_db.sales_data\nGROUP BY product, category\nORDER BY revenue DESC\nLIMIT 10",
+      "duckdb_sql": "SELECT product,\n       category,\n       SUM(units)                  AS units_sold,\n       ROUND(SUM(total_amount), 2) AS revenue\nFROM sales_data\nGROUP BY product, category\nORDER BY revenue DESC\nLIMIT 10",
+      "status": "ok",
+      "execution_time_ms": 0.8,
+      "row_count": 10,
+      "columns": [
+        "product",
+        "category",
+        "units_sold",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "Laptop Pro 14",
+          "Electronics",
+          988,
+          1283412.0
+        ],
+        [
+          "4K Monitor",
+          "Electronics",
+          811,
+          347919.0
+        ],
+        [
+          "Standing Desk",
+          "Furniture",
+          548,
+          300852.0
+        ],
+        [
+          "Ergonomic Chair",
+          "Furniture",
+          647,
+          251683.0
+        ],
+        [
+          "Smart Watch",
+          "Electronics",
+          940,
+          234530.0
+        ],
+        [
+          "Mechanical Keyboard",
+          "Electronics",
+          864,
+          103593.6
+        ],
+        [
+          "Rain Jacket",
+          "Apparel",
+          649,
+          90860.0
+        ],
+        [
+          "Toner Cartridge",
+          "Office Supplies",
+          969,
+          87200.31
+        ],
+        [
+          "Bookshelf",
+          "Furniture",
+          636,
+          82044.0
+        ],
+        [
+          "Whiteboard",
+          "Office Supplies",
+          986,
+          73161.2
+        ]
+      ],
+      "output_file": "results/Q3_top_10_products_by_revenue.csv"
+    },
+    {
+      "id": "Q4",
+      "title": "Revenue by region",
+      "kind": "query",
+      "sql": "SELECT region,\n       COUNT(DISTINCT country)     AS countries,\n       COUNT(*)                    AS orders,\n       ROUND(SUM(total_amount), 2) AS revenue\nFROM sales_db.sales_data\nGROUP BY region\nORDER BY revenue DESC",
+      "duckdb_sql": "SELECT region,\n       COUNT(DISTINCT country)     AS countries,\n       COUNT(*)                    AS orders,\n       ROUND(SUM(total_amount), 2) AS revenue\nFROM sales_data\nGROUP BY region\nORDER BY revenue DESC",
+      "status": "ok",
+      "execution_time_ms": 0.851,
+      "row_count": 5,
+      "columns": [
+        "region",
+        "countries",
+        "orders",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "East",
+          3,
+          1260,
+          723347.67
+        ],
+        [
+          "Central",
+          3,
+          1225,
+          689113.42
+        ],
+        [
+          "West",
+          3,
+          1153,
+          642432.49
+        ],
+        [
+          "South",
+          3,
+          1184,
+          605663.97
+        ],
+        [
+          "North",
+          2,
+          1178,
+          601014.89
+        ]
+      ],
+      "output_file": "results/Q4_revenue_by_region.csv"
+    },
+    {
+      "id": "Q5",
+      "title": "Average order value per payment method",
+      "kind": "query",
+      "sql": "SELECT payment_method,\n       COUNT(*)                    AS orders,\n       ROUND(AVG(total_amount), 2) AS avg_order_value,\n       ROUND(MIN(total_amount), 2) AS min_order_value,\n       ROUND(MAX(total_amount), 2) AS max_order_value\nFROM sales_db.sales_data\nGROUP BY payment_method\nORDER BY avg_order_value DESC",
+      "duckdb_sql": "SELECT payment_method,\n       COUNT(*)                    AS orders,\n       ROUND(AVG(total_amount), 2) AS avg_order_value,\n       ROUND(MIN(total_amount), 2) AS min_order_value,\n       ROUND(MAX(total_amount), 2) AS max_order_value\nFROM sales_data\nGROUP BY payment_method\nORDER BY avg_order_value DESC",
+      "status": "ok",
+      "execution_time_ms": 0.568,
+      "row_count": 5,
+      "columns": [
+        "payment_method",
+        "orders",
+        "avg_order_value",
+        "min_order_value",
+        "max_order_value"
+      ],
+      "rows": [
+        [
+          "Bank Transfer",
+          713,
+          613.29,
+          9.8,
+          12990.0
+        ],
+        [
+          "Credit Card",
+          2417,
+          558.36,
+          9.8,
+          12990.0
+        ],
+        [
+          "PayPal",
+          1168,
+          524.68,
+          9.8,
+          12990.0
+        ],
+        [
+          "Debit Card",
+          1346,
+          511.06,
+          9.8,
+          12990.0
+        ],
+        [
+          "Cash on Delivery",
+          356,
+          488.83,
+          9.8,
+          7794.0
+        ]
+      ],
+      "output_file": "results/Q5_average_order_value_per_payment_method.csv"
+    },
+    {
+      "id": "Q6",
+      "title": "Loyal customers (>= 8 orders in the year)",
+      "kind": "query",
+      "sql": "SELECT customer_id,\n       MAX(region)                 AS region,\n       COUNT(*)                    AS orders,\n       ROUND(SUM(total_amount), 2) AS total_spent\nFROM sales_db.sales_data\nGROUP BY customer_id\nHAVING COUNT(*) >= 8\nORDER BY total_spent DESC\nLIMIT 15",
+      "duckdb_sql": "SELECT customer_id,\n       MAX(region)                 AS region,\n       COUNT(*)                    AS orders,\n       ROUND(SUM(total_amount), 2) AS total_spent\nFROM sales_data\nGROUP BY customer_id\nHAVING COUNT(*) >= 8\nORDER BY total_spent DESC\nLIMIT 15",
+      "status": "ok",
+      "execution_time_ms": 0.679,
+      "row_count": 15,
+      "columns": [
+        "customer_id",
+        "region",
+        "orders",
+        "total_spent"
+      ],
+      "rows": [
+        [
+          "C0326",
+          "West",
+          19,
+          35718.04
+        ],
+        [
+          "C0383",
+          "West",
+          18,
+          25512.92
+        ],
+        [
+          "C0166",
+          "West",
+          12,
+          24038.86
+        ],
+        [
+          "C0244",
+          "West",
+          20,
+          22879.06
+        ],
+        [
+          "C0314",
+          "West",
+          21,
+          21969.21
+        ],
+        [
+          "C0238",
+          "West",
+          24,
+          21851.8
+        ],
+        [
+          "C0168",
+          "East",
+          11,
+          21630.15
+        ],
+        [
+          "C0378",
+          "West",
+          19,
+          21401.82
+        ],
+        [
+          "C0439",
+          "West",
+          15,
+          20308.12
+        ],
+        [
+          "C0058",
+          "North",
+          16,
+          19406.59
+        ],
+        [
+          "C0429",
+          "West",
+          12,
+          18757.75
+        ],
+        [
+          "C0323",
+          "West",
+          9,
+          18650.98
+        ],
+        [
+          "C0144",
+          "West",
+          12,
+          18583.2
+        ],
+        [
+          "C0385",
+          "Central",
+          20,
+          18515.74
+        ],
+        [
+          "C0310",
+          "South",
+          19,
+          18266.84
+        ]
+      ],
+      "output_file": "results/Q6_loyal_customers_8_orders_in_the_year.csv"
+    },
+    {
+      "id": "Q7",
+      "title": "Hive INSERT OVERWRITE DIRECTORY - revenue per channel (delimited text) (INSERT OVERWRITE DIRECTORY)",
+      "kind": "insert_overwrite_directory",
+      "sql": "INSERT OVERWRITE DIRECTORY '${hiveconf:output_dir}/revenue_by_channel'\nROW FORMAT DELIMITED FIELDS TERMINATED BY ','\nSELECT channel,\n       COUNT(*)                    AS orders,\n       ROUND(SUM(total_amount), 2) AS revenue\nFROM sales_db.sales_data\nGROUP BY channel\nORDER BY revenue DESC",
+      "duckdb_sql": "SELECT channel,\n       COUNT(*)                    AS orders,\n       ROUND(SUM(total_amount), 2) AS revenue\nFROM sales_data\nGROUP BY channel\nORDER BY revenue DESC",
+      "status": "ok",
+      "execution_time_ms": 0.405,
+      "row_count": 4,
+      "columns": [
+        "channel",
+        "orders",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "Online",
+          3133,
+          1700517.21
+        ],
+        [
+          "Retail Store",
+          1456,
+          831589.58
+        ],
+        [
+          "Marketplace",
+          931,
+          481264.64
+        ],
+        [
+          "Wholesale",
+          480,
+          248201.01
+        ]
+      ],
+      "output_file": "results/revenue_by_channel/000000_0.csv"
+    },
+    {
+      "id": "Q8",
+      "title": "Star-schema JOIN - revenue per customer segment",
+      "kind": "query",
+      "sql": "SELECT c.segment,\n       COUNT(*)                    AS orders,\n       COUNT(DISTINCT s.customer_id) AS customers,\n       ROUND(SUM(s.total_amount), 2) AS revenue\nFROM sales_db.sales_data s\nJOIN sales_db.customers_dim c\n  ON s.customer_id = c.customer_id\nGROUP BY c.segment\nORDER BY revenue DESC",
+      "duckdb_sql": "SELECT c.segment,\n       COUNT(*)                    AS orders,\n       COUNT(DISTINCT s.customer_id) AS customers,\n       ROUND(SUM(s.total_amount), 2) AS revenue\nFROM sales_data s\nJOIN customers_dim c\n  ON s.customer_id = c.customer_id\nGROUP BY c.segment\nORDER BY revenue DESC",
+      "status": "ok",
+      "execution_time_ms": 1.473,
+      "row_count": 3,
+      "columns": [
+        "segment",
+        "orders",
+        "customers",
+        "revenue"
+      ],
+      "rows": [
+        [
+          "Consumer",
+          2094,
+          157,
+          1152741.57
+        ],
+        [
+          "Small Business",
+          1997,
+          149,
+          1058325.21
+        ],
+        [
+          "Corporate",
+          1909,
+          144,
+          1050505.66
+        ]
+      ],
+      "output_file": "results/Q8_star_schema_join_revenue_per_customer_segment.csv"
+    },
+    {
+      "id": "Q9",
+      "title": "Window function - rank categories inside every region",
+      "kind": "query",
+      "sql": "SELECT region,\n       category,\n       ROUND(SUM(total_amount), 2) AS revenue,\n       RANK() OVER (PARTITION BY region\n                    ORDER BY SUM(total_amount) DESC) AS region_rank\nFROM sales_db.sales_data\nGROUP BY region, category\nORDER BY region, region_rank",
+      "duckdb_sql": "SELECT region,\n       category,\n       ROUND(SUM(total_amount), 2) AS revenue,\n       RANK() OVER (PARTITION BY region\n                    ORDER BY SUM(total_amount) DESC) AS region_rank\nFROM sales_data\nGROUP BY region, category\nORDER BY region, region_rank",
+      "status": "ok",
+      "execution_time_ms": 1.603,
+      "row_count": 30,
+      "columns": [
+        "region",
+        "category",
+        "revenue",
+        "region_rank"
+      ],
+      "rows": [
+        [
+          "Central",
+          "Electronics",
+          443306.22,
+          1
+        ],
+        [
+          "Central",
+          "Furniture",
+          142090.3,
+          2
+        ],
+        [
+          "Central",
+          "Apparel",
+          43549.65,
+          3
+        ],
+        [
+          "Central",
+          "Office Supplies",
+          32258.35,
+          4
+        ],
+        [
+          "Central",
+          "Sports",
+          22486.1,
+          5
+        ],
+        [
+          "Central",
+          "Grocery",
+          5422.8,
+          6
+        ],
+        [
+          "East",
+          "Electronics",
+          458652.34,
+          1
+        ],
+        [
+          "East",
+          "Furniture",
+          143840.0,
+          2
+        ],
+        [
+          "East",
+          "Office Supplies",
+          44396.3,
+          3
+        ],
+        [
+          "East",
+          "Apparel",
+          42308.78,
+          4
+        ],
+        [
+          "East",
+          "Sports",
+          28591.55,
+          5
+        ],
+        [
+          "East",
+          "Grocery",
+          5558.7,
+          6
+        ],
+        [
+          "North",
+          "Electronics",
+          362753.58,
+          1
+        ],
+        [
+          "North",
+          "Furniture",
+          125622.4,
+          2
+        ],
+        [
+          "North",
+          "Apparel",
+          42674.52,
+          3
+        ],
+        [
+          "North",
+          "Office Supplies",
+          40083.74,
+          4
+        ],
+        [
+          "North",
+          "Sports",
+          24911.05,
+          5
+        ],
+        [
+          "North",
+          "Grocery",
+          4969.6,
+          6
+        ],
+        [
+          "South",
+          "Electronics",
+          383267.87,
+          1
+        ],
+        [
+          "South",
+          "Furniture",
+          115190.4,
+          2
+        ],
+        [
+          "South",
+          "Apparel",
+          43068.95,
+          3
+        ],
+        [
+          "South",
+          "Office Supplies",
+          35859.75,
+          4
+        ],
+        [
+          "South",
+          "Sports",
+          23228.9,
+          5
+        ],
+        [
+          "South",
+          "Grocery",
+          5048.1,
+          6
+        ],
+        [
+          "West",
+          "Electronics",
+          393225.62,
+          1
+        ],
+        [
+          "West",
+          "Furniture",
+          139277.4,
+          2
+        ],
+        [
+          "West",
+          "Apparel",
+          45734.65,
+          3
+        ],
+        [
+          "West",
+          "Office Supplies",
+          37038.62,
+          4
+        ],
+        [
+          "West",
+          "Sports",
+          21309.5,
+          5
+        ],
+        [
+          "West",
+          "Grocery",
+          5846.7,
+          6
+        ]
+      ],
+      "output_file": "results/Q9_window_function_rank_categories_inside_every_region.csv"
+    }
+  ],
+  "skipped_statements": [
+    {
+      "statement": 1,
+      "type": "SET",
+      "reason": "cluster/session statement - not needed locally"
+    },
+    {
+      "statement": 2,
+      "type": "SET",
+      "reason": "cluster/session statement - not needed locally"
+    },
+    {
+      "statement": 3,
+      "type": "SET",
+      "reason": "cluster/session statement - not needed locally"
+    },
+    {
+      "statement": 4,
+      "type": "CREATE DATABASE",
+      "reason": "logical namespace (simulator uses flat tables)"
+    },
+    {
+      "statement": 5,
+      "type": "USE",
+      "reason": "cluster/session statement - not needed locally"
+    }
+  ],
+  "errors": [],
+  "timings": {
+    "total_queries_ms": 11.942,
+    "slowest_query_ms": 4.442
+  },
+  "headline": "9 HiveQL queries executed on 2 tables"
+}

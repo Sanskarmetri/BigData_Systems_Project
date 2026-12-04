@@ -1,0 +1,3 @@
+window_id: unavailable
+source: no-tty
+note: runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)

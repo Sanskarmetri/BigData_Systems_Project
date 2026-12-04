@@ -1,0 +1,123 @@
+{
+  "activity_number": 2,
+  "activity": "Apache Kafka - Real-Time Traffic Monitoring",
+  "technology": "Apache Kafka (real broker + kafka-python)",
+  "mode": "REAL_KAFKA",
+  "mode_class": "REAL",
+  "engine": "",
+  "mode_detail": "Consumed from live Kafka topic 'traffic_events_run_20261202_122958_32619' at localhost:9092",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "run_id": "20261202_122958_32619",
+  "started_at": "2026-12-02T12:29:58+05:30",
+  "finished_at": "2026-12-02T12:30:08+05:30",
+  "duration_sec": 10.729,
+  "run_dir": "evidence/execution_runs/20261202_122958_32619/Activity_2_Kafka",
+  "terminal_window": {
+    "id": "13733",
+    "source": "tty:/dev/ttys008",
+    "note": "auto-detected Terminal window 13733 via /dev/ttys008"
+  },
+  "metrics": {
+    "events_produced": 2000,
+    "events_consumed": 2000,
+    "windows": 100,
+    "incidents": 34,
+    "segments": 10,
+    "topic": "traffic_events_run_20261202_122958_32619",
+    "broker": "localhost:9092",
+    "avg_speed_kmh": 56.5
+  },
+  "checks": [
+    {
+      "name": "Mode is real Kafka",
+      "expected": "REAL_KAFKA",
+      "actual": "REAL_KAFKA",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Producer mode",
+      "expected": "REAL_KAFKA",
+      "actual": "REAL_KAFKA",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Events published",
+      "expected": 2000,
+      "actual": 2000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Events consumed",
+      "expected": 2000,
+      "actual": 2000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "END sentinel sent",
+      "expected": true,
+      "actual": true,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "60 s tumbling windows",
+      "expected": 100,
+      "actual": 100,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Incidents detected",
+      "expected": 34,
+      "actual": 34,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Road segments covered",
+      "expected": 10,
+      "actual": 10,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Live broker metadata present",
+      "expected": "non-empty broker list",
+      "actual": 1,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Producer/consumer topic match",
+      "expected": "traffic_events_run_20261202_122958_32619",
+      "actual": "traffic_events_run_20261202_122958_32619",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "check_summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "output_files": [
+    "Activity_2_Kafka/results/stream_results.json",
+    "Activity_2_Kafka/results/producer_stats.json",
+    "Activity_2_Kafka/results/window_aggregates.csv",
+    "Activity_2_Kafka/results/segment_stats.csv",
+    "Activity_2_Kafka/results/topic_traffic_events.jsonl"
+  ],
+  "screenshots": [
+    "evidence/execution_runs/20261202_122958_32619/Activity_2_Kafka/screenshots/01_dependencies.png",
+    "evidence/execution_runs/20261202_122958_32619/Activity_2_Kafka/screenshots/02_environment.png",
+    "evidence/execution_runs/20261202_122958_32619/Activity_2_Kafka/screenshots/03_services.png",
+    "evidence/execution_runs/20261202_122958_32619/Activity_2_Kafka/screenshots/04_dataset_preparation.png"
+  ],
+  "screenshot_note": "screenshot capture unavailable on window 13733: could not create image from window",
+  "error": null
+}

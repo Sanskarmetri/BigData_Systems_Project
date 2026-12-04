@@ -1,0 +1,14 @@
+==============================================================================
+BIG DATA SYSTEMS - BATCH EXECUTION SUMMARY
+==============================================================================
+run id   : 20261202_122014_32320
+requested: all
+finished : 2026-12-02T12:20:23+05:30
+
+Activity 1  Hive / HiveQL            COMPLETED  exit=0    0.22s  mode=SIMULATED
+Activity 2  Kafka / Traffic          COMPLETED  exit=0    6.91s  mode=REAL_KAFKA
+Activity 3  Flink / Patients         COMPLETED  exit=0    0.20s  mode=SIMULATED
+Activity 4  MongoDB / Catalogue      COMPLETED  exit=0    1.37s  mode=REAL_MONGODB
+Activity 5  Cloud / Log Analytics    COMPLETED  exit=0    0.32s  mode=SIMULATED
+
+Overall: 5/5 activities completed

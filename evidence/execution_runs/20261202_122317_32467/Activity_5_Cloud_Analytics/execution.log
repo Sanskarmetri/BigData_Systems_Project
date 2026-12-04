@@ -1,0 +1,398 @@
+Run ID     : 20261202_122317_32467
+Evidence   : evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics
+========================================
+BIG DATA SYSTEMS - ACTIVITY 5
+========================================
+Activity  : Cloud Analytics - Server Log Analysis
+Started   : 2026-12-02T12:23:17+05:30
+
+  previous results archived -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/previous_results
+
+[1/8] Checking dependencies
+  OK  Python 3.13.15 (/Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python)
+  OK  required project files are present
+  OK  standard-library activity (no extra package required)
+  OK  screencapture available (screenshots will be attempted)
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/01_dependencies.png
+
+[2/8] Checking environment
+  project root     : /Users/sanskarmetri/Documents/BigData_Systems_Project
+  working directory: /Users/sanskarmetri/Documents/BigData_Systems_Project
+  platform         : macOS-27.2.1-arm64-arm-64bit-Mach-O
+  expected mode    : SIMULATED
+  benchmarks       : {"anomalies": 1, "intermediate_pairs": 105735, "log_lines": 10000}
+  terminal window  : 13605 (tty:/dev/ttys003)
+  free disk        : 236,859 MB
+  OK  evidence directory is writable
+  OK  DEMO_WID is optional (current value: unset)
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/02_environment.png
+
+[3/8] Starting required services
+  no external service required - local multiprocessing MapReduce
+  (clearly labelled SIMULATED; no Hadoop/YARN/Spark cluster is claimed)
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/03_services.png
+
+[4/8] Generating server logs
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python Activity_5_Cloud_Analytics/generate_logs.py --lines 10000
+[generate_logs] 10000 log lines -> web_access_logs.log + web_access_logs.csv
+  -> exit 0 in 0.14s
+  prepared 10000 server log lines
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/04_dataset_preparation.png
+
+[5/8] Executing MapReduce analytics
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python Activity_5_Cloud_Analytics/log_processor.py
+[log_processor] read=10000 parsed=10000 malformed=0
+[log_processor] wrote data/parsed_logs.csv
+  -> exit 0 in 0.08s
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python Activity_5_Cloud_Analytics/analytics.py --mappers 4
+==============================================================================
+Activity 5 - Cloud log analytics
+MODE: SIMULATED (MapReduce emulation)
+==============================================================================
+  input    : 10000 parsed log records from parsed_logs.csv
+  map      : 4 workers -> 105735 intermediate pairs in 31.36 ms
+  reduce   : {'url': 20, 'url_bytes': 20, 'status': 9, 'status_class': 4, 'ip': 119, 'hour': 168, 'hour_bytes': 168, 'ua_family': 8, 'asset': 4, 'method': 2, 'bot_ip': 119, 'error_ip': 119, 'error_status': 6, 'hour_errors': 161} key spaces in 5.68 ms
+  KPIs     : requests=10000 bytes=1.508GB errors=9.95% unique_ips=119
+  anomalies: 1 suspicious IPs flagged
+  report   : Activity_5_Cloud_Analytics/results/analytics_results.json
+  -> exit 0 in 0.10s
+
+========================================================================================================================
+COMPLETE TABULAR RESULTS - ACTIVITY 5 (no rows omitted)
+========================================================================================================================
+
+STATUS DISTRIBUTION
++--------+--------+--------+
+| status | count  | pct    |
++--------+--------+--------+
+| 200    | 7611   | 76.11  |
+| 304    | 808    | 8.08   |
+| 301    | 586    | 5.86   |
+| 404    | 576    | 5.76   |
+| 401    | 126    | 1.26   |
+| 403    | 109    | 1.09   |
+| 500    | 90     | 0.9    |
+| 503    | 84     | 0.84   |
+| 502    | 10     | 0.1    |
++--------+--------+--------+
+Complete result: 9 row(s) - every row shown
+
+STATUS CLASSES
++--------+--------+--------+
+| class  | count  | pct    |
++--------+--------+--------+
+| 2xx    | 7611   | 76.11  |
+| 3xx    | 1394   | 13.94  |
+| 4xx    | 811    | 8.11   |
+| 5xx    | 184    | 1.84   |
++--------+--------+--------+
+Complete result: 4 row(s) - every row shown
+
+HOURLY TRAFFIC
++-----+---------------+----------+----------+--------+
+|   # | hour          | requests | bytes    | errors |
++-----+---------------+----------+----------+--------+
+|   1 | 2026-09-24T00 | 87       | 11624690 | 10     |
+|   2 | 2026-09-24T01 | 62       | 7964718  | 4      |
+|   3 | 2026-09-24T02 | 57       | 11390833 | 4      |
+|   4 | 2026-09-24T03 | 33       | 5250679  | 4      |
+|   5 | 2026-09-24T04 | 33       | 5643256  | 4      |
+|   6 | 2026-09-24T05 | 19       | 2653281  | 0      |
+|   7 | 2026-09-24T06 | 27       | 3686079  | 4      |
+|   8 | 2026-09-24T07 | 19       | 4787395  | 0      |
+|   9 | 2026-09-24T08 | 20       | 826131   | 0      |
+|  10 | 2026-09-24T09 | 10       | 823517   | 0      |
+|  11 | 2026-09-24T10 | 24       | 3473156  | 5      |
+|  12 | 2026-09-24T11 | 39       | 5060035  | 4      |
+|  13 | 2026-09-24T12 | 66       | 5685687  | 6      |
+|  14 | 2026-09-24T13 | 59       | 6823820  | 6      |
+|  15 | 2026-09-24T14 | 75       | 10958850 | 10     |
+|  16 | 2026-09-24T15 | 68       | 11710911 | 7      |
+|  17 | 2026-09-24T16 | 67       | 7721879  | 12     |
+|  18 | 2026-09-24T17 | 92       | 14186565 | 9      |
+|  19 | 2026-09-24T18 | 85       | 12548367 | 10     |
+|  20 | 2026-09-24T19 | 88       | 11977644 | 6      |
+|  21 | 2026-09-24T20 | 95       | 13723795 | 9      |
+|  22 | 2026-09-24T21 | 83       | 14307203 | 11     |
+|  23 | 2026-09-24T22 | 106      | 16486038 | 7      |
+|  24 | 2026-09-24T23 | 67       | 13304423 | 2      |
+|  25 | 2026-09-25T00 | 73       | 10549754 | 4      |
+|  26 | 2026-09-25T01 | 57       | 10343730 | 5      |
+|  27 | 2026-09-25T02 | 47       | 6371580  | 5      |
+|  28 | 2026-09-25T03 | 40       | 4958787  | 5      |
+|  29 | 2026-09-25T04 | 27       | 4407282  | 5      |
+|  30 | 2026-09-25T05 | 21       | 5449266  | 4      |
+|  31 | 2026-09-25T06 | 22       | 2708244  | 1      |
+|  32 | 2026-09-25T07 | 10       | 2187044  | 1      |
+|  33 | 2026-09-25T08 | 26       | 3898860  | 5      |
+|  34 | 2026-09-25T09 | 14       | 2909922  | 0      |
+|  35 | 2026-09-25T10 | 18       | 1551630  | 1      |
+|  36 | 2026-09-25T11 | 53       | 10053823 | 5      |
+|  37 | 2026-09-25T12 | 43       | 4996098  | 3      |
+|  38 | 2026-09-25T13 | 51       | 5532838  | 7      |
+|  39 | 2026-09-25T14 | 81       | 13045671 | 6      |
+|  40 | 2026-09-25T15 | 81       | 14042535 | 7      |
+|  41 | 2026-09-25T16 | 76       | 15973405 | 9      |
+|  42 | 2026-09-25T17 | 116      | 18906066 | 10     |
+|  43 | 2026-09-25T18 | 97       | 12563432 | 5      |
+|  44 | 2026-09-25T19 | 104      | 13857925 | 10     |
+|  45 | 2026-09-25T20 | 106      | 16333172 | 10     |
+|  46 | 2026-09-25T21 | 99       | 13338997 | 13     |
+|  47 | 2026-09-25T22 | 81       | 9980861  | 8      |
+|  48 | 2026-09-25T23 | 95       | 16223796 | 11     |
+|  49 | 2026-09-26T00 | 70       | 9590816  | 7      |
+|  50 | 2026-09-26T01 | 77       | 9425627  | 7      |
++-----+---------------+----------+----------+--------+
+
++-----+---------------+----------+----------+--------+
+|   # | hour          | requests | bytes    | errors |
++-----+---------------+----------+----------+--------+
+|  51 | 2026-09-26T02 | 51       | 7227682  | 5      |
+|  52 | 2026-09-26T03 | 46       | 3995746  | 30     |
+|  53 | 2026-09-26T04 | 28       | 2351961  | 5      |
+|  54 | 2026-09-26T05 | 12       | 1661958  | 1      |
+|  55 | 2026-09-26T06 | 16       | 2210048  | 1      |
+|  56 | 2026-09-26T07 | 11       | 1358027  | 1      |
+|  57 | 2026-09-26T08 | 14       | 533274   | 0      |
+|  58 | 2026-09-26T09 | 20       | 4385007  | 2      |
+|  59 | 2026-09-26T10 | 26       | 6752651  | 2      |
+|  60 | 2026-09-26T11 | 36       | 4451126  | 1      |
+|  61 | 2026-09-26T12 | 51       | 9957242  | 6      |
+|  62 | 2026-09-26T13 | 59       | 6598820  | 5      |
+|  63 | 2026-09-26T14 | 68       | 9814873  | 6      |
+|  64 | 2026-09-26T15 | 109      | 20327717 | 11     |
+|  65 | 2026-09-26T16 | 89       | 15640193 | 7      |
+|  66 | 2026-09-26T17 | 84       | 18560980 | 7      |
+|  67 | 2026-09-26T18 | 100      | 14484817 | 10     |
+|  68 | 2026-09-26T19 | 97       | 13366273 | 10     |
+|  69 | 2026-09-26T20 | 118      | 18204148 | 9      |
+|  70 | 2026-09-26T21 | 91       | 18460210 | 13     |
+|  71 | 2026-09-26T22 | 79       | 9505467  | 5      |
+|  72 | 2026-09-26T23 | 84       | 11393819 | 6      |
+|  73 | 2026-09-27T00 | 75       | 9560894  | 12     |
+|  74 | 2026-09-27T01 | 55       | 9550269  | 4      |
+|  75 | 2026-09-27T02 | 49       | 5280083  | 4      |
+|  76 | 2026-09-27T03 | 50       | 9137302  | 10     |
+|  77 | 2026-09-27T04 | 28       | 2016193  | 3      |
+|  78 | 2026-09-27T05 | 22       | 1744508  | 1      |
+|  79 | 2026-09-27T06 | 18       | 737652   | 1      |
+|  80 | 2026-09-27T07 | 17       | 2300435  | 1      |
+|  81 | 2026-09-27T08 | 20       | 4158854  | 2      |
+|  82 | 2026-09-27T09 | 26       | 5043418  | 4      |
+|  83 | 2026-09-27T10 | 35       | 6189608  | 3      |
+|  84 | 2026-09-27T11 | 38       | 4341975  | 2      |
+|  85 | 2026-09-27T12 | 48       | 6038349  | 4      |
+|  86 | 2026-09-27T13 | 63       | 9698249  | 6      |
+|  87 | 2026-09-27T14 | 75       | 10300399 | 5      |
+|  88 | 2026-09-27T15 | 87       | 11854655 | 8      |
+|  89 | 2026-09-27T16 | 83       | 13671299 | 11     |
+|  90 | 2026-09-27T17 | 102      | 18261260 | 7      |
+|  91 | 2026-09-27T18 | 91       | 13628933 | 12     |
+|  92 | 2026-09-27T19 | 104      | 14505564 | 8      |
+|  93 | 2026-09-27T20 | 107      | 14718443 | 7      |
+|  94 | 2026-09-27T21 | 97       | 14797021 | 7      |
+|  95 | 2026-09-27T22 | 81       | 14606849 | 7      |
+|  96 | 2026-09-27T23 | 87       | 12029164 | 5      |
+|  97 | 2026-09-28T00 | 63       | 11260563 | 9      |
+|  98 | 2026-09-28T01 | 59       | 8542021  | 6      |
+|  99 | 2026-09-28T02 | 51       | 11149221 | 2      |
+| 100 | 2026-09-28T03 | 44       | 6248263  | 6      |
++-----+---------------+----------+----------+--------+
+
++-----+---------------+----------+----------+--------+
+|   # | hour          | requests | bytes    | errors |
++-----+---------------+----------+----------+--------+
+| 101 | 2026-09-28T04 | 32       | 4530639  | 5      |
+| 102 | 2026-09-28T05 | 24       | 4698542  | 3      |
+| 103 | 2026-09-28T06 | 14       | 3946248  | 1      |
+| 104 | 2026-09-28T07 | 19       | 1727867  | 2      |
+| 105 | 2026-09-28T08 | 16       | 2524882  | 2      |
+| 106 | 2026-09-28T09 | 18       | 4196043  | 3      |
+| 107 | 2026-09-28T10 | 33       | 4254881  | 2      |
+| 108 | 2026-09-28T11 | 39       | 6772047  | 4      |
+| 109 | 2026-09-28T12 | 58       | 6144196  | 5      |
+| 110 | 2026-09-28T13 | 47       | 6135697  | 6      |
+| 111 | 2026-09-28T14 | 70       | 12635458 | 4      |
+| 112 | 2026-09-28T15 | 88       | 14476213 | 7      |
+| 113 | 2026-09-28T16 | 82       | 12770459 | 7      |
+| 114 | 2026-09-28T17 | 104      | 20048219 | 13     |
+| 115 | 2026-09-28T18 | 108      | 11682001 | 5      |
+| 116 | 2026-09-28T19 | 103      | 15869031 | 9      |
+| 117 | 2026-09-28T20 | 115      | 15021992 | 9      |
+| 118 | 2026-09-28T21 | 89       | 13328227 | 7      |
+| 119 | 2026-09-28T22 | 75       | 10480625 | 6      |
+| 120 | 2026-09-28T23 | 91       | 12459201 | 10     |
+| 121 | 2026-09-29T00 | 72       | 11425632 | 6      |
+| 122 | 2026-09-29T01 | 67       | 8092178  | 5      |
+| 123 | 2026-09-29T02 | 42       | 4558667  | 2      |
+| 124 | 2026-09-29T03 | 36       | 3782108  | 6      |
+| 125 | 2026-09-29T04 | 30       | 4624863  | 6      |
+| 126 | 2026-09-29T05 | 21       | 914185   | 2      |
+| 127 | 2026-09-29T06 | 18       | 4066489  | 1      |
+| 128 | 2026-09-29T07 | 12       | 2203190  | 1      |
+| 129 | 2026-09-29T08 | 17       | 2849052  | 1      |
+| 130 | 2026-09-29T09 | 24       | 4341082  | 2      |
+| 131 | 2026-09-29T10 | 22       | 3199133  | 4      |
+| 132 | 2026-09-29T11 | 39       | 7138613  | 3      |
+| 133 | 2026-09-29T12 | 60       | 9012762  | 10     |
+| 134 | 2026-09-29T13 | 57       | 7516461  | 6      |
+| 135 | 2026-09-29T14 | 71       | 13607688 | 5      |
+| 136 | 2026-09-29T15 | 89       | 13074312 | 14     |
+| 137 | 2026-09-29T16 | 102      | 11802783 | 10     |
+| 138 | 2026-09-29T17 | 93       | 12052287 | 10     |
+| 139 | 2026-09-29T18 | 112      | 12809057 | 14     |
+| 140 | 2026-09-29T19 | 88       | 13364357 | 13     |
+| 141 | 2026-09-29T20 | 104      | 15253189 | 13     |
+| 142 | 2026-09-29T21 | 86       | 12859351 | 3      |
+| 143 | 2026-09-29T22 | 89       | 14495625 | 8      |
+| 144 | 2026-09-29T23 | 73       | 13375881 | 5      |
+| 145 | 2026-09-30T00 | 57       | 10505422 | 3      |
+| 146 | 2026-09-30T01 | 69       | 11740864 | 6      |
+| 147 | 2026-09-30T02 | 44       | 6250394  | 3      |
+| 148 | 2026-09-30T03 | 41       | 7774055  | 9      |
+| 149 | 2026-09-30T04 | 38       | 5622723  | 2      |
+| 150 | 2026-09-30T05 | 28       | 4624969  | 2      |
++-----+---------------+----------+----------+--------+
+
++-----+---------------+----------+----------+--------+
+|   # | hour          | requests | bytes    | errors |
++-----+---------------+----------+----------+--------+
+| 151 | 2026-09-30T06 | 10       | 1928825  | 2      |
+| 152 | 2026-09-30T07 | 16       | 1312776  | 0      |
+| 153 | 2026-09-30T08 | 17       | 3718996  | 4      |
+| 154 | 2026-09-30T09 | 15       | 334759   | 2      |
+| 155 | 2026-09-30T10 | 31       | 3422928  | 5      |
+| 156 | 2026-09-30T11 | 33       | 5978973  | 4      |
+| 157 | 2026-09-30T12 | 41       | 6390513  | 1      |
+| 158 | 2026-09-30T13 | 60       | 8427685  | 6      |
+| 159 | 2026-09-30T14 | 66       | 12978583 | 9      |
+| 160 | 2026-09-30T15 | 97       | 12429153 | 11     |
+| 161 | 2026-09-30T16 | 97       | 16533916 | 6      |
+| 162 | 2026-09-30T17 | 95       | 16008797 | 11     |
+| 163 | 2026-09-30T18 | 98       | 15496216 | 11     |
+| 164 | 2026-09-30T19 | 102      | 15769752 | 10     |
+| 165 | 2026-09-30T20 | 100      | 16600124 | 8      |
+| 166 | 2026-09-30T21 | 93       | 13325186 | 14     |
+| 167 | 2026-09-30T22 | 95       | 15391635 | 8      |
+| 168 | 2026-09-30T23 | 78       | 10421622 | 10     |
++-----+---------------+----------+----------+--------+
+Complete result: 168 row(s) - every row shown
+
+TOP PAGES
++-------------------------------+--------+-----------+
+| url                           | hits   | bytes     |
++-------------------------------+--------+-----------+
+| /static/js/app.bundle.js      | 1118   | 464019044 |
+| /                             | 1013   | 29505845  |
+| /static/css/main.css          | 965    | 409439559 |
+| /products                     | 820    | 25262929  |
+| /search                       | 698    | 20475567  |
+| /api/v1/products              | 657    | 7365626   |
+| /static/img/logo.png          | 631    | 259647925 |
+| /favicon.ico                  | 606    | 18412772  |
+| /products/wireless-headphones | 513    | 15286408  |
+| /static/img/hero.jpg          | 481    | 206188685 |
+| /products/laptop-pro-14       | 471    | 13672854  |
+| /api/v1/cart                  | 362    | 4100403   |
++-------------------------------+--------+-----------+
+Complete result: 12 row(s) - every row shown
+
+TOP IP ADDRESSES
++---------------+----------+--------+------------+
+| ip            | requests | errors | error_rate |
++---------------+----------+--------+------------+
+| 203.0.113.66  | 120      | 120    | 100.0      |
+| 203.0.113.25  | 102      | 5      | 4.9        |
+| 198.51.100.14 | 102      | 8      | 7.84       |
+| 203.0.113.26  | 100      | 14     | 14.0       |
+| 203.0.113.55  | 100      | 7      | 7.0        |
+| 203.0.113.23  | 99       | 13     | 13.13      |
+| 203.0.113.11  | 99       | 10     | 10.1       |
+| 198.51.100.31 | 99       | 8      | 8.08       |
+| 192.0.2.4     | 98       | 6      | 6.12       |
+| 203.0.113.17  | 97       | 11     | 11.34      |
+| 203.0.113.4   | 97       | 10     | 10.31      |
+| 203.0.113.18  | 97       | 8      | 8.25       |
++---------------+----------+--------+------------+
+Complete result: 12 row(s) - every row shown
+
+USER AGENTS
++-----------------+--------+--------+
+| family          | count  | pct    |
++-----------------+--------+--------+
+| Chrome          | 4580   | 45.8   |
+| Googlebot       | 1193   | 11.93  |
+| Safari          | 986    | 9.86   |
+| Firefox         | 903    | 9.03   |
+| Other           | 781    | 7.81   |
+| curl            | 729    | 7.29   |
+| python-requests | 448    | 4.48   |
+| Bingbot         | 380    | 3.8    |
++-----------------+--------+--------+
+Complete result: 8 row(s) - every row shown
+
+ASSET MIX
++---------+--------+--------+
+| asset   | count  | pct    |
++---------+--------+--------+
+| page    | 4171   | 41.71  |
+| static  | 3801   | 38.01  |
+| api     | 1865   | 18.65  |
+| content | 163    | 1.63   |
++---------+--------+--------+
+Complete result: 4 row(s) - every row shown
+
+ANOMALIES
++--------------+-----------------+----------------+--------------------------------------+
+| ip           | failed_requests | total_requests | note                                 |
++--------------+-----------------+----------------+--------------------------------------+
+| 203.0.113.66 | 120             | 120            | possible credential-guessing or      |
+|              |                 |                |  scanning - review access logs /     |
+|              |                 |                |  apply rate limiting                 |
++--------------+-----------------+----------------+--------------------------------------+
+Complete result: 1 row(s) - every row shown
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/05_execution.png
+
+[6/8] Validating output
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/06_validation.png
+
+[7/8] Generating results and evidence
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/07_results.png
+
+[8/8] Updating execution status
+  status=COMPLETED  .status=0  .done=created
+
+========================================
+ACTIVITY 5 COMPLETED SUCCESSFULLY
+========================================
+Technology        : Python multiprocessing MapReduce (map -> shuffle -> reduce)
+Execution mode    : SIMULATED (SIMULATED)
+Engine            : Python multiprocessing MapReduce (map -> shuffle -> reduce)
+Log lines processed: 10,000
+Intermediate pairs: 105,735
+Anomalies         : 1
+Map workers       : 4
+Failures          : 0
+Execution duration: 5.71s
+Evidence directory: evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics
+Output files      :
+  - Activity_5_Cloud_Analytics/results/analytics_results.json
+  - Activity_5_Cloud_Analytics/results/log_parse_summary.json
+  - Activity_5_Cloud_Analytics/results/mapreduce_intermediate_sample.json
+  - Activity_5_Cloud_Analytics/results/top_pages.csv
+  - Activity_5_Cloud_Analytics/results/hourly_traffic.csv
+  - Activity_5_Cloud_Analytics/results/status_distribution.csv
+  - Activity_5_Cloud_Analytics/results/top_ips.csv
+  - Activity_5_Cloud_Analytics/data/web_access_logs.log
+  - Activity_5_Cloud_Analytics/data/parsed_logs.csv
+Screenshots       : 7 saved in evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots
+  - evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/01_dependencies.png
+  - evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/02_environment.png
+  - evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/03_services.png
+  - evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/04_dataset_preparation.png
+  - evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/05_execution.png
+  - evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/06_validation.png
+  - evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/07_results.png
+Final status      : SUCCESS (exit code 0)
+========================================
+  screenshot -> evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/08_success.png

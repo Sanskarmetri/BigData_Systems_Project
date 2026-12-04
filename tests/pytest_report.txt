@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.15, pytest-8.3.4, pluggy-1.7.0 -- /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/sanskarmetri/Documents/BigData_Systems_Project
+plugins: anyio-4.16.0
+collecting ... collected 30 items
+
+tests/test_activities.py::TestHive::test_statement_splitter_handles_comments_and_strings PASSED [  3%]
+tests/test_activities.py::TestHive::test_hive_to_duckdb_translation PASSED [  6%]
+tests/test_activities.py::TestHive::test_ddl_column_parsing PASSED       [ 10%]
+tests/test_activities.py::TestHive::test_query_meta_from_comments PASSED [ 13%]
+tests/test_activities.py::TestHive::test_sales_dataset_generated PASSED  [ 16%]
+tests/test_activities.py::TestHive::test_hive_results_artefact PASSED    [ 20%]
+tests/test_activities.py::TestKafka::test_traffic_events_are_deterministic_and_ordered PASSED [ 23%]
+tests/test_activities.py::TestKafka::test_congestion_classifier PASSED   [ 26%]
+tests/test_activities.py::TestKafka::test_stream_results_artefact PASSED [ 30%]
+tests/test_activities.py::TestFlink::test_threshold_rules PASSED         [ 33%]
+tests/test_activities.py::TestFlink::test_window_aggregation_math PASSED [ 36%]
+tests/test_activities.py::TestFlink::test_alert_evaluation PASSED        [ 40%]
+tests/test_activities.py::TestFlink::test_flink_results_artefact PASSED  [ 43%]
+tests/test_activities.py::TestMongo::test_schema_validation_accepts_and_rejects PASSED [ 46%]
+tests/test_activities.py::TestMongo::test_patient_generation_is_deterministic PASSED [ 50%]
+tests/test_activities.py::TestMongo::test_mongo_results_artefact PASSED  [ 53%]
+tests/test_activities.py::TestMongo::test_records_export_exists PASSED   [ 56%]
+tests/test_activities.py::TestAnalytics::test_log_line_parsing PASSED    [ 60%]
+tests/test_activities.py::TestAnalytics::test_malformed_line_returns_none PASSED [ 63%]
+tests/test_activities.py::TestAnalytics::test_user_agent_and_asset_helpers PASSED [ 66%]
+tests/test_activities.py::TestAnalytics::test_log_dataset_generated PASSED [ 70%]
+tests/test_activities.py::TestAnalytics::test_analytics_results_artefact PASSED [ 73%]
+tests/test_api.py::test_health PASSED                                    [ 76%]
+tests/test_api.py::test_overview_lists_five_activities PASSED            [ 80%]
+tests/test_api.py::test_hive_endpoints PASSED                            [ 83%]
+tests/test_api.py::test_kafka_endpoints PASSED                           [ 86%]
+tests/test_api.py::test_flink_endpoints PASSED                           [ 90%]
+tests/test_api.py::test_mongo_endpoints PASSED                           [ 93%]
+tests/test_api.py::test_analytics_endpoints PASSED                       [ 96%]
+tests/test_api.py::test_unknown_route_returns_404 PASSED                 [100%]
+
+=============================== warnings summary ===============================
+tests/test_api.py::test_health
+  /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/lib/python3.13/site-packages/starlette/testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 30 passed, 1 warning in 0.33s =========================

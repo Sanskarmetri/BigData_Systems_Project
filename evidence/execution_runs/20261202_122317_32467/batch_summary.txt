@@ -1,0 +1,10 @@
+==============================================================================
+BIG DATA SYSTEMS - BATCH EXECUTION SUMMARY
+==============================================================================
+run id   : 20261202_122317_32467
+requested: 5
+finished : 2026-12-02T12:23:23+05:30
+
+Activity 5  Cloud / Log Analytics    COMPLETED  exit=0    5.71s  mode=SIMULATED
+
+Overall: 1/1 activities completed

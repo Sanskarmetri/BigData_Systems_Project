@@ -1,0 +1,117 @@
+Run ID     : 20261202_122014_32320
+Evidence   : evidence/execution_runs/20261202_122014_32320/Activity_4_MongoDB
+========================================
+BIG DATA SYSTEMS - ACTIVITY 4
+========================================
+Activity  : MongoDB - E-Commerce Product Catalogue
+Started   : 2026-12-02T12:20:22+05:30
+
+  previous results archived -> evidence/execution_runs/20261202_122014_32320/Activity_4_MongoDB/previous_results
+
+[1/8] Checking dependencies
+  OK  Python 3.13.15 (/Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python)
+  OK  required project files are present
+  OK  pymongo available
+  OK  screencapture available (screenshots will be attempted)
+
+[2/8] Checking environment
+  project root     : /Users/sanskarmetri/Documents/BigData_Systems_Project
+  working directory: /Users/sanskarmetri/Documents/BigData_Systems_Project
+  platform         : macOS-27.2.1-arm64-arm-64bit-Mach-O
+  expected mode    : REAL_MONGODB
+  benchmarks       : {"aggregations": 4, "indexes": 4, "products": 300}
+  terminal window  : not available (no-tty)
+  screenshot note  : runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)
+  free disk        : 236,929 MB
+  OK  evidence directory is writable
+  OK  DEMO_WID is optional (current value: unset)
+
+[3/8] Starting required services
+  OK  MongoDB already reachable on localhost:27017
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python -c 'import pymongo; c=pymongo.MongoClient('"'"'mongodb://localhost:27017'"'"',serverSelectionTimeoutMS=3000); info=c.server_info(); print('"'"'MongoDB version='"'"',info.get('"'"'version'"'"')); print('"'"'ping='"'"',c.admin.command('"'"'ping'"'"')); c.close()'
+MongoDB version= 7.0.45
+ping= {'ok': 1.0}
+  -> exit 0 in 0.63s
+
+[4/8] Preparing product dataset
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python -c 'from models.product import build_products, validate; docs=build_products(300); print('"'"'generated_products='"'"',len(docs)); print('"'"'validation_errors='"'"',sum(len(validate(d)) for d in docs))'
+generated_products= 300
+validation_errors= 0
+  -> exit 0 in 0.04s
+  product documents are generated deterministically inside the workload
+
+[5/8] Executing MongoDB workload
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python Activity_4_MongoDB/product_catalogue.py --count 300
+==============================================================================
+Activity 4 - MongoDB E-Commerce Product Catalogue
+MODE: REAL_MONGODB | MongoDB 7.0.45
+==============================================================================
+  CREATE  inserted=300 rejected=0 batches=3 in 12.8 ms
+  VALIDATE rejected bad document with 10 errors
+  READ    filtered=5 top_rated=5 distinct_brands=6 active=254
+  UPDATE  modified=16 upserted=True
+  DELETE  removed=0 (one=0, many=0)
+  INDEX   4 indexes: sku_unique, category_price, brand, status
+  AGGR    4 pipelines: avg_price_and_reviews_by_category, inventory_by_brand, warehouse_distribution, products_by_price_band
+  TIME    workload 45.5 ms
+mode      : REAL_MONGODB
+report    : Activity_4_MongoDB/results/product_catalogue_results.json
+  -> exit 0 in 0.64s
+
+========================================================================================================================
+COMPLETE TABULAR RESULTS - ACTIVITY 4 (no rows omitted)
+========================================================================================================================
+
+AGGREGATION: avg_price_and_reviews_by_category
++----------------+----------+--------------------+---------------+
+| _id            | products | avg_price          | total_reviews |
++----------------+----------+--------------------+---------------+
+| Fashion        | 41       | 13859.216829268293 | 22076         |
+| Books          | 40       | 13624.076250000002 | 23084         |
+| Electronics    | 60       | 12616.768166666667 | 38655         |
+| Beauty         | 54       | 12436.524074074076 | 35207         |
+| Sports         | 56       | 11808.848214285714 | 35440         |
+| Home & Kitchen | 50       | 11764.9272         | 27929         |
++----------------+----------+--------------------+---------------+
+Complete result: 6 row(s) - every row shown
+
+AGGREGATION: inventory_by_brand
++----------+----------+--------+--------------------+
+| _id      | products | stock  | avg_rating         |
++----------+----------+--------+--------------------+
+| Orbit    | 57       | 8344   | 3.8438596491228068 |
+| Nimbus   | 59       | 6890   | 3.852542372881356  |
+| Cedar    | 49       | 6617   | 3.9224489795918367 |
+| Solstice | 50       | 6287   | 3.98               |
+| Vertex   | 47       | 5594   | 3.8808510638297875 |
+| Aurora   | 39       | 5249   | 3.958974358974359  |
++----------+----------+--------+--------------------+
+Complete result: 6 row(s) - every row shown
+
+AGGREGATION: warehouse_distribution
++---------+----------+--------------------+
+| _id     | products | avg_price          |
++---------+----------+--------------------+
+| MUM-WH3 | 78       | 12411.91           |
+| HYD-WH4 | 78       | 11487.22076923077  |
+| BLR-WH1 | 77       | 13697.390779220781 |
+| DEL-WH2 | 68       | 12830.586764705882 |
++---------+----------+--------------------+
+Complete result: 4 row(s) - every row shown
+
+AGGREGATION: products_by_price_band
++--------+----------+--------------------+
+| _id    | products | avg_rating         |
++--------+----------+--------------------+
+| 0      | 14       | 3.8214285714285716 |
+| 1000   | 38       | 4.102631578947369  |
+| 5000   | 61       | 3.734426229508197  |
+| 10000  | 188      | 3.921276595744681  |
++--------+----------+--------------------+
+Complete result: 4 row(s) - every row shown
+
+[6/8] Validating output
+
+[7/8] Generating results and evidence
+
+[8/8] Updating execution status

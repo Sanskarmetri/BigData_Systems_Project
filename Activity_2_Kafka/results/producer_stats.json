@@ -1,0 +1,23 @@
+{
+  "events_published": 2000,
+  "duration_sec": 0.306,
+  "throughput_events_per_sec": 6536.6,
+  "end_marker_sent": true,
+  "mode": "REAL_KAFKA",
+  "mode_detail": "Produced to live Kafka topic 'traffic_events_run_20261202_122958_32619' at localhost:9092",
+  "broker": "localhost:9092",
+  "topic": "traffic_events_run_20261202_122958_32619",
+  "broker_evidence": {
+    "cluster_id": "5L6g3nShT-eMCtK--X86sw",
+    "controller_id": 1,
+    "brokers": [
+      {
+        "broker_id": 1,
+        "host": "localhost",
+        "port": 9092,
+        "rack": null
+      }
+    ],
+    "source": "kafka.admin.KafkaAdminClient.describe_cluster()"
+  }
+}

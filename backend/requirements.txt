@@ -1,0 +1,24 @@
+# Big Data Systems dashboard - backend dependencies (macOS / Apple Silicon compatible)
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+python-dotenv==1.0.1
+
+# Embedded SQL engine used to execute HiveQL locally (activity 1)
+duckdb==1.1.3
+
+# MongoDB driver + in-memory emulator (activity 4)
+pymongo==4.10.1
+mongomock==4.3.0
+
+# Kafka client (activity 2, real broker mode)
+kafka-python==3.0.12
+
+# Report generation (Final_Report.docx and DOCX -> PDF)
+python-docx==1.1.2
+pypdf==7.1.1
+reportlab==5.1.0
+
+# Testing
+pytest==8.3.4
+httpx==0.28.1

@@ -1,0 +1,202 @@
+[
+  {
+    "metric": "url",
+    "key": "/static/img/logo.png",
+    "value": 1
+  },
+  {
+    "metric": "url_bytes",
+    "key": "/static/img/logo.png",
+    "value": 55561
+  },
+  {
+    "metric": "status",
+    "key": "200",
+    "value": 1
+  },
+  {
+    "metric": "status_class",
+    "key": "2xx",
+    "value": 1
+  },
+  {
+    "metric": "ip",
+    "key": "198.51.100.33",
+    "value": 1
+  },
+  {
+    "metric": "hour",
+    "key": "2026-09-24T00",
+    "value": 1
+  },
+  {
+    "metric": "hour_bytes",
+    "key": "2026-09-24T00",
+    "value": 55561
+  },
+  {
+    "metric": "ua_family",
+    "key": "Other",
+    "value": 1
+  },
+  {
+    "metric": "asset",
+    "key": "static",
+    "value": 1
+  },
+  {
+    "metric": "method",
+    "key": "GET",
+    "value": 1
+  },
+  {
+    "metric": "url",
+    "key": "/static/img/hero.jpg",
+    "value": 1
+  },
+  {
+    "metric": "url_bytes",
+    "key": "/static/img/hero.jpg",
+    "value": 275881
+  },
+  {
+    "metric": "status",
+    "key": "200",
+    "value": 1
+  },
+  {
+    "metric": "status_class",
+    "key": "2xx",
+    "value": 1
+  },
+  {
+    "metric": "ip",
+    "key": "198.51.100.7",
+    "value": 1
+  },
+  {
+    "metric": "hour",
+    "key": "2026-09-24T00",
+    "value": 1
+  },
+  {
+    "metric": "hour_bytes",
+    "key": "2026-09-24T00",
+    "value": 275881
+  },
+  {
+    "metric": "ua_family",
+    "key": "Safari",
+    "value": 1
+  },
+  {
+    "metric": "asset",
+    "key": "static",
+    "value": 1
+  },
+  {
+    "metric": "method",
+    "key": "GET",
+    "value": 1
+  },
+  {
+    "metric": "url",
+    "key": "/products/wireless-headphones",
+    "value": 1
+  },
+  {
+    "metric": "url_bytes",
+    "key": "/products/wireless-headphones",
+    "value": 0
+  },
+  {
+    "metric": "status",
+    "key": "304",
+    "value": 1
+  },
+  {
+    "metric": "status_class",
+    "key": "3xx",
+    "value": 1
+  },
+  {
+    "metric": "ip",
+    "key": "198.51.100.8",
+    "value": 1
+  },
+  {
+    "metric": "hour",
+    "key": "2026-09-24T00",
+    "value": 1
+  },
+  {
+    "metric": "hour_bytes",
+    "key": "2026-09-24T00",
+    "value": 0
+  },
+  {
+    "metric": "ua_family",
+    "key": "curl",
+    "value": 1
+  },
+  {
+    "metric": "asset",
+    "key": "page",
+    "value": 1
+  },
+  {
+    "metric": "method",
+    "key": "GET",
+    "value": 1
+  },
+  {
+    "metric": "bot_ip",
+    "key": "198.51.100.8",
+    "value": 1
+  },
+  {
+    "metric": "url",
+    "key": "/products/wireless-headphones",
+    "value": 1
+  },
+  {
+    "metric": "url_bytes",
+    "key": "/products/wireless-headphones",
+    "value": 15234
+  },
+  {
+    "metric": "status",
+    "key": "200",
+    "value": 1
+  },
+  {
+    "metric": "status_class",
+    "key": "2xx",
+    "value": 1
+  },
+  {
+    "metric": "ip",
+    "key": "198.51.100.36",
+    "value": 1
+  },
+  {
+    "metric": "hour",
+    "key": "2026-09-24T00",
+    "value": 1
+  },
+  {
+    "metric": "hour_bytes",
+    "key": "2026-09-24T00",
+    "value": 15234
+  },
+  {
+    "metric": "ua_family",
+    "key": "Firefox",
+    "value": 1
+  },
+  {
+    "metric": "asset",
+    "key": "page",
+    "value": 1
+  }
+]

@@ -1,0 +1,31 @@
+region,category,revenue,region_rank
+Central,Electronics,443306.22,1
+Central,Furniture,142090.3,2
+Central,Apparel,43549.65,3
+Central,Office Supplies,32258.35,4
+Central,Sports,22486.1,5
+Central,Grocery,5422.8,6
+East,Electronics,458652.34,1
+East,Furniture,143840.0,2
+East,Office Supplies,44396.3,3
+East,Apparel,42308.78,4
+East,Sports,28591.55,5
+East,Grocery,5558.7,6
+North,Electronics,362753.58,1
+North,Furniture,125622.4,2
+North,Apparel,42674.52,3
+North,Office Supplies,40083.74,4
+North,Sports,24911.05,5
+North,Grocery,4969.6,6
+South,Electronics,383267.87,1
+South,Furniture,115190.4,2
+South,Apparel,43068.95,3
+South,Office Supplies,35859.75,4
+South,Sports,23228.9,5
+South,Grocery,5048.1,6
+West,Electronics,393225.62,1
+West,Furniture,139277.4,2
+West,Apparel,45734.65,3
+West,Office Supplies,37038.62,4
+West,Sports,21309.5,5
+West,Grocery,5846.7,6

@@ -1,0 +1,6 @@
+payment_method,orders,avg_order_value,min_order_value,max_order_value
+Bank Transfer,713,613.29,9.8,12990.0
+Credit Card,2417,558.36,9.8,12990.0
+PayPal,1168,524.68,9.8,12990.0
+Debit Card,1346,511.06,9.8,12990.0
+Cash on Delivery,356,488.83,9.8,7794.0

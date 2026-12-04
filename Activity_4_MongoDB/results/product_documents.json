@@ -1,0 +1,174 @@
+[
+  {
+    "sku": "SKU-0001",
+    "name": "Solstice Design Patterns",
+    "category": "Books",
+    "brand": "Solstice",
+    "price": 5612.05,
+    "stock": 41,
+    "rating": 3.2,
+    "reviews": 188,
+    "tags": [
+      "bestseller",
+      "discount",
+      "new"
+    ],
+    "status": "active",
+    "warehouse": "BLR-WH1",
+    "added_on": "2026-01-15",
+    "last_event": "purchase"
+  },
+  {
+    "sku": "SKU-0002",
+    "name": "Nimbus Body Lotion",
+    "category": "Beauty",
+    "brand": "Nimbus",
+    "price": 18529.91,
+    "stock": 113,
+    "rating": 4.3,
+    "reviews": 1023,
+    "tags": [
+      "premium"
+    ],
+    "status": "active",
+    "warehouse": "DEL-WH2",
+    "added_on": "2026-06-17"
+  },
+  {
+    "sku": "SKU-0003",
+    "name": "Aurora Sunglasses",
+    "category": "Fashion",
+    "brand": "Aurora",
+    "price": 16585.77,
+    "stock": 8,
+    "rating": 4.8,
+    "reviews": 647,
+    "tags": [
+      "premium",
+      "new"
+    ],
+    "status": "active",
+    "warehouse": "DEL-WH2",
+    "added_on": "2026-03-20",
+    "replenish": true
+  },
+  {
+    "sku": "SKU-0004",
+    "name": "Vertex Training Bottle",
+    "category": "Sports",
+    "brand": "Vertex",
+    "price": 14143.04,
+    "stock": 70,
+    "rating": 4.8,
+    "reviews": 191,
+    "tags": [
+      "seasonal",
+      "bestseller",
+      "eco"
+    ],
+    "status": "active",
+    "warehouse": "DEL-WH2",
+    "added_on": "2026-03-09"
+  },
+  {
+    "sku": "SKU-0005",
+    "name": "Orbit Training Bottle",
+    "category": "Sports",
+    "brand": "Orbit",
+    "price": 24933.66,
+    "stock": 195,
+    "rating": 3.3,
+    "reviews": 496,
+    "tags": [
+      "premium"
+    ],
+    "status": "active",
+    "warehouse": "MUM-WH3",
+    "added_on": "2026-10-05"
+  },
+  {
+    "sku": "SKU-0006",
+    "name": "Nimbus Deep Learning",
+    "category": "Books",
+    "brand": "Nimbus",
+    "price": 5321.45,
+    "stock": 78,
+    "rating": 3.7,
+    "reviews": 960,
+    "tags": [
+      "discount",
+      "premium"
+    ],
+    "status": "active",
+    "warehouse": "HYD-WH4",
+    "added_on": "2026-06-24"
+  },
+  {
+    "sku": "SKU-0007",
+    "name": "Vertex Ceramic Mug Set",
+    "category": "Home & Kitchen",
+    "brand": "Vertex",
+    "price": 1631.42,
+    "stock": 115,
+    "rating": 4.3,
+    "reviews": 898,
+    "tags": [
+      "new",
+      "premium"
+    ],
+    "status": "active",
+    "warehouse": "MUM-WH3",
+    "added_on": "2026-07-29"
+  },
+  {
+    "sku": "SKU-0008",
+    "name": "Orbit Tennis Racket",
+    "category": "Sports",
+    "brand": "Orbit",
+    "price": 14493.04,
+    "stock": 104,
+    "rating": 4.7,
+    "reviews": 452,
+    "tags": [
+      "discount",
+      "premium"
+    ],
+    "status": "active",
+    "warehouse": "MUM-WH3",
+    "added_on": "2026-02-02"
+  },
+  {
+    "sku": "SKU-0009",
+    "name": "Cedar Face Serum",
+    "category": "Beauty",
+    "brand": "Cedar",
+    "price": 22787.5,
+    "stock": 236,
+    "rating": 4.0,
+    "reviews": 858,
+    "tags": [
+      "premium",
+      "seasonal"
+    ],
+    "status": "draft",
+    "warehouse": "MUM-WH3",
+    "added_on": "2026-08-19"
+  },
+  {
+    "sku": "SKU-0010",
+    "name": "Cedar Resistance Bands",
+    "category": "Sports",
+    "brand": "Cedar",
+    "price": 8099.7,
+    "stock": 184,
+    "rating": 2.8,
+    "reviews": 39,
+    "tags": [
+      "seasonal",
+      "new"
+    ],
+    "status": "active",
+    "warehouse": "DEL-WH2",
+    "added_on": "2026-03-06"
+  }
+]

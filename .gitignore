@@ -1,0 +1,94 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# ---------------------------------------------------------------------------
+# Node
+# ---------------------------------------------------------------------------
+node_modules/
+frontend/dist/
+.vite/
+
+# ---------------------------------------------------------------------------
+# Secrets / local configuration
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# OS / editor noise
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.textClipping
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------
+# Logs
+# Execution logs under evidence/ are deliverables and are re-included below.
+# ---------------------------------------------------------------------------
+*.log
+!Activity_5_Cloud_Analytics/data/web_access_logs.log
+!evidence/execution_runs/**/execution.log
+
+# ---------------------------------------------------------------------------
+# Local-only report sources and historical deliverables
+# (retained on disk for provenance, intentionally not published)
+# ---------------------------------------------------------------------------
+CI52_Self_Learning_Report_1MS24CI139.docx
+report.pdf
+report.tex
+report.aux
+report.lof
+report.lot
+report.log
+report.out
+report.toc
+references.aux
+references.tex
+rit_header.png
+backup_before_redesign/
+chapters/
+preamble/
+figures/
+latex/
+redesigned_report/
+Final_Reports/
+documentation/archive/
+
+# ---------------------------------------------------------------------------
+# Evidence curation
+# Publish the latest successful run for each activity. Older runs remain on
+# disk but are excluded to avoid publishing hundreds of duplicate artefacts.
+# ---------------------------------------------------------------------------
+evidence/demo_execution/
+evidence/execution_runs/*/
+evidence/latest/*.tmp
+!evidence/execution_runs/20261202_123235_32680/
+!evidence/execution_runs/20261202_122958_32619/
+!evidence/execution_runs/20261202_122014_32320/
+!evidence/execution_runs/20261202_122317_32467/
+evidence/execution_runs/**/previous_results/
+
+# The 122014 batch ran all five activities. Only Flink and MongoDB are the
+# latest published evidence for this run; Hive, Kafka and Cloud have newer runs.
+evidence/execution_runs/20261202_122014_32320/Activity_1_Hive/
+evidence/execution_runs/20261202_122014_32320/Activity_2_Kafka/
+evidence/execution_runs/20261202_122014_32320/Activity_5_Cloud_Analytics/
+
+# Publish only the transcripts belonging to the selected runs above.
+evidence/terminal_transcripts/*.txt
+evidence/terminal_transcripts/.done_*
+!evidence/terminal_transcripts/activity_1_20261202_123235_32680.txt
+!evidence/terminal_transcripts/activity_2_20261202_122958_32619.txt
+!evidence/terminal_transcripts/activity_3_20261202_122014_32320.txt
+!evidence/terminal_transcripts/activity_4_20261202_122014_32320.txt
+!evidence/terminal_transcripts/activity_5_20261202_122317_32467.txt

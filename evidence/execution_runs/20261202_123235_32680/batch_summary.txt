@@ -1,0 +1,10 @@
+==============================================================================
+BIG DATA SYSTEMS - BATCH EXECUTION SUMMARY
+==============================================================================
+run id   : 20261202_123235_32680
+requested: 1
+finished : 2026-12-02T12:32:41+05:30
+
+Activity 1  Hive / HiveQL            COMPLETED  exit=0    5.48s  mode=SIMULATED
+
+Overall: 1/1 activities completed

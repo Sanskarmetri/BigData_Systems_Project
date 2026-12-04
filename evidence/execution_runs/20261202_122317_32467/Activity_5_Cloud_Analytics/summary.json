@@ -1,0 +1,116 @@
+{
+  "activity_number": 5,
+  "activity": "Cloud Analytics - Server Log Analysis",
+  "technology": "Python multiprocessing MapReduce (map -> shuffle -> reduce)",
+  "mode": "SIMULATED",
+  "mode_class": "SIMULATED",
+  "engine": "Python multiprocessing MapReduce (map -> shuffle -> reduce)",
+  "mode_detail": "Local MapReduce-style pipeline: 3 phases (map -> shuffle -> reduce) over Python multiprocessing worker processes. Emulates the MapReduce model; NOT executed on a Hadoop/YARN/Spark cluster.",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "run_id": "20261202_122317_32467",
+  "started_at": "2026-12-02T12:23:17+05:30",
+  "finished_at": "2026-12-02T12:23:22+05:30",
+  "duration_sec": 4.966,
+  "run_dir": "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics",
+  "terminal_window": {
+    "id": "13605",
+    "source": "tty:/dev/ttys003",
+    "note": "auto-detected Terminal window 13605 via /dev/ttys003"
+  },
+  "metrics": {
+    "log_lines": 10000,
+    "requests": 10000,
+    "intermediate_pairs": 105735,
+    "distinct_metrics": 14,
+    "mappers": 4,
+    "anomalies": 1,
+    "errors": 995,
+    "error_rate_pct": 9.95,
+    "unique_ips": 119
+  },
+  "checks": [
+    {
+      "name": "Mode is clearly labelled",
+      "expected": "SIMULATED",
+      "actual": "SIMULATED",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Server log lines generated",
+      "expected": 10000,
+      "actual": 10000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Log lines parsed",
+      "expected": 10000,
+      "actual": 10000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Requests analysed",
+      "expected": 10000,
+      "actual": 10000,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Intermediate MapReduce pairs",
+      "expected": 105735,
+      "actual": 105735,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Map workers",
+      "expected": 4,
+      "actual": 4,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Anomalies detected",
+      "expected": 1,
+      "actual": 1,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Worker-process executor",
+      "expected": "multiprocessing",
+      "actual": "multiprocessing",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "check_summary": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "output_files": [
+    "Activity_5_Cloud_Analytics/results/analytics_results.json",
+    "Activity_5_Cloud_Analytics/results/log_parse_summary.json",
+    "Activity_5_Cloud_Analytics/results/mapreduce_intermediate_sample.json",
+    "Activity_5_Cloud_Analytics/results/top_pages.csv",
+    "Activity_5_Cloud_Analytics/results/hourly_traffic.csv",
+    "Activity_5_Cloud_Analytics/results/status_distribution.csv",
+    "Activity_5_Cloud_Analytics/results/top_ips.csv",
+    "Activity_5_Cloud_Analytics/data/web_access_logs.log",
+    "Activity_5_Cloud_Analytics/data/parsed_logs.csv"
+  ],
+  "screenshots": [
+    "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/01_dependencies.png",
+    "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/02_environment.png",
+    "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/03_services.png",
+    "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/04_dataset_preparation.png",
+    "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/05_execution.png",
+    "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics/screenshots/06_validation.png"
+  ],
+  "screenshot_note": "auto-detected Terminal window 13605 via /dev/ttys003",
+  "error": null
+}

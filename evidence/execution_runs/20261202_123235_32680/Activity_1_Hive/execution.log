@@ -1,0 +1,259 @@
+Run ID     : 20261202_123235_32680
+Evidence   : evidence/execution_runs/20261202_123235_32680/Activity_1_Hive
+========================================
+BIG DATA SYSTEMS - ACTIVITY 1
+========================================
+Activity  : Apache Hive / HiveQL - Supermarket Sales Analysis
+Started   : 2026-12-02T12:32:35+05:30
+
+  previous results archived -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/previous_results
+
+[1/8] Checking dependencies
+  OK  Python 3.13.15 (/Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python)
+  OK  required project files are present
+  OK  duckdb available
+  OK  screencapture available (screenshots will be attempted)
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/01_dependencies.png
+
+[2/8] Checking environment
+  project root     : /Users/sanskarmetri/Documents/BigData_Systems_Project
+  working directory: /Users/sanskarmetri/Documents/BigData_Systems_Project
+  platform         : macOS-27.2.1-arm64-arm-64bit-Mach-O
+  expected mode    : SIMULATED
+  benchmarks       : {"customers": 450, "failures": 0, "orders": 6000, "queries": 9, "result_rows": 90}
+  terminal window  : 13793 (tty:/dev/ttys009)
+  free disk        : 236,675 MB
+  OK  evidence directory is writable
+  OK  DEMO_WID is optional (current value: unset)
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/02_environment.png
+
+[3/8] Starting required services
+  no external service required - DuckDB runs in-process
+  (the HiveQL is clearly labelled SIMULATED; no Hadoop cluster is claimed)
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/03_services.png
+
+[4/8] Preparing datasets
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python Activity_1_Hive/src/generate_sales_data.py --orders 6000
+[generate_sales_data] wrote 6000 orders -> /Users/sanskarmetri/Documents/BigData_Systems_Project/Activity_1_Hive/data/sales_data.csv
+[generate_sales_data] wrote 450 customers -> /Users/sanskarmetri/Documents/BigData_Systems_Project/Activity_1_Hive/data/customers_dim.csv
+[generate_sales_data] total revenue = 3,261,572.44
+  -> exit 0 in 0.06s
+  prepared 6000 orders and 450 customer rows
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/04_dataset_preparation.png
+
+[5/8] Executing HiveQL queries
+$ /Users/sanskarmetri/Documents/BigData_Systems_Project/.venv/bin/python Activity_1_Hive/src/hive_simulator.py
+==============================================================================
+Activity 1 - Hive sales analysis
+MODE: SIMULATED | script: sales_analysis.hql
+==============================================================================
+  + table sales_data       <- data/sales_data.csv (header=True)
+  + table customers_dim    <- data/customers_dim.csv (header=True)
+  > Q1   Total revenue per product category                6 rows     4.44 ms
+    Q1 - Total revenue per product category
++-----------------+------------+--------+------------+
+| category        | revenue    | orders | units_sold |
++-----------------+------------+--------+------------+
+| Electronics     | 2041205.63 | 1648   | 4500       |
+| Furniture       | 666020.5   | 906    | 2516       |
+| Apparel         | 217336.55  | 936    | 2662       |
+| Office Supplies | 189636.76  | 1463   | 4043       |
+| Sports          | 120527.1   | 470    | 1389       |
+| Grocery         | 26845.9    | 577    | 1593       |
++-----------------+------------+--------+------------+
+Complete result: 6 row(s) - every row shown
+  > Q2   Monthly revenue trend across 2025                12 rows     1.12 ms
+    Q2 - Monthly revenue trend across 2025
++---------+--------+-----------+
+| month   | orders | revenue   |
++---------+--------+-----------+
+| 2025-01 | 507    | 292849.79 |
+| 2025-02 | 455    | 244401.5  |
+| 2025-03 | 500    | 286126.33 |
+| 2025-04 | 487    | 259089.65 |
+| 2025-05 | 470    | 265672.26 |
+| 2025-06 | 498    | 249795.62 |
+| 2025-07 | 515    | 305650.08 |
+| 2025-08 | 526    | 298734.55 |
+| 2025-09 | 492    | 266293.84 |
+| 2025-10 | 521    | 289241.24 |
+| 2025-11 | 483    | 223175.93 |
+| 2025-12 | 546    | 280541.65 |
++---------+--------+-----------+
+Complete result: 12 row(s) - every row shown
+  > Q3   Top 10 products by revenue                       10 rows     0.80 ms
+    Q3 - Top 10 products by revenue
++---------------------+-----------------+------------+-----------+
+| product             | category        | units_sold | revenue   |
++---------------------+-----------------+------------+-----------+
+| Laptop Pro 14       | Electronics     | 988        | 1283412.0 |
+| 4K Monitor          | Electronics     | 811        | 347919.0  |
+| Standing Desk       | Furniture       | 548        | 300852.0  |
+| Ergonomic Chair     | Furniture       | 647        | 251683.0  |
+| Smart Watch         | Electronics     | 940        | 234530.0  |
+| Mechanical Keyboard | Electronics     | 864        | 103593.6  |
+| Rain Jacket         | Apparel         | 649        | 90860.0   |
+| Toner Cartridge     | Office Supplies | 969        | 87200.31  |
+| Bookshelf           | Furniture       | 636        | 82044.0   |
+| Whiteboard          | Office Supplies | 986        | 73161.2   |
++---------------------+-----------------+------------+-----------+
+Complete result: 10 row(s) - every row shown
+  > Q4   Revenue by region                                 5 rows     0.85 ms
+    Q4 - Revenue by region
++---------+-----------+--------+-----------+
+| region  | countries | orders | revenue   |
++---------+-----------+--------+-----------+
+| East    | 3         | 1260   | 723347.67 |
+| Central | 3         | 1225   | 689113.42 |
+| West    | 3         | 1153   | 642432.49 |
+| South   | 3         | 1184   | 605663.97 |
+| North   | 2         | 1178   | 601014.89 |
++---------+-----------+--------+-----------+
+Complete result: 5 row(s) - every row shown
+  > Q5   Average order value per payment method            5 rows     0.57 ms
+    Q5 - Average order value per payment method
++------------------+--------+-----------------+-----------------+-----------------+
+| payment_method   | orders | avg_order_value | min_order_value | max_order_value |
++------------------+--------+-----------------+-----------------+-----------------+
+| Bank Transfer    | 713    | 613.29          | 9.8             | 12990.0         |
+| Credit Card      | 2417   | 558.36          | 9.8             | 12990.0         |
+| PayPal           | 1168   | 524.68          | 9.8             | 12990.0         |
+| Debit Card       | 1346   | 511.06          | 9.8             | 12990.0         |
+| Cash on Delivery | 356    | 488.83          | 9.8             | 7794.0          |
++------------------+--------+-----------------+-----------------+-----------------+
+Complete result: 5 row(s) - every row shown
+  > Q6   Loyal customers (>= 8 orders in the year)        15 rows     0.68 ms
+    Q6 - Loyal customers (>= 8 orders in the year)
++-------------+---------+--------+-------------+
+| customer_id | region  | orders | total_spent |
++-------------+---------+--------+-------------+
+| C0326       | West    | 19     | 35718.04    |
+| C0383       | West    | 18     | 25512.92    |
+| C0166       | West    | 12     | 24038.86    |
+| C0244       | West    | 20     | 22879.06    |
+| C0314       | West    | 21     | 21969.21    |
+| C0238       | West    | 24     | 21851.8     |
+| C0168       | East    | 11     | 21630.15    |
+| C0378       | West    | 19     | 21401.82    |
+| C0439       | West    | 15     | 20308.12    |
+| C0058       | North   | 16     | 19406.59    |
+| C0429       | West    | 12     | 18757.75    |
+| C0323       | West    | 9      | 18650.98    |
+| C0144       | West    | 12     | 18583.2     |
+| C0385       | Central | 20     | 18515.74    |
+| C0310       | South   | 19     | 18266.84    |
++-------------+---------+--------+-------------+
+Complete result: 15 row(s) - every row shown
+  > Q7   Hive INSERT OVERWRITE DIRECTORY - revenue per channel (delimited text) (INSERT OVERWRITE DIRECTORY)     4 rows  -> results/revenue_by_channel/000000_0.csv
+    Q7 - Hive INSERT OVERWRITE DIRECTORY - revenue per channel (delimited text) (INSERT OVERWRITE DIRECTORY)
++--------------+--------+------------+
+| channel      | orders | revenue    |
++--------------+--------+------------+
+| Online       | 3133   | 1700517.21 |
+| Retail Store | 1456   | 831589.58  |
+| Marketplace  | 931    | 481264.64  |
+| Wholesale    | 480    | 248201.01  |
++--------------+--------+------------+
+Complete result: 4 row(s) - every row shown
+  > Q8   Star-schema JOIN - revenue per customer segment     3 rows     1.47 ms
+    Q8 - Star-schema JOIN - revenue per customer segment
++----------------+--------+-----------+------------+
+| segment        | orders | customers | revenue    |
++----------------+--------+-----------+------------+
+| Consumer       | 2094   | 157       | 1152741.57 |
+| Small Business | 1997   | 149       | 1058325.21 |
+| Corporate      | 1909   | 144       | 1050505.66 |
++----------------+--------+-----------+------------+
+Complete result: 3 row(s) - every row shown
+  > Q9   Window function - rank categories inside every region    30 rows     1.60 ms
+    Q9 - Window function - rank categories inside every region
++----+---------+-----------------+-----------+-------------+
+|  # | region  | category        | revenue   | region_rank |
++----+---------+-----------------+-----------+-------------+
+|  1 | Central | Electronics     | 443306.22 | 1           |
+|  2 | Central | Furniture       | 142090.3  | 2           |
+|  3 | Central | Apparel         | 43549.65  | 3           |
+|  4 | Central | Office Supplies | 32258.35  | 4           |
+|  5 | Central | Sports          | 22486.1   | 5           |
+|  6 | Central | Grocery         | 5422.8    | 6           |
+|  7 | East    | Electronics     | 458652.34 | 1           |
+|  8 | East    | Furniture       | 143840.0  | 2           |
+|  9 | East    | Office Supplies | 44396.3   | 3           |
+| 10 | East    | Apparel         | 42308.78  | 4           |
+| 11 | East    | Sports          | 28591.55  | 5           |
+| 12 | East    | Grocery         | 5558.7    | 6           |
+| 13 | North   | Electronics     | 362753.58 | 1           |
+| 14 | North   | Furniture       | 125622.4  | 2           |
+| 15 | North   | Apparel         | 42674.52  | 3           |
+| 16 | North   | Office Supplies | 40083.74  | 4           |
+| 17 | North   | Sports          | 24911.05  | 5           |
+| 18 | North   | Grocery         | 4969.6    | 6           |
+| 19 | South   | Electronics     | 383267.87 | 1           |
+| 20 | South   | Furniture       | 115190.4  | 2           |
+| 21 | South   | Apparel         | 43068.95  | 3           |
+| 22 | South   | Office Supplies | 35859.75  | 4           |
+| 23 | South   | Sports          | 23228.9   | 5           |
+| 24 | South   | Grocery         | 5048.1    | 6           |
+| 25 | West    | Electronics     | 393225.62 | 1           |
+| 26 | West    | Furniture       | 139277.4  | 2           |
+| 27 | West    | Apparel         | 45734.65  | 3           |
+| 28 | West    | Office Supplies | 37038.62  | 4           |
+| 29 | West    | Sports          | 21309.5   | 5           |
+| 30 | West    | Grocery         | 5846.7    | 6           |
++----+---------+-----------------+-----------+-------------+
+Complete result: 30 row(s) - every row shown
+------------------------------------------------------------------------------
+queries executed : 9
+result rows      : 90
+failed           : 0
+report           : Activity_1_Hive/results/hive_results.json
+==============================================================================
+  -> exit 0 in 0.15s
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/05_execution.png
+
+[6/8] Validating output
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/06_validation.png
+
+[7/8] Generating results and evidence
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/07_results.png
+
+[8/8] Updating execution status
+  status=COMPLETED  .status=0  .done=created
+
+========================================
+ACTIVITY 1 COMPLETED SUCCESSFULLY
+========================================
+Technology        : Apache Hive / HiveQL (DuckDB translation layer)
+Execution mode    : SIMULATED (SIMULATED)
+Engine            : DuckDB 1.1.3 (HiveQL translation)
+Queries executed  : 9
+Records processed : 6,000 orders + 450 customers
+Result rows       : 90
+Failures          : 0
+Execution duration: 5.48s
+Evidence directory: evidence/execution_runs/20261202_123235_32680/Activity_1_Hive
+Output files      :
+  - Activity_1_Hive/results/hive_results.json
+  - Activity_1_Hive/results/execution_log.txt
+  - Activity_1_Hive/results/Q1_total_revenue_per_product_category.csv
+  - Activity_1_Hive/results/Q2_monthly_revenue_trend_across_2025.csv
+  - Activity_1_Hive/results/Q3_top_10_products_by_revenue.csv
+  - Activity_1_Hive/results/Q4_revenue_by_region.csv
+  - Activity_1_Hive/results/Q5_average_order_value_per_payment_method.csv
+  - Activity_1_Hive/results/Q6_loyal_customers_8_orders_in_the_year.csv
+  - Activity_1_Hive/results/Q8_star_schema_join_revenue_per_customer_segment.csv
+  - Activity_1_Hive/results/Q9_window_function_rank_categories_inside_every_region.csv
+  - Activity_1_Hive/results/revenue_by_channel/000000_0.csv
+  - Activity_1_Hive/data/sales_data.csv
+  - Activity_1_Hive/data/customers_dim.csv
+Screenshots       : 7 saved in evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots
+  - evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/01_dependencies.png
+  - evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/02_environment.png
+  - evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/03_services.png
+  - evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/04_dataset_preparation.png
+  - evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/05_execution.png
+  - evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/06_validation.png
+  - evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/07_results.png
+Final status      : SUCCESS (exit code 0)
+========================================
+  screenshot -> evidence/execution_runs/20261202_123235_32680/Activity_1_Hive/screenshots/08_success.png

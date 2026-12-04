@@ -1,0 +1,113 @@
+{
+  "activity_number": 4,
+  "activity": "MongoDB - E-Commerce Product Catalogue",
+  "technology": "MongoDB (real server) + PyMongo",
+  "mode": "REAL_MONGODB",
+  "mode_class": "REAL",
+  "engine": "MongoDB 7.0.45",
+  "mode_detail": "Live MongoDB server at mongodb://localhost:27017",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "run_id": "20261202_122014_32320",
+  "started_at": "2026-12-02T12:20:22+05:30",
+  "finished_at": "2026-12-02T12:20:23+05:30",
+  "duration_sec": 1.366,
+  "run_dir": "evidence/execution_runs/20261202_122014_32320/Activity_4_MongoDB",
+  "terminal_window": {
+    "id": null,
+    "source": "no-tty",
+    "note": "runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)"
+  },
+  "metrics": {
+    "products_inserted": 300,
+    "live_documents": 301,
+    "aggregations": 4,
+    "indexes": 4,
+    "update_modified": 15,
+    "engines": "MongoDB 7.0.45"
+  },
+  "checks": [
+    {
+      "name": "Mode is real MongoDB",
+      "expected": "REAL_MONGODB",
+      "actual": "REAL_MONGODB",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "MongoDB engine reported",
+      "expected": "MongoDB <version>",
+      "actual": "MongoDB 7.0.45",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Products inserted",
+      "expected": 300,
+      "actual": 300,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Aggregation pipelines",
+      "expected": 4,
+      "actual": 4,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Indexes created",
+      "expected": 4,
+      "actual": 4,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Total indexes including _id",
+      "expected": 5,
+      "actual": 5,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "CRUD read operations present",
+      "expected": "read stats",
+      "actual": true,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "CRUD update operations present",
+      "expected": "update stats",
+      "actual": true,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "CRUD delete operations present",
+      "expected": "delete stats",
+      "actual": true,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "name": "Live product collection has at least the 300 inserted products",
+      "expected": ">= 300",
+      "actual": 301,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "check_summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "output_files": [
+    "Activity_4_MongoDB/results/product_catalogue_results.json",
+    "Activity_4_MongoDB/results/product_documents.json"
+  ],
+  "screenshots": [],
+  "screenshot_note": "runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)",
+  "error": null
+}

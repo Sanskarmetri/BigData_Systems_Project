@@ -1,0 +1,3 @@
+window_id: 13733
+source: tty:/dev/ttys008
+note: auto-detected Terminal window 13733 via /dev/ttys008

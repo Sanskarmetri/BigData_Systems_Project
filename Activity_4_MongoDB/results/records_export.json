@@ -1,0 +1,6096 @@
+[
+  {
+    "patient_id": "PT-0001",
+    "name": "Zara Garcia",
+    "age": 35,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Sepsis",
+      "Migraine"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-26",
+    "discharge_date": "2026-03-29",
+    "length_of_stay": 3,
+    "bill_amount": 18224.4,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": [
+      "reviewed",
+      "vip"
+    ]
+  },
+  {
+    "patient_id": "PT-0002",
+    "name": "Ravi Garcia",
+    "age": 43,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma",
+      "Sepsis",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-04-29",
+    "discharge_date": "2026-05-13",
+    "length_of_stay": 14,
+    "bill_amount": 1525.01,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0003",
+    "name": "Liam Nguyen",
+    "age": 38,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-01-11",
+    "discharge_date": "2026-01-14",
+    "length_of_stay": 3,
+    "bill_amount": 10343.39,
+    "payment_status": "insurance",
+    "allergies": [
+      "aspirin",
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0004",
+    "name": "Nadia Sato",
+    "age": 38,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-09-01",
+    "discharge_date": "2026-09-05",
+    "length_of_stay": 4,
+    "bill_amount": 15548.15,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0005",
+    "name": "Ines Olsen",
+    "age": 46,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-03-23",
+    "discharge_date": "2026-03-28",
+    "length_of_stay": 5,
+    "bill_amount": 9016.63,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0006",
+    "name": "Sofia Muller",
+    "age": 74,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-06-06",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 19785.76,
+    "payment_status": "insurance",
+    "allergies": [
+      "aspirin",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0007",
+    "name": "Noah Nguyen",
+    "age": 75,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-09-09",
+    "discharge_date": "2026-09-13",
+    "length_of_stay": 4,
+    "bill_amount": 3152.56,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0008",
+    "name": "Liam Sato",
+    "age": 38,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-05-08",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 1766.49,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0009",
+    "name": "Kai Muller",
+    "age": 45,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-08-07",
+    "discharge_date": "2026-08-10",
+    "length_of_stay": 3,
+    "bill_amount": 45810.1,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0010",
+    "name": "Mia Ivanov",
+    "age": 78,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Fracture",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-08-04",
+    "discharge_date": "2026-08-06",
+    "length_of_stay": 2,
+    "bill_amount": 37824.79,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0011",
+    "name": "Zara Muller",
+    "age": 41,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Dehydration",
+      "Fracture"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-06",
+    "discharge_date": "2026-03-08",
+    "length_of_stay": 2,
+    "bill_amount": 29153.47,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0012",
+    "name": "Ravi Petrov",
+    "age": 67,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-02-02",
+    "discharge_date": "2026-02-05",
+    "length_of_stay": 3,
+    "bill_amount": 34969.89,
+    "payment_status": "insurance",
+    "allergies": [
+      "aspirin",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0013",
+    "name": "Lena Sato",
+    "age": 51,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-02-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 3451.99,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0014",
+    "name": "Ava Haddad",
+    "age": 68,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis",
+      "Migraine"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-06-12",
+    "discharge_date": "2026-06-17",
+    "length_of_stay": 5,
+    "bill_amount": 42084.1,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0015",
+    "name": "Ivan Rossi",
+    "age": 50,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-08-11",
+    "discharge_date": "2026-08-12",
+    "length_of_stay": 1,
+    "bill_amount": 30482.16,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0016",
+    "name": "Ines Nguyen",
+    "age": 70,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-03-30",
+    "discharge_date": "2026-04-03",
+    "length_of_stay": 4,
+    "bill_amount": 39665.64,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0017",
+    "name": "Lena Olsen",
+    "age": 25,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-04-14",
+    "discharge_date": "2026-04-16",
+    "length_of_stay": 2,
+    "bill_amount": 47191.5,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0018",
+    "name": "Ava Dubois",
+    "age": 50,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-04-16",
+    "discharge_date": "2026-04-21",
+    "length_of_stay": 5,
+    "bill_amount": 43228.72,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0019",
+    "name": "Kai Haddad",
+    "age": 41,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-05-23",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 5128.44,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0020",
+    "name": "Ines Silva",
+    "age": 13,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-08",
+    "discharge_date": "2026-07-09",
+    "length_of_stay": 1,
+    "bill_amount": 9474.6,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0021",
+    "name": "Nadia Ivanov",
+    "age": 43,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-03-11",
+    "discharge_date": "2026-03-15",
+    "length_of_stay": 4,
+    "bill_amount": 42459.6,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0022",
+    "name": "Emma Haddad",
+    "age": 47,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-04-07",
+    "discharge_date": "2026-04-09",
+    "length_of_stay": 2,
+    "bill_amount": 7722.15,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0023",
+    "name": "Zara Silva",
+    "age": 29,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-04-06",
+    "discharge_date": "2026-04-10",
+    "length_of_stay": 4,
+    "bill_amount": 7946.54,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0024",
+    "name": "Omar Garcia",
+    "age": 47,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-04-12",
+    "discharge_date": "2026-04-17",
+    "length_of_stay": 5,
+    "bill_amount": 1421.35,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0025",
+    "name": "Mia Sato",
+    "age": 55,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-08-15",
+    "discharge_date": "2026-08-22",
+    "length_of_stay": 7,
+    "bill_amount": 955.05,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0026",
+    "name": "Lena Nguyen",
+    "age": 46,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-03-24",
+    "discharge_date": "2026-03-26",
+    "length_of_stay": 2,
+    "bill_amount": 43724.73,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0027",
+    "name": "Omar Garcia",
+    "age": 72,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Pneumonia",
+      "Diabetes",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-05",
+    "discharge_date": "2026-07-09",
+    "length_of_stay": 4,
+    "bill_amount": 6265.08,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0028",
+    "name": "Ines Nguyen",
+    "age": 33,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-09-11",
+    "discharge_date": "2026-09-18",
+    "length_of_stay": 7,
+    "bill_amount": 10212.52,
+    "payment_status": "insurance",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0029",
+    "name": "Liam Silva",
+    "age": 86,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-06-04",
+    "discharge_date": "2026-06-09",
+    "length_of_stay": 5,
+    "bill_amount": 27846.88,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0030",
+    "name": "Ivan Dubois",
+    "age": 73,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-09-05",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 41589.69,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0031",
+    "name": "Ines Haddad",
+    "age": 29,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Appendicitis",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-08-23",
+    "discharge_date": "2026-08-30",
+    "length_of_stay": 7,
+    "bill_amount": 5378.84,
+    "payment_status": "pending",
+    "allergies": [
+      "latex",
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0032",
+    "name": "Omar Muller",
+    "age": 38,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-09-11",
+    "discharge_date": "2026-09-13",
+    "length_of_stay": 2,
+    "bill_amount": 3295.57,
+    "payment_status": "pending",
+    "allergies": [
+      "aspirin",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0033",
+    "name": "Sofia Muller",
+    "age": 46,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Asthma",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-04-30",
+    "discharge_date": "2026-05-04",
+    "length_of_stay": 4,
+    "bill_amount": 34629.27,
+    "payment_status": "insurance",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0034",
+    "name": "Ethan Muller",
+    "age": 71,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-08-21",
+    "discharge_date": "2026-08-31",
+    "length_of_stay": 10,
+    "bill_amount": 14659.18,
+    "payment_status": "insurance",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0035",
+    "name": "Mia Haddad",
+    "age": 31,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-01-06",
+    "discharge_date": "2026-01-10",
+    "length_of_stay": 4,
+    "bill_amount": 33746.71,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0036",
+    "name": "Ava Ivanov",
+    "age": 33,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-05-05",
+    "discharge_date": "2026-05-07",
+    "length_of_stay": 2,
+    "bill_amount": 42504.02,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0037",
+    "name": "Lena Dubois",
+    "age": 19,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis",
+      "Hypertension",
+      "Fracture"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-04",
+    "discharge_date": "2026-09-06",
+    "length_of_stay": 2,
+    "bill_amount": 18943.52,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0038",
+    "name": "Hugo Khan",
+    "age": 25,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-02-16",
+    "discharge_date": "2026-02-19",
+    "length_of_stay": 3,
+    "bill_amount": 2754.84,
+    "payment_status": "pending",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0039",
+    "name": "Ravi Ivanov",
+    "age": 58,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-08-31",
+    "discharge_date": "2026-09-02",
+    "length_of_stay": 2,
+    "bill_amount": 24341.28,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0040",
+    "name": "Omar Sato",
+    "age": 67,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes",
+      "Myocardial Infarction",
+      "Asthma"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-06-22",
+    "discharge_date": "2026-06-23",
+    "length_of_stay": 1,
+    "bill_amount": 33325.73,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0041",
+    "name": "Ines Petrov",
+    "age": 56,
+    "gender": "X",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Appendicitis",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-03-16",
+    "discharge_date": "2026-03-18",
+    "length_of_stay": 2,
+    "bill_amount": 39488.59,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0042",
+    "name": "Ava Rossi",
+    "age": 84,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-05-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 31390.89,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0043",
+    "name": "Ethan Petrov",
+    "age": 61,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-08-09",
+    "discharge_date": "2026-08-12",
+    "length_of_stay": 3,
+    "bill_amount": 5700.21,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0044",
+    "name": "Hugo Petrov",
+    "age": 54,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension",
+      "Asthma"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-02-26",
+    "discharge_date": "2026-02-28",
+    "length_of_stay": 2,
+    "bill_amount": 33812.78,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0045",
+    "name": "Omar Haddad",
+    "age": 39,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-06-10",
+    "discharge_date": "2026-06-20",
+    "length_of_stay": 10,
+    "bill_amount": 592.8,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0046",
+    "name": "Ines Muller",
+    "age": 12,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-04-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 29316.71,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0047",
+    "name": "Liam Rossi",
+    "age": 58,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-06-07",
+    "discharge_date": "2026-06-10",
+    "length_of_stay": 3,
+    "bill_amount": 37046.5,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0048",
+    "name": "Ivan Silva",
+    "age": 62,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-08-26",
+    "discharge_date": "2026-08-29",
+    "length_of_stay": 3,
+    "bill_amount": 43313.6,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0049",
+    "name": "Noah Nguyen",
+    "age": 61,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine",
+      "Fracture",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-03-03",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 37909.37,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0050",
+    "name": "Kai Dubois",
+    "age": 25,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-04-26",
+    "discharge_date": "2026-04-28",
+    "length_of_stay": 2,
+    "bill_amount": 25791.72,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0051",
+    "name": "Emma Sato",
+    "age": 47,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-05-04",
+    "discharge_date": "2026-05-07",
+    "length_of_stay": 3,
+    "bill_amount": 15490.69,
+    "payment_status": "pending",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0052",
+    "name": "Zara Khan",
+    "age": 34,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Migraine",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-04-28",
+    "discharge_date": "2026-05-03",
+    "length_of_stay": 5,
+    "bill_amount": 20569.12,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0053",
+    "name": "Noah Rossi",
+    "age": 53,
+    "gender": "X",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-02-14",
+    "discharge_date": "2026-02-24",
+    "length_of_stay": 10,
+    "bill_amount": 24708.93,
+    "payment_status": "insurance",
+    "allergies": [
+      "latex",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0054",
+    "name": "Hugo Ivanov",
+    "age": 43,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-23",
+    "discharge_date": "2026-07-25",
+    "length_of_stay": 2,
+    "bill_amount": 44741.7,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0055",
+    "name": "Liam Sato",
+    "age": 40,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-04-29",
+    "discharge_date": "2026-04-30",
+    "length_of_stay": 1,
+    "bill_amount": 41514.38,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0056",
+    "name": "Liam Haddad",
+    "age": 73,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-03-30",
+    "discharge_date": "2026-04-01",
+    "length_of_stay": 2,
+    "bill_amount": 8440.83,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0057",
+    "name": "Hugo Dubois",
+    "age": 40,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture",
+      "Asthma"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-03-26",
+    "discharge_date": "2026-03-28",
+    "length_of_stay": 2,
+    "bill_amount": 5143.71,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0058",
+    "name": "Hugo Silva",
+    "age": 41,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-15",
+    "discharge_date": "2026-07-22",
+    "length_of_stay": 7,
+    "bill_amount": 7413.32,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0059",
+    "name": "Liam Ivanov",
+    "age": 44,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-02-21",
+    "discharge_date": "2026-02-24",
+    "length_of_stay": 3,
+    "bill_amount": 11903.35,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0060",
+    "name": "Sofia Sato",
+    "age": 77,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-08-11",
+    "discharge_date": "2026-08-14",
+    "length_of_stay": 3,
+    "bill_amount": 1663.86,
+    "payment_status": "pending",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0061",
+    "name": "Kai Khan",
+    "age": 62,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Asthma",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-09-12",
+    "discharge_date": "2026-09-26",
+    "length_of_stay": 14,
+    "bill_amount": 9985.5,
+    "payment_status": "pending",
+    "allergies": [
+      "aspirin",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0062",
+    "name": "Omar Ivanov",
+    "age": 63,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-09-22",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 1307.15,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0063",
+    "name": "Liam Petrov",
+    "age": 49,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension",
+      "Appendicitis",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-07-23",
+    "discharge_date": "2026-07-27",
+    "length_of_stay": 4,
+    "bill_amount": 38353.74,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0064",
+    "name": "Hugo Dubois",
+    "age": 10,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-09-02",
+    "discharge_date": "2026-09-09",
+    "length_of_stay": 7,
+    "bill_amount": 28048.14,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0065",
+    "name": "Kai Garcia",
+    "age": 79,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-06-07",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 38023.87,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0066",
+    "name": "Emma Haddad",
+    "age": 45,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-14",
+    "discharge_date": "2026-02-21",
+    "length_of_stay": 7,
+    "bill_amount": 10751.24,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0067",
+    "name": "Kai Silva",
+    "age": 82,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Appendicitis",
+      "Fracture",
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-03-26",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 23168.07,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0068",
+    "name": "Lena Ivanov",
+    "age": 68,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-07-07",
+    "discharge_date": "2026-07-17",
+    "length_of_stay": 10,
+    "bill_amount": 18774.91,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0069",
+    "name": "Ines Haddad",
+    "age": 48,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Dehydration",
+      "Asthma"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-01-17",
+    "discharge_date": "2026-01-27",
+    "length_of_stay": 10,
+    "bill_amount": 35770.3,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0070",
+    "name": "Nadia Ivanov",
+    "age": 66,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-22",
+    "discharge_date": "2026-03-26",
+    "length_of_stay": 4,
+    "bill_amount": 16666.75,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0071",
+    "name": "Zara Khan",
+    "age": 9,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-08-07",
+    "discharge_date": "2026-08-21",
+    "length_of_stay": 14,
+    "bill_amount": 21507.59,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0072",
+    "name": "Emma Olsen",
+    "age": 29,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-09-05",
+    "discharge_date": "2026-09-07",
+    "length_of_stay": 2,
+    "bill_amount": 42511.68,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0073",
+    "name": "Ravi Dubois",
+    "age": 50,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-06-11",
+    "discharge_date": "2026-06-12",
+    "length_of_stay": 1,
+    "bill_amount": 28978.46,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0074",
+    "name": "Ines Petrov",
+    "age": 56,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-02-28",
+    "discharge_date": "2026-03-07",
+    "length_of_stay": 7,
+    "bill_amount": 7971.52,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0075",
+    "name": "Omar Muller",
+    "age": 45,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-09-09",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 27340.51,
+    "payment_status": "insurance",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0076",
+    "name": "Lena Muller",
+    "age": 60,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Migraine",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-06-08",
+    "discharge_date": "2026-06-15",
+    "length_of_stay": 7,
+    "bill_amount": 34525.59,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0077",
+    "name": "Lena Haddad",
+    "age": 24,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-01-21",
+    "discharge_date": "2026-01-24",
+    "length_of_stay": 3,
+    "bill_amount": 34321.02,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0078",
+    "name": "Ethan Dubois",
+    "age": 60,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-01-19",
+    "discharge_date": "2026-01-21",
+    "length_of_stay": 2,
+    "bill_amount": 38998.83,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0079",
+    "name": "Ivan Garcia",
+    "age": 28,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-06-29",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 7275.78,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0080",
+    "name": "Ines Olsen",
+    "age": 71,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-05-26",
+    "discharge_date": "2026-06-02",
+    "length_of_stay": 7,
+    "bill_amount": 23453.87,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0081",
+    "name": "Kai Rossi",
+    "age": 54,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-03-19",
+    "discharge_date": "2026-03-22",
+    "length_of_stay": 3,
+    "bill_amount": 31538.65,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0082",
+    "name": "Mia Sato",
+    "age": 23,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-08-16",
+    "discharge_date": "2026-08-19",
+    "length_of_stay": 3,
+    "bill_amount": 3543.71,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0083",
+    "name": "Omar Sato",
+    "age": 47,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-02-20",
+    "discharge_date": "2026-02-24",
+    "length_of_stay": 4,
+    "bill_amount": 600.39,
+    "payment_status": "pending",
+    "allergies": [
+      "iodine",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0084",
+    "name": "Kai Rossi",
+    "age": 63,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-05-07",
+    "discharge_date": "2026-05-11",
+    "length_of_stay": 4,
+    "bill_amount": 7069.55,
+    "payment_status": "insurance",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0085",
+    "name": "Ivan Khan",
+    "age": 49,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-09-17",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 44493.09,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0086",
+    "name": "Zara Sato",
+    "age": 7,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Fracture",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-01-21",
+    "discharge_date": "2026-01-25",
+    "length_of_stay": 4,
+    "bill_amount": 33770.65,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0087",
+    "name": "Sofia Khan",
+    "age": 60,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-09-25",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 15821.53,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0088",
+    "name": "Liam Nguyen",
+    "age": 11,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-25",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 44030.81,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0089",
+    "name": "Noah Olsen",
+    "age": 22,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-03-22",
+    "discharge_date": "2026-03-24",
+    "length_of_stay": 2,
+    "bill_amount": 34403.28,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0090",
+    "name": "Ethan Muller",
+    "age": 32,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-07-12",
+    "discharge_date": "2026-07-15",
+    "length_of_stay": 3,
+    "bill_amount": 927.52,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0092",
+    "name": "Ava Olsen",
+    "age": 45,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-06-02",
+    "discharge_date": "2026-06-04",
+    "length_of_stay": 2,
+    "bill_amount": 22246.79,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0093",
+    "name": "Liam Muller",
+    "age": 53,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-06-23",
+    "discharge_date": "2026-06-25",
+    "length_of_stay": 2,
+    "bill_amount": 39775.83,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0094",
+    "name": "Ivan Dubois",
+    "age": 41,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-03",
+    "discharge_date": "2026-03-04",
+    "length_of_stay": 1,
+    "bill_amount": 9041.19,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0095",
+    "name": "Nadia Muller",
+    "age": 45,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-19",
+    "discharge_date": "2026-07-21",
+    "length_of_stay": 2,
+    "bill_amount": 25653.98,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0096",
+    "name": "Omar Nguyen",
+    "age": 63,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-06-25",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 12413.43,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0097",
+    "name": "Emma Haddad",
+    "age": 28,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-26",
+    "discharge_date": "2026-03-30",
+    "length_of_stay": 4,
+    "bill_amount": 6950.95,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0098",
+    "name": "Omar Dubois",
+    "age": 45,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes",
+      "Asthma"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-12",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 1541.89,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0099",
+    "name": "Ava Nguyen",
+    "age": 27,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration",
+      "Fracture"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-05-30",
+    "discharge_date": "2026-06-02",
+    "length_of_stay": 3,
+    "bill_amount": 36279.48,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0100",
+    "name": "Liam Khan",
+    "age": 45,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-03-05",
+    "discharge_date": "2026-03-07",
+    "length_of_stay": 2,
+    "bill_amount": 6795.88,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0101",
+    "name": "Mia Olsen",
+    "age": 38,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Fracture",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-11",
+    "discharge_date": "2026-02-12",
+    "length_of_stay": 1,
+    "bill_amount": 2860.54,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0102",
+    "name": "Ivan Garcia",
+    "age": 55,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-03-02",
+    "discharge_date": "2026-03-05",
+    "length_of_stay": 3,
+    "bill_amount": 13133.48,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0103",
+    "name": "Ivan Sato",
+    "age": 29,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Diabetes",
+      "Asthma"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-04-03",
+    "discharge_date": "2026-04-06",
+    "length_of_stay": 3,
+    "bill_amount": 29913.13,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0104",
+    "name": "Noah Dubois",
+    "age": 31,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Dehydration",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-08-05",
+    "discharge_date": "2026-08-09",
+    "length_of_stay": 4,
+    "bill_amount": 31385.83,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0105",
+    "name": "Omar Ivanov",
+    "age": 18,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis",
+      "Fracture",
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-07",
+    "discharge_date": "2026-02-11",
+    "length_of_stay": 4,
+    "bill_amount": 19287.73,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0106",
+    "name": "Omar Sato",
+    "age": 42,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-02-22",
+    "discharge_date": "2026-03-01",
+    "length_of_stay": 7,
+    "bill_amount": 28664.65,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0107",
+    "name": "Ava Garcia",
+    "age": 60,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-24",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 34264.96,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0108",
+    "name": "Ava Rossi",
+    "age": 56,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Dehydration",
+      "Migraine"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-27",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 45239.08,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0109",
+    "name": "Ava Ivanov",
+    "age": 58,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis",
+      "Migraine"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-27",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 34208.38,
+    "payment_status": "insurance",
+    "allergies": [
+      "latex",
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0110",
+    "name": "Ravi Silva",
+    "age": 47,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma",
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-02-13",
+    "discharge_date": "2026-02-18",
+    "length_of_stay": 5,
+    "bill_amount": 16458.08,
+    "payment_status": "pending",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0113",
+    "name": "Ivan Garcia",
+    "age": 35,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-01-09",
+    "discharge_date": "2026-01-10",
+    "length_of_stay": 1,
+    "bill_amount": 44738.41,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0114",
+    "name": "Mia Nguyen",
+    "age": 42,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes",
+      "Fracture"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-07-11",
+    "discharge_date": "2026-07-13",
+    "length_of_stay": 2,
+    "bill_amount": 27692.33,
+    "payment_status": "insurance",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0115",
+    "name": "Ava Sato",
+    "age": 28,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-02-13",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 33512.75,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0116",
+    "name": "Ravi Dubois",
+    "age": 53,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-08-23",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 47333.89,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0117",
+    "name": "Lena Khan",
+    "age": 53,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Hypertension",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-04-13",
+    "discharge_date": "2026-04-20",
+    "length_of_stay": 7,
+    "bill_amount": 15465.97,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0118",
+    "name": "Liam Garcia",
+    "age": 35,
+    "gender": "X",
+    "ward": "ICU",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-05-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 11282.08,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0119",
+    "name": "Lena Khan",
+    "age": 31,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-04-08",
+    "discharge_date": "2026-04-22",
+    "length_of_stay": 14,
+    "bill_amount": 33516.01,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0120",
+    "name": "Emma Haddad",
+    "age": 58,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-08-12",
+    "discharge_date": "2026-08-15",
+    "length_of_stay": 3,
+    "bill_amount": 18835.98,
+    "payment_status": "pending",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0121",
+    "name": "Nadia Nguyen",
+    "age": 66,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Appendicitis",
+      "Diabetes",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-08-08",
+    "discharge_date": "2026-08-11",
+    "length_of_stay": 3,
+    "bill_amount": 39799.06,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0122",
+    "name": "Ivan Ivanov",
+    "age": 17,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Sepsis",
+      "Fracture"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-07-09",
+    "discharge_date": "2026-07-11",
+    "length_of_stay": 2,
+    "bill_amount": 12869.62,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0124",
+    "name": "Emma Sato",
+    "age": 28,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-08-15",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 39250.44,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0125",
+    "name": "Ines Dubois",
+    "age": 56,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-08",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 20718.63,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0126",
+    "name": "Kai Rossi",
+    "age": 49,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-01-07",
+    "discharge_date": "2026-01-09",
+    "length_of_stay": 2,
+    "bill_amount": 3833.07,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0127",
+    "name": "Lena Olsen",
+    "age": 31,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Migraine",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-02-11",
+    "discharge_date": "2026-02-15",
+    "length_of_stay": 4,
+    "bill_amount": 4019.83,
+    "payment_status": "pending",
+    "allergies": [
+      "penicillin",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0128",
+    "name": "Mia Garcia",
+    "age": 53,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-09-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 39078.78,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0129",
+    "name": "Mia Dubois",
+    "age": 53,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-03-21",
+    "discharge_date": "2026-03-23",
+    "length_of_stay": 2,
+    "bill_amount": 34323.39,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0130",
+    "name": "Emma Muller",
+    "age": 56,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-05-01",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 9900.16,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0131",
+    "name": "Liam Nguyen",
+    "age": 32,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Dehydration",
+      "Myocardial Infarction",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-01-11",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 23367.08,
+    "payment_status": "insurance",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0132",
+    "name": "Lena Dubois",
+    "age": 45,
+    "gender": "X",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-08-22",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 7562.16,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0133",
+    "name": "Ravi Dubois",
+    "age": 56,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-02-16",
+    "discharge_date": "2026-02-18",
+    "length_of_stay": 2,
+    "bill_amount": 7210.42,
+    "payment_status": "pending",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0134",
+    "name": "Ines Haddad",
+    "age": 25,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-09-05",
+    "discharge_date": "2026-09-19",
+    "length_of_stay": 14,
+    "bill_amount": 35287.27,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0135",
+    "name": "Mia Garcia",
+    "age": 46,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-09-15",
+    "discharge_date": "2026-09-17",
+    "length_of_stay": 2,
+    "bill_amount": 33744.81,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0136",
+    "name": "Ravi Silva",
+    "age": 52,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension",
+      "Sepsis",
+      "Fracture"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-08-29",
+    "discharge_date": "2026-09-02",
+    "length_of_stay": 4,
+    "bill_amount": 15527.75,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0137",
+    "name": "Lena Petrov",
+    "age": 40,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-04-08",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 26504.76,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0138",
+    "name": "Omar Muller",
+    "age": 30,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-04-13",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 4346.26,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0139",
+    "name": "Liam Dubois",
+    "age": 64,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-06-26",
+    "discharge_date": "2026-06-27",
+    "length_of_stay": 1,
+    "bill_amount": 34185.97,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0140",
+    "name": "Mia Olsen",
+    "age": 79,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-06-05",
+    "discharge_date": "2026-06-12",
+    "length_of_stay": 7,
+    "bill_amount": 7298.78,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0141",
+    "name": "Nadia Ivanov",
+    "age": 73,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Migraine",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-03-02",
+    "discharge_date": "2026-03-05",
+    "length_of_stay": 3,
+    "bill_amount": 40396.49,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0142",
+    "name": "Sofia Olsen",
+    "age": 61,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Migraine",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-08-04",
+    "discharge_date": "2026-08-05",
+    "length_of_stay": 1,
+    "bill_amount": 30707.61,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0143",
+    "name": "Zara Ivanov",
+    "age": 24,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Asthma",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-12",
+    "discharge_date": "2026-09-14",
+    "length_of_stay": 2,
+    "bill_amount": 18733.61,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts",
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0144",
+    "name": "Noah Ivanov",
+    "age": 68,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-02-05",
+    "discharge_date": "2026-02-15",
+    "length_of_stay": 10,
+    "bill_amount": 34181.77,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0145",
+    "name": "Liam Khan",
+    "age": 58,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-04-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 22968.13,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0146",
+    "name": "Zara Nguyen",
+    "age": 20,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-06-15",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 35090.16,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0147",
+    "name": "Liam Muller",
+    "age": 41,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-01-07",
+    "discharge_date": "2026-01-10",
+    "length_of_stay": 3,
+    "bill_amount": 45940.65,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0148",
+    "name": "Emma Muller",
+    "age": 32,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-05-18",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 45244.81,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0149",
+    "name": "Kai Ivanov",
+    "age": 10,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-09-04",
+    "discharge_date": "2026-09-07",
+    "length_of_stay": 3,
+    "bill_amount": 3989.87,
+    "payment_status": "pending",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0150",
+    "name": "Ivan Muller",
+    "age": 44,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-07-31",
+    "discharge_date": "2026-08-07",
+    "length_of_stay": 7,
+    "bill_amount": 38780.35,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0151",
+    "name": "Ava Olsen",
+    "age": 14,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Fracture",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-06-06",
+    "discharge_date": "2026-06-07",
+    "length_of_stay": 1,
+    "bill_amount": 15882.52,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0152",
+    "name": "Ines Nguyen",
+    "age": 83,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-03-13",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 33916.71,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0153",
+    "name": "Mia Muller",
+    "age": 14,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-07-26",
+    "discharge_date": "2026-08-02",
+    "length_of_stay": 7,
+    "bill_amount": 2005.79,
+    "payment_status": "pending",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0154",
+    "name": "Ivan Petrov",
+    "age": 64,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia",
+      "Migraine"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-08-23",
+    "discharge_date": "2026-08-26",
+    "length_of_stay": 3,
+    "bill_amount": 18699.5,
+    "payment_status": "pending",
+    "allergies": [
+      "iodine",
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0155",
+    "name": "Noah Muller",
+    "age": 35,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-04-03",
+    "discharge_date": "2026-04-05",
+    "length_of_stay": 2,
+    "bill_amount": 12098.47,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0156",
+    "name": "Hugo Olsen",
+    "age": 42,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-07-18",
+    "discharge_date": "2026-07-21",
+    "length_of_stay": 3,
+    "bill_amount": 23457.53,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0157",
+    "name": "Sofia Dubois",
+    "age": 70,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-07-10",
+    "discharge_date": "2026-07-17",
+    "length_of_stay": 7,
+    "bill_amount": 3351.38,
+    "payment_status": "pending",
+    "allergies": [
+      "latex",
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0158",
+    "name": "Ines Ivanov",
+    "age": 62,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-06-01",
+    "discharge_date": "2026-06-05",
+    "length_of_stay": 4,
+    "bill_amount": 10246.57,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0159",
+    "name": "Emma Nguyen",
+    "age": 51,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-06-29",
+    "discharge_date": "2026-07-02",
+    "length_of_stay": 3,
+    "bill_amount": 21280.18,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0160",
+    "name": "Sofia Silva",
+    "age": 40,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-05-07",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 28873.5,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0162",
+    "name": "Lena Muller",
+    "age": 31,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-09-03",
+    "discharge_date": "2026-09-05",
+    "length_of_stay": 2,
+    "bill_amount": 38775.66,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0163",
+    "name": "Omar Garcia",
+    "age": 31,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-04-01",
+    "discharge_date": "2026-04-06",
+    "length_of_stay": 5,
+    "bill_amount": 16475.5,
+    "payment_status": "pending",
+    "allergies": [
+      "penicillin",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0164",
+    "name": "Noah Ivanov",
+    "age": 75,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Migraine",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-09-22",
+    "discharge_date": "2026-10-06",
+    "length_of_stay": 14,
+    "bill_amount": 5709.17,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0165",
+    "name": "Noah Ivanov",
+    "age": 28,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-07-15",
+    "discharge_date": "2026-07-17",
+    "length_of_stay": 2,
+    "bill_amount": 14225.92,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0166",
+    "name": "Kai Rossi",
+    "age": 74,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-04-12",
+    "discharge_date": "2026-04-14",
+    "length_of_stay": 2,
+    "bill_amount": 1834.71,
+    "payment_status": "pending",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0167",
+    "name": "Liam Haddad",
+    "age": 35,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes",
+      "Dehydration",
+      "Fracture"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-03-04",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 29252.79,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0168",
+    "name": "Zara Petrov",
+    "age": 30,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-03-22",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 1877.15,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0169",
+    "name": "Emma Nguyen",
+    "age": 28,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-07-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 27861.21,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0170",
+    "name": "Liam Garcia",
+    "age": 72,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-01-18",
+    "discharge_date": "2026-01-28",
+    "length_of_stay": 10,
+    "bill_amount": 6712.36,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0171",
+    "name": "Lena Haddad",
+    "age": 61,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-13",
+    "discharge_date": "2026-07-18",
+    "length_of_stay": 5,
+    "bill_amount": 15339.15,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0172",
+    "name": "Sofia Rossi",
+    "age": 72,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Appendicitis",
+      "Myocardial Infarction",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-03-20",
+    "discharge_date": "2026-03-21",
+    "length_of_stay": 1,
+    "bill_amount": 28386.97,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0173",
+    "name": "Kai Petrov",
+    "age": 39,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Fracture",
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-07-07",
+    "discharge_date": "2026-07-11",
+    "length_of_stay": 4,
+    "bill_amount": 662.42,
+    "payment_status": "pending",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0174",
+    "name": "Ivan Silva",
+    "age": 46,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-06-03",
+    "discharge_date": "2026-06-06",
+    "length_of_stay": 3,
+    "bill_amount": 42659.56,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts",
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0176",
+    "name": "Hugo Petrov",
+    "age": 48,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-04-24",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 34276.99,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0177",
+    "name": "Hugo Ivanov",
+    "age": 32,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-03-12",
+    "discharge_date": "2026-03-13",
+    "length_of_stay": 1,
+    "bill_amount": 31184.4,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0178",
+    "name": "Lena Rossi",
+    "age": 68,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Appendicitis",
+      "Migraine"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-08-02",
+    "discharge_date": "2026-08-09",
+    "length_of_stay": 7,
+    "bill_amount": 17271.99,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0179",
+    "name": "Omar Garcia",
+    "age": 50,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Migraine"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-02-15",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 38144.5,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin",
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0180",
+    "name": "Mia Khan",
+    "age": 15,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis",
+      "Fracture"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-01-22",
+    "discharge_date": "2026-01-23",
+    "length_of_stay": 1,
+    "bill_amount": 18165.15,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0181",
+    "name": "Ravi Dubois",
+    "age": 22,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Fracture",
+      "Migraine"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-05-25",
+    "discharge_date": "2026-05-26",
+    "length_of_stay": 1,
+    "bill_amount": 18000.1,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0182",
+    "name": "Hugo Khan",
+    "age": 38,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-07-07",
+    "discharge_date": "2026-07-09",
+    "length_of_stay": 2,
+    "bill_amount": 46235.15,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0183",
+    "name": "Ivan Khan",
+    "age": 42,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-05-18",
+    "discharge_date": "2026-05-23",
+    "length_of_stay": 5,
+    "bill_amount": 34565.2,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0184",
+    "name": "Kai Garcia",
+    "age": 20,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-03-14",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 6292.06,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0185",
+    "name": "Ravi Rossi",
+    "age": 33,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-03-02",
+    "discharge_date": "2026-03-06",
+    "length_of_stay": 4,
+    "bill_amount": 16394.11,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0186",
+    "name": "Kai Dubois",
+    "age": 34,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-03-06",
+    "discharge_date": "2026-03-13",
+    "length_of_stay": 7,
+    "bill_amount": 17049.53,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0187",
+    "name": "Ivan Ivanov",
+    "age": 76,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-01-29",
+    "discharge_date": "2026-02-03",
+    "length_of_stay": 5,
+    "bill_amount": 28853.43,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0188",
+    "name": "Nadia Muller",
+    "age": 52,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-07-09",
+    "discharge_date": "2026-07-12",
+    "length_of_stay": 3,
+    "bill_amount": 20979.71,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0189",
+    "name": "Omar Khan",
+    "age": 47,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia",
+      "Asthma"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-08-03",
+    "discharge_date": "2026-08-13",
+    "length_of_stay": 10,
+    "bill_amount": 45157.65,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0190",
+    "name": "Omar Silva",
+    "age": 48,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-02-22",
+    "discharge_date": "2026-02-27",
+    "length_of_stay": 5,
+    "bill_amount": 38420.6,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0192",
+    "name": "Ethan Rossi",
+    "age": 43,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-07-28",
+    "discharge_date": "2026-08-01",
+    "length_of_stay": 4,
+    "bill_amount": 17444.39,
+    "payment_status": "pending",
+    "allergies": [
+      "latex",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0193",
+    "name": "Lena Rossi",
+    "age": 20,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-04-26",
+    "discharge_date": "2026-04-27",
+    "length_of_stay": 1,
+    "bill_amount": 42260.66,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0194",
+    "name": "Hugo Silva",
+    "age": 51,
+    "gender": "X",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma",
+      "Fracture"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-01-11",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 10930.88,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0195",
+    "name": "Kai Olsen",
+    "age": 31,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Appendicitis",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-02-24",
+    "discharge_date": "2026-03-01",
+    "length_of_stay": 5,
+    "bill_amount": 20443.63,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0196",
+    "name": "Nadia Sato",
+    "age": 38,
+    "gender": "X",
+    "ward": "ICU",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-06-15",
+    "discharge_date": "2026-06-22",
+    "length_of_stay": 7,
+    "bill_amount": 10093.25,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0197",
+    "name": "Nadia Petrov",
+    "age": 15,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-07-31",
+    "discharge_date": "2026-08-10",
+    "length_of_stay": 10,
+    "bill_amount": 4779.08,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0198",
+    "name": "Omar Sato",
+    "age": 84,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Fracture",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-08-28",
+    "discharge_date": "2026-08-29",
+    "length_of_stay": 1,
+    "bill_amount": 6830.53,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0199",
+    "name": "Ethan Ivanov",
+    "age": 20,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Pneumonia",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-05-02",
+    "discharge_date": "2026-05-12",
+    "length_of_stay": 10,
+    "bill_amount": 46185.97,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0200",
+    "name": "Emma Muller",
+    "age": 34,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Hypertension",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-09-07",
+    "discharge_date": "2026-09-12",
+    "length_of_stay": 5,
+    "bill_amount": 22832.93,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0201",
+    "name": "Kai Rossi",
+    "age": 23,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-06-30",
+    "discharge_date": "2026-07-05",
+    "length_of_stay": 5,
+    "bill_amount": 46878.54,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0202",
+    "name": "Ravi Haddad",
+    "age": 24,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-07-17",
+    "discharge_date": "2026-07-18",
+    "length_of_stay": 1,
+    "bill_amount": 14934.73,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0203",
+    "name": "Nadia Petrov",
+    "age": 62,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-16",
+    "discharge_date": "2026-03-26",
+    "length_of_stay": 10,
+    "bill_amount": 15698.0,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0204",
+    "name": "Noah Petrov",
+    "age": 32,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-07-20",
+    "discharge_date": "2026-07-22",
+    "length_of_stay": 2,
+    "bill_amount": 25610.21,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0205",
+    "name": "Emma Ivanov",
+    "age": 40,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Fracture",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-01-07",
+    "discharge_date": "2026-01-08",
+    "length_of_stay": 1,
+    "bill_amount": 28430.2,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0206",
+    "name": "Ravi Haddad",
+    "age": 22,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-03-09",
+    "discharge_date": "2026-03-12",
+    "length_of_stay": 3,
+    "bill_amount": 15915.5,
+    "payment_status": "pending",
+    "allergies": [
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0207",
+    "name": "Nadia Garcia",
+    "age": 69,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-07-11",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 20717.55,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0208",
+    "name": "Zara Nguyen",
+    "age": 45,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-05-18",
+    "discharge_date": "2026-05-25",
+    "length_of_stay": 7,
+    "bill_amount": 37829.27,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0209",
+    "name": "Nadia Dubois",
+    "age": 42,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-08-25",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 5549.09,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0210",
+    "name": "Ethan Garcia",
+    "age": 10,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Migraine",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-07-22",
+    "discharge_date": "2026-07-29",
+    "length_of_stay": 7,
+    "bill_amount": 25835.28,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0211",
+    "name": "Ethan Petrov",
+    "age": 36,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-08-15",
+    "discharge_date": "2026-08-20",
+    "length_of_stay": 5,
+    "bill_amount": 15788.24,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0212",
+    "name": "Ethan Dubois",
+    "age": 74,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-01-07",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 42555.08,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0213",
+    "name": "Emma Rossi",
+    "age": 67,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine",
+      "Asthma"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-05-03",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 13630.6,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0214",
+    "name": "Liam Rossi",
+    "age": 87,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Myocardial Infarction",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-03-12",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 6198.1,
+    "payment_status": "pending",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0215",
+    "name": "Omar Haddad",
+    "age": 13,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia",
+      "Sepsis",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-08-19",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 24176.15,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0216",
+    "name": "Kai Silva",
+    "age": 56,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-15",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 3621.83,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0217",
+    "name": "Ines Nguyen",
+    "age": 46,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-08-30",
+    "discharge_date": "2026-09-02",
+    "length_of_stay": 3,
+    "bill_amount": 4989.79,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0218",
+    "name": "Lena Garcia",
+    "age": 67,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-05-19",
+    "discharge_date": "2026-05-29",
+    "length_of_stay": 10,
+    "bill_amount": 36385.67,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0219",
+    "name": "Lena Silva",
+    "age": 5,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-07-24",
+    "discharge_date": "2026-07-25",
+    "length_of_stay": 1,
+    "bill_amount": 7474.36,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0220",
+    "name": "Nadia Muller",
+    "age": 47,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension",
+      "Asthma"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-05-22",
+    "discharge_date": "2026-06-01",
+    "length_of_stay": 10,
+    "bill_amount": 41222.01,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0221",
+    "name": "Lena Rossi",
+    "age": 56,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-02-28",
+    "discharge_date": "2026-03-01",
+    "length_of_stay": 1,
+    "bill_amount": 11616.46,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0222",
+    "name": "Mia Garcia",
+    "age": 62,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Diabetes",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 27009.59,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0223",
+    "name": "Liam Khan",
+    "age": 55,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-06-09",
+    "discharge_date": "2026-06-11",
+    "length_of_stay": 2,
+    "bill_amount": 30844.99,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0224",
+    "name": "Nadia Dubois",
+    "age": 69,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Diabetes",
+      "Fracture"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-01-20",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 45410.11,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0225",
+    "name": "Kai Petrov",
+    "age": 54,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-04-03",
+    "discharge_date": "2026-04-05",
+    "length_of_stay": 2,
+    "bill_amount": 7571.75,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0226",
+    "name": "Ivan Sato",
+    "age": 29,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-06-23",
+    "discharge_date": "2026-06-28",
+    "length_of_stay": 5,
+    "bill_amount": 1778.04,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0227",
+    "name": "Noah Garcia",
+    "age": 7,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-01-21",
+    "discharge_date": "2026-02-04",
+    "length_of_stay": 14,
+    "bill_amount": 25313.87,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0228",
+    "name": "Ines Petrov",
+    "age": 47,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-06-09",
+    "discharge_date": "2026-06-11",
+    "length_of_stay": 2,
+    "bill_amount": 15319.52,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0229",
+    "name": "Emma Olsen",
+    "age": 73,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-05-06",
+    "discharge_date": "2026-05-13",
+    "length_of_stay": 7,
+    "bill_amount": 38603.13,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin",
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0230",
+    "name": "Nadia Olsen",
+    "age": 17,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-08-26",
+    "discharge_date": "2026-08-27",
+    "length_of_stay": 1,
+    "bill_amount": 12593.41,
+    "payment_status": "pending",
+    "allergies": [
+      "iodine",
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0231",
+    "name": "Ava Muller",
+    "age": 57,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-09-05",
+    "discharge_date": "2026-09-09",
+    "length_of_stay": 4,
+    "bill_amount": 45497.85,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0233",
+    "name": "Ines Silva",
+    "age": 34,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-05-21",
+    "discharge_date": "2026-05-23",
+    "length_of_stay": 2,
+    "bill_amount": 30105.59,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0234",
+    "name": "Mia Muller",
+    "age": 29,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-01-03",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 18081.62,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0235",
+    "name": "Sofia Khan",
+    "age": 57,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-12",
+    "discharge_date": "2026-02-15",
+    "length_of_stay": 3,
+    "bill_amount": 40215.94,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0236",
+    "name": "Ava Ivanov",
+    "age": 37,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-07-01",
+    "discharge_date": "2026-07-08",
+    "length_of_stay": 7,
+    "bill_amount": 2619.5,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0237",
+    "name": "Kai Dubois",
+    "age": 43,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-08-17",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 37497.56,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0238",
+    "name": "Hugo Khan",
+    "age": 45,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-06-19",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 10039.81,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0239",
+    "name": "Ava Olsen",
+    "age": 9,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-06-17",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 6228.24,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0240",
+    "name": "Nadia Rossi",
+    "age": 50,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Appendicitis",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-07-29",
+    "discharge_date": "2026-08-08",
+    "length_of_stay": 10,
+    "bill_amount": 23734.96,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0241",
+    "name": "Ravi Nguyen",
+    "age": 51,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-03-30",
+    "discharge_date": "2026-03-31",
+    "length_of_stay": 1,
+    "bill_amount": 5117.33,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0242",
+    "name": "Emma Silva",
+    "age": 65,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-12",
+    "discharge_date": "2026-02-16",
+    "length_of_stay": 4,
+    "bill_amount": 37051.43,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0243",
+    "name": "Omar Muller",
+    "age": 45,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-09-07",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 34177.07,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0244",
+    "name": "Ivan Dubois",
+    "age": 66,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Appendicitis",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-04-19",
+    "discharge_date": "2026-04-22",
+    "length_of_stay": 3,
+    "bill_amount": 36211.47,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0245",
+    "name": "Ethan Olsen",
+    "age": 49,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-04-15",
+    "discharge_date": "2026-04-19",
+    "length_of_stay": 4,
+    "bill_amount": 14546.88,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0246",
+    "name": "Sofia Sato",
+    "age": 28,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Fracture"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-05-11",
+    "discharge_date": "2026-05-16",
+    "length_of_stay": 5,
+    "bill_amount": 41621.98,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0247",
+    "name": "Liam Nguyen",
+    "age": 51,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-07-05",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 19704.2,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0248",
+    "name": "Kai Haddad",
+    "age": 46,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-01-08",
+    "discharge_date": "2026-01-18",
+    "length_of_stay": 10,
+    "bill_amount": 27150.86,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0249",
+    "name": "Ivan Ivanov",
+    "age": 58,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-07",
+    "discharge_date": "2026-02-12",
+    "length_of_stay": 5,
+    "bill_amount": 29910.36,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin",
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0250",
+    "name": "Ravi Dubois",
+    "age": 43,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-27",
+    "discharge_date": "2026-03-06",
+    "length_of_stay": 7,
+    "bill_amount": 24903.41,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0251",
+    "name": "Omar Khan",
+    "age": 31,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Dehydration",
+      "Asthma"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-05-22",
+    "discharge_date": "2026-05-24",
+    "length_of_stay": 2,
+    "bill_amount": 2430.5,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0253",
+    "name": "Kai Rossi",
+    "age": 41,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-27",
+    "discharge_date": "2026-09-29",
+    "length_of_stay": 2,
+    "bill_amount": 36300.07,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0254",
+    "name": "Ivan Khan",
+    "age": 40,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-04-03",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 36009.67,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0255",
+    "name": "Liam Rossi",
+    "age": 11,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Hypertension",
+      "Fracture"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-03-12",
+    "discharge_date": "2026-03-16",
+    "length_of_stay": 4,
+    "bill_amount": 39209.02,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0256",
+    "name": "Ivan Khan",
+    "age": 38,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-05-22",
+    "discharge_date": "2026-05-29",
+    "length_of_stay": 7,
+    "bill_amount": 47907.6,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0257",
+    "name": "Mia Dubois",
+    "age": 63,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma",
+      "Hypertension",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-01-08",
+    "discharge_date": "2026-01-15",
+    "length_of_stay": 7,
+    "bill_amount": 38338.38,
+    "payment_status": "paid",
+    "allergies": [
+      "penicillin",
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0258",
+    "name": "Hugo Petrov",
+    "age": 46,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-02-05",
+    "discharge_date": "2026-02-09",
+    "length_of_stay": 4,
+    "bill_amount": 16416.2,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0259",
+    "name": "Ethan Silva",
+    "age": 17,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-09-02",
+    "discharge_date": "2026-09-12",
+    "length_of_stay": 10,
+    "bill_amount": 46507.9,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0260",
+    "name": "Emma Petrov",
+    "age": 68,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Fracture",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-07-27",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 31631.05,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0261",
+    "name": "Ivan Haddad",
+    "age": 21,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia",
+      "Dehydration"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-08-20",
+    "discharge_date": "2026-08-23",
+    "length_of_stay": 3,
+    "bill_amount": 40992.27,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0262",
+    "name": "Ethan Ivanov",
+    "age": 51,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Appendicitis",
+      "Fracture",
+      "Asthma"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-02-05",
+    "discharge_date": "2026-02-06",
+    "length_of_stay": 1,
+    "bill_amount": 23573.4,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0263",
+    "name": "Kai Khan",
+    "age": 66,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-04-07",
+    "discharge_date": "2026-04-17",
+    "length_of_stay": 10,
+    "bill_amount": 12154.21,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0264",
+    "name": "Ava Khan",
+    "age": 52,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-03-17",
+    "discharge_date": "2026-03-18",
+    "length_of_stay": 1,
+    "bill_amount": 29023.12,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0265",
+    "name": "Kai Muller",
+    "age": 62,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Asthma",
+      "Fracture"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-01-06",
+    "discharge_date": "2026-01-20",
+    "length_of_stay": 14,
+    "bill_amount": 30286.91,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0266",
+    "name": "Omar Sato",
+    "age": 64,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Migraine"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-08-21",
+    "discharge_date": "2026-08-26",
+    "length_of_stay": 5,
+    "bill_amount": 27444.88,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0267",
+    "name": "Ivan Rossi",
+    "age": 37,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-02-26",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 29836.71,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0268",
+    "name": "Omar Silva",
+    "age": 52,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-06-16",
+    "discharge_date": "2026-06-18",
+    "length_of_stay": 2,
+    "bill_amount": 5173.1,
+    "payment_status": "pending",
+    "allergies": [
+      "aspirin",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0269",
+    "name": "Ivan Nguyen",
+    "age": 56,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-01-30",
+    "discharge_date": "2026-02-02",
+    "length_of_stay": 3,
+    "bill_amount": 2620.17,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0270",
+    "name": "Ivan Rossi",
+    "age": 10,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-08-18",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 8390.22,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0271",
+    "name": "Ava Rossi",
+    "age": 38,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-03-31",
+    "discharge_date": "2026-04-14",
+    "length_of_stay": 14,
+    "bill_amount": 19260.83,
+    "payment_status": "insurance",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0272",
+    "name": "Liam Khan",
+    "age": 23,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-01-28",
+    "discharge_date": "2026-02-04",
+    "length_of_stay": 7,
+    "bill_amount": 35802.76,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0273",
+    "name": "Noah Petrov",
+    "age": 35,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-06-06",
+    "discharge_date": "2026-06-07",
+    "length_of_stay": 1,
+    "bill_amount": 20045.58,
+    "payment_status": "paid",
+    "allergies": [
+      "aspirin"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0274",
+    "name": "Sofia Sato",
+    "age": 50,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Dehydration",
+      "Sepsis"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-02-23",
+    "discharge_date": "2026-02-25",
+    "length_of_stay": 2,
+    "bill_amount": 9396.09,
+    "payment_status": "paid",
+    "allergies": [
+      "iodine",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0275",
+    "name": "Ivan Olsen",
+    "age": 43,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-06-30",
+    "discharge_date": "2026-07-04",
+    "length_of_stay": 4,
+    "bill_amount": 38392.84,
+    "payment_status": "insurance",
+    "allergies": [
+      "penicillin",
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0276",
+    "name": "Nadia Haddad",
+    "age": 18,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Appendicitis",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-06-18",
+    "discharge_date": "2026-06-20",
+    "length_of_stay": 2,
+    "bill_amount": 17415.37,
+    "payment_status": "pending",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0277",
+    "name": "Omar Petrov",
+    "age": 14,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Sepsis",
+      "Hypertension",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-08-02",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 33182.07,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0278",
+    "name": "Ravi Haddad",
+    "age": 49,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-02-07",
+    "discharge_date": "2026-02-14",
+    "length_of_stay": 7,
+    "bill_amount": 12513.34,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0279",
+    "name": "Lena Silva",
+    "age": 58,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-04-26",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 15271.26,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0280",
+    "name": "Ethan Khan",
+    "age": 53,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes",
+      "Asthma",
+      "Migraine"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-05-12",
+    "discharge_date": "2026-05-22",
+    "length_of_stay": 10,
+    "bill_amount": 2464.61,
+    "payment_status": "insurance",
+    "allergies": [
+      "latex",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0281",
+    "name": "Emma Khan",
+    "age": 34,
+    "gender": "M",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Dehydration",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-01-17",
+    "discharge_date": "2026-01-18",
+    "length_of_stay": 1,
+    "bill_amount": 7761.83,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "penicillin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0282",
+    "name": "Ines Garcia",
+    "age": 45,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Hypertension"
+    ],
+    "doctor": "Dr. Chen",
+    "admission_date": "2026-09-10",
+    "discharge_date": "2026-09-17",
+    "length_of_stay": 7,
+    "bill_amount": 9355.42,
+    "payment_status": "insurance",
+    "allergies": [
+      "peanuts",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0283",
+    "name": "Ravi Muller",
+    "age": 44,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Pneumonia",
+      "Appendicitis",
+      "Migraine"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-08-27",
+    "discharge_date": "2026-08-29",
+    "length_of_stay": 2,
+    "bill_amount": 32778.59,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0284",
+    "name": "Liam Garcia",
+    "age": 36,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Dehydration"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-07-15",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 7839.54,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0285",
+    "name": "Mia Muller",
+    "age": 57,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Hypertension",
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-09-22",
+    "discharge_date": "2026-09-25",
+    "length_of_stay": 3,
+    "bill_amount": 43944.35,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0286",
+    "name": "Nadia Nguyen",
+    "age": 9,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Fracture"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-05-31",
+    "discharge_date": "2026-06-03",
+    "length_of_stay": 3,
+    "bill_amount": 29326.54,
+    "payment_status": "insurance",
+    "allergies": [
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0287",
+    "name": "Zara Muller",
+    "age": 25,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Myocardial Infarction"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-08-13",
+    "discharge_date": "2026-08-17",
+    "length_of_stay": 4,
+    "bill_amount": 17303.27,
+    "payment_status": "pending",
+    "allergies": [
+      "penicillin",
+      "latex"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0288",
+    "name": "Ivan Rossi",
+    "age": 64,
+    "gender": "M",
+    "ward": "ICU",
+    "diagnosis": [
+      "Sepsis",
+      "Migraine"
+    ],
+    "doctor": "Dr. Weber",
+    "admission_date": "2026-04-28",
+    "discharge_date": "2026-04-30",
+    "length_of_stay": 2,
+    "bill_amount": 29163.22,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts",
+      "iodine"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0289",
+    "name": "Emma Nguyen",
+    "age": 17,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Hypertension",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Rossi",
+    "admission_date": "2026-04-24",
+    "discharge_date": "2026-04-28",
+    "length_of_stay": 4,
+    "bill_amount": 45700.02,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0290",
+    "name": "Sofia Nguyen",
+    "age": 70,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-08-05",
+    "discharge_date": "2026-08-15",
+    "length_of_stay": 10,
+    "bill_amount": 41102.99,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0291",
+    "name": "Lena Muller",
+    "age": 44,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Myocardial Infarction",
+      "Hypertension",
+      "Diabetes"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-01-17",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 40270.62,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0292",
+    "name": "Ines Rossi",
+    "age": 22,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Asthma"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-02-08",
+    "discharge_date": "2026-02-11",
+    "length_of_stay": 3,
+    "bill_amount": 33847.45,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0293",
+    "name": "Ava Ivanov",
+    "age": 48,
+    "gender": "F",
+    "ward": "General",
+    "diagnosis": [
+      "Sepsis"
+    ],
+    "doctor": "Dr. Patel",
+    "admission_date": "2026-08-16",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 4755.69,
+    "payment_status": "paid",
+    "allergies": [
+      "latex",
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0294",
+    "name": "Mia Dubois",
+    "age": 54,
+    "gender": "F",
+    "ward": "ICU",
+    "diagnosis": [
+      "Fracture",
+      "Migraine"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-08-09",
+    "discharge_date": "2026-08-14",
+    "length_of_stay": 5,
+    "bill_amount": 22495.38,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0295",
+    "name": "Sofia Muller",
+    "age": 33,
+    "gender": "M",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Appendicitis",
+      "Fracture"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-02-25",
+    "discharge_date": "2026-02-28",
+    "length_of_stay": 3,
+    "bill_amount": 24564.85,
+    "payment_status": "paid",
+    "allergies": [
+      "peanuts"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0296",
+    "name": "Ava Olsen",
+    "age": 48,
+    "gender": "F",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Asthma",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Novak",
+    "admission_date": "2026-03-31",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 29138.01,
+    "payment_status": "paid",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  },
+  {
+    "patient_id": "PT-0297",
+    "name": "Zara Muller",
+    "age": 50,
+    "gender": "M",
+    "ward": "General",
+    "diagnosis": [
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Okafor",
+    "admission_date": "2026-01-20",
+    "discharge_date": "2026-01-27",
+    "length_of_stay": 7,
+    "bill_amount": 18248.59,
+    "payment_status": "pending",
+    "allergies": [
+      "latex",
+      "aspirin"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0298",
+    "name": "Mia Olsen",
+    "age": 41,
+    "gender": "M",
+    "ward": "Emergency",
+    "diagnosis": [
+      "Diabetes"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-06-17",
+    "discharge_date": "2026-07-01",
+    "length_of_stay": 14,
+    "bill_amount": 44957.8,
+    "payment_status": "paid",
+    "allergies": [
+      "latex"
+    ],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0299",
+    "name": "Noah Haddad",
+    "age": 56,
+    "gender": "F",
+    "ward": "Pediatrics",
+    "diagnosis": [
+      "Dehydration",
+      "Pneumonia"
+    ],
+    "doctor": "Dr. Tanaka",
+    "admission_date": "2026-06-24",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 37599.31,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": []
+  },
+  {
+    "patient_id": "PT-0300",
+    "name": "Nadia Silva",
+    "age": 62,
+    "gender": "F",
+    "ward": "Cardiology",
+    "diagnosis": [
+      "Diabetes",
+      "Appendicitis"
+    ],
+    "doctor": "Dr. Alvarez",
+    "admission_date": "2026-07-24",
+    "discharge_date": null,
+    "length_of_stay": 0,
+    "bill_amount": 21832.24,
+    "payment_status": "insurance",
+    "allergies": [],
+    "tags": [
+      "reviewed"
+    ]
+  }
+]

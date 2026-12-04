@@ -1,0 +1,11 @@
+road_segment,events,avg_speed_kmh,min_speed_kmh,congestion_ratio,incidents
+B2-Inbound,200,36.7,12.0,0.145,2
+B2-Outbound,200,38.0,12.6,0.07,0
+R7-North,200,44.4,4.4,0.055,5
+R7-South,200,44.9,8.6,0.06,5
+A40-East,200,52.2,7.0,0.03,5
+A40-West,200,52.7,8.0,0.01,1
+M1-South,200,70.2,10.2,0.005,2
+M1-North,200,70.4,22.6,0.005,3
+M6-North,200,77.6,13.3,0.005,4
+M6-South,200,78.2,13.6,0.01,7

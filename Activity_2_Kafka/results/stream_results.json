@@ -1,0 +1,1315 @@
+{
+  "activity": "Activity 2 - Kafka Traffic Stream",
+  "mode": "REAL_KAFKA",
+  "mode_detail": "Consumed from live Kafka topic 'traffic_events_run_20261202_122958_32619' at localhost:9092",
+  "broker": "localhost:9092",
+  "topic": "traffic_events_run_20261202_122958_32619",
+  "broker_evidence": {
+    "cluster_id": "5L6g3nShT-eMCtK--X86sw",
+    "controller_id": 1,
+    "brokers": [
+      {
+        "broker_id": 1,
+        "host": "localhost",
+        "port": 9092,
+        "rack": null
+      }
+    ],
+    "source": "kafka.admin.KafkaAdminClient.describe_cluster()"
+  },
+  "generated_at": "2026-12-02T07:00:08+00:00",
+  "producer": {
+    "events_published": 2000,
+    "duration_sec": 0.306,
+    "throughput_events_per_sec": 6536.6,
+    "end_marker_sent": true,
+    "mode": "REAL_KAFKA",
+    "mode_detail": "Produced to live Kafka topic 'traffic_events_run_20261202_122958_32619' at localhost:9092",
+    "broker": "localhost:9092",
+    "topic": "traffic_events_run_20261202_122958_32619",
+    "broker_evidence": {
+      "cluster_id": "5L6g3nShT-eMCtK--X86sw",
+      "controller_id": 1,
+      "brokers": [
+        {
+          "broker_id": 1,
+          "host": "localhost",
+          "port": 9092,
+          "rack": null
+        }
+      ],
+      "source": "kafka.admin.KafkaAdminClient.describe_cluster()"
+    }
+  },
+  "consumer": {
+    "events_consumed": 2000,
+    "duration_sec": 6.205,
+    "throughput_events_per_sec": 322.3,
+    "window_seconds": 60
+  },
+  "windows": [
+    {
+      "window_start": "2026-10-01T08:00:00Z",
+      "window_end": "2026-10-01T08:01:00Z",
+      "events": 20,
+      "avg_speed_kmh": 65.6,
+      "min_speed_kmh": 37.5,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:01:00Z",
+      "window_end": "2026-10-01T08:02:00Z",
+      "events": 20,
+      "avg_speed_kmh": 65.9,
+      "min_speed_kmh": 10.1,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:02:00Z",
+      "window_end": "2026-10-01T08:03:00Z",
+      "events": 20,
+      "avg_speed_kmh": 63.3,
+      "min_speed_kmh": 20.5,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:03:00Z",
+      "window_end": "2026-10-01T08:04:00Z",
+      "events": 20,
+      "avg_speed_kmh": 65.0,
+      "min_speed_kmh": 29.4,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:04:00Z",
+      "window_end": "2026-10-01T08:05:00Z",
+      "events": 20,
+      "avg_speed_kmh": 69.3,
+      "min_speed_kmh": 8.7,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:05:00Z",
+      "window_end": "2026-10-01T08:06:00Z",
+      "events": 20,
+      "avg_speed_kmh": 62.2,
+      "min_speed_kmh": 19.9,
+      "heavy_congestion_events": 2,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:06:00Z",
+      "window_end": "2026-10-01T08:07:00Z",
+      "events": 20,
+      "avg_speed_kmh": 69.0,
+      "min_speed_kmh": 35.6,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:07:00Z",
+      "window_end": "2026-10-01T08:08:00Z",
+      "events": 20,
+      "avg_speed_kmh": 60.9,
+      "min_speed_kmh": 29.5,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:08:00Z",
+      "window_end": "2026-10-01T08:09:00Z",
+      "events": 20,
+      "avg_speed_kmh": 61.9,
+      "min_speed_kmh": 31.5,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:09:00Z",
+      "window_end": "2026-10-01T08:10:00Z",
+      "events": 20,
+      "avg_speed_kmh": 68.3,
+      "min_speed_kmh": 41.4,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:10:00Z",
+      "window_end": "2026-10-01T08:11:00Z",
+      "events": 20,
+      "avg_speed_kmh": 64.7,
+      "min_speed_kmh": 37.4,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:11:00Z",
+      "window_end": "2026-10-01T08:12:00Z",
+      "events": 20,
+      "avg_speed_kmh": 57.7,
+      "min_speed_kmh": 25.3,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:12:00Z",
+      "window_end": "2026-10-01T08:13:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.2,
+      "min_speed_kmh": 22.8,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:13:00Z",
+      "window_end": "2026-10-01T08:14:00Z",
+      "events": 20,
+      "avg_speed_kmh": 57.0,
+      "min_speed_kmh": 27.5,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:14:00Z",
+      "window_end": "2026-10-01T08:15:00Z",
+      "events": 20,
+      "avg_speed_kmh": 60.2,
+      "min_speed_kmh": 32.0,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:15:00Z",
+      "window_end": "2026-10-01T08:16:00Z",
+      "events": 20,
+      "avg_speed_kmh": 55.0,
+      "min_speed_kmh": 27.8,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:16:00Z",
+      "window_end": "2026-10-01T08:17:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.7,
+      "min_speed_kmh": 25.1,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:17:00Z",
+      "window_end": "2026-10-01T08:18:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.5,
+      "min_speed_kmh": 25.0,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:18:00Z",
+      "window_end": "2026-10-01T08:19:00Z",
+      "events": 20,
+      "avg_speed_kmh": 48.7,
+      "min_speed_kmh": 12.4,
+      "heavy_congestion_events": 2,
+      "incidents": 2
+    },
+    {
+      "window_start": "2026-10-01T08:19:00Z",
+      "window_end": "2026-10-01T08:20:00Z",
+      "events": 20,
+      "avg_speed_kmh": 56.5,
+      "min_speed_kmh": 29.2,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:20:00Z",
+      "window_end": "2026-10-01T08:21:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.6,
+      "min_speed_kmh": 32.6,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:21:00Z",
+      "window_end": "2026-10-01T08:22:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.0,
+      "min_speed_kmh": 30.5,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:22:00Z",
+      "window_end": "2026-10-01T08:23:00Z",
+      "events": 20,
+      "avg_speed_kmh": 56.4,
+      "min_speed_kmh": 34.0,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:23:00Z",
+      "window_end": "2026-10-01T08:24:00Z",
+      "events": 20,
+      "avg_speed_kmh": 55.3,
+      "min_speed_kmh": 12.0,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:24:00Z",
+      "window_end": "2026-10-01T08:25:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.7,
+      "min_speed_kmh": 28.2,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:25:00Z",
+      "window_end": "2026-10-01T08:26:00Z",
+      "events": 20,
+      "avg_speed_kmh": 55.9,
+      "min_speed_kmh": 25.0,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:26:00Z",
+      "window_end": "2026-10-01T08:27:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.5,
+      "min_speed_kmh": 10.8,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:27:00Z",
+      "window_end": "2026-10-01T08:28:00Z",
+      "events": 20,
+      "avg_speed_kmh": 49.8,
+      "min_speed_kmh": 14.8,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:28:00Z",
+      "window_end": "2026-10-01T08:29:00Z",
+      "events": 20,
+      "avg_speed_kmh": 54.7,
+      "min_speed_kmh": 4.4,
+      "heavy_congestion_events": 2,
+      "incidents": 2
+    },
+    {
+      "window_start": "2026-10-01T08:29:00Z",
+      "window_end": "2026-10-01T08:30:00Z",
+      "events": 20,
+      "avg_speed_kmh": 52.3,
+      "min_speed_kmh": 26.0,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:30:00Z",
+      "window_end": "2026-10-01T08:31:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.0,
+      "min_speed_kmh": 18.2,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:31:00Z",
+      "window_end": "2026-10-01T08:32:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.7,
+      "min_speed_kmh": 21.7,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:32:00Z",
+      "window_end": "2026-10-01T08:33:00Z",
+      "events": 20,
+      "avg_speed_kmh": 48.1,
+      "min_speed_kmh": 21.7,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:33:00Z",
+      "window_end": "2026-10-01T08:34:00Z",
+      "events": 20,
+      "avg_speed_kmh": 51.0,
+      "min_speed_kmh": 8.0,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:34:00Z",
+      "window_end": "2026-10-01T08:35:00Z",
+      "events": 20,
+      "avg_speed_kmh": 46.2,
+      "min_speed_kmh": 8.2,
+      "heavy_congestion_events": 3,
+      "incidents": 2
+    },
+    {
+      "window_start": "2026-10-01T08:35:00Z",
+      "window_end": "2026-10-01T08:36:00Z",
+      "events": 20,
+      "avg_speed_kmh": 43.3,
+      "min_speed_kmh": 20.9,
+      "heavy_congestion_events": 4,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:36:00Z",
+      "window_end": "2026-10-01T08:37:00Z",
+      "events": 20,
+      "avg_speed_kmh": 51.2,
+      "min_speed_kmh": 27.0,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:37:00Z",
+      "window_end": "2026-10-01T08:38:00Z",
+      "events": 20,
+      "avg_speed_kmh": 47.9,
+      "min_speed_kmh": 25.8,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:38:00Z",
+      "window_end": "2026-10-01T08:39:00Z",
+      "events": 20,
+      "avg_speed_kmh": 51.0,
+      "min_speed_kmh": 12.5,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:39:00Z",
+      "window_end": "2026-10-01T08:40:00Z",
+      "events": 20,
+      "avg_speed_kmh": 45.7,
+      "min_speed_kmh": 12.6,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:40:00Z",
+      "window_end": "2026-10-01T08:41:00Z",
+      "events": 20,
+      "avg_speed_kmh": 46.0,
+      "min_speed_kmh": 12.1,
+      "heavy_congestion_events": 2,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:41:00Z",
+      "window_end": "2026-10-01T08:42:00Z",
+      "events": 20,
+      "avg_speed_kmh": 40.4,
+      "min_speed_kmh": 8.6,
+      "heavy_congestion_events": 4,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:42:00Z",
+      "window_end": "2026-10-01T08:43:00Z",
+      "events": 20,
+      "avg_speed_kmh": 41.8,
+      "min_speed_kmh": 21.6,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:43:00Z",
+      "window_end": "2026-10-01T08:44:00Z",
+      "events": 20,
+      "avg_speed_kmh": 46.6,
+      "min_speed_kmh": 15.4,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:44:00Z",
+      "window_end": "2026-10-01T08:45:00Z",
+      "events": 20,
+      "avg_speed_kmh": 38.7,
+      "min_speed_kmh": 13.3,
+      "heavy_congestion_events": 3,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:45:00Z",
+      "window_end": "2026-10-01T08:46:00Z",
+      "events": 20,
+      "avg_speed_kmh": 44.4,
+      "min_speed_kmh": 10.2,
+      "heavy_congestion_events": 3,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:46:00Z",
+      "window_end": "2026-10-01T08:47:00Z",
+      "events": 20,
+      "avg_speed_kmh": 42.9,
+      "min_speed_kmh": 19.2,
+      "heavy_congestion_events": 3,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:47:00Z",
+      "window_end": "2026-10-01T08:48:00Z",
+      "events": 20,
+      "avg_speed_kmh": 47.4,
+      "min_speed_kmh": 20.4,
+      "heavy_congestion_events": 4,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:48:00Z",
+      "window_end": "2026-10-01T08:49:00Z",
+      "events": 20,
+      "avg_speed_kmh": 48.5,
+      "min_speed_kmh": 21.8,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:49:00Z",
+      "window_end": "2026-10-01T08:50:00Z",
+      "events": 20,
+      "avg_speed_kmh": 44.6,
+      "min_speed_kmh": 24.5,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:50:00Z",
+      "window_end": "2026-10-01T08:51:00Z",
+      "events": 20,
+      "avg_speed_kmh": 48.2,
+      "min_speed_kmh": 23.4,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:51:00Z",
+      "window_end": "2026-10-01T08:52:00Z",
+      "events": 20,
+      "avg_speed_kmh": 47.0,
+      "min_speed_kmh": 23.3,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:52:00Z",
+      "window_end": "2026-10-01T08:53:00Z",
+      "events": 20,
+      "avg_speed_kmh": 48.3,
+      "min_speed_kmh": 10.4,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T08:53:00Z",
+      "window_end": "2026-10-01T08:54:00Z",
+      "events": 20,
+      "avg_speed_kmh": 47.2,
+      "min_speed_kmh": 13.7,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:54:00Z",
+      "window_end": "2026-10-01T08:55:00Z",
+      "events": 20,
+      "avg_speed_kmh": 48.5,
+      "min_speed_kmh": 26.8,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:55:00Z",
+      "window_end": "2026-10-01T08:56:00Z",
+      "events": 20,
+      "avg_speed_kmh": 51.0,
+      "min_speed_kmh": 24.0,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:56:00Z",
+      "window_end": "2026-10-01T08:57:00Z",
+      "events": 20,
+      "avg_speed_kmh": 50.9,
+      "min_speed_kmh": 19.9,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:57:00Z",
+      "window_end": "2026-10-01T08:58:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.4,
+      "min_speed_kmh": 24.8,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T08:58:00Z",
+      "window_end": "2026-10-01T08:59:00Z",
+      "events": 20,
+      "avg_speed_kmh": 43.0,
+      "min_speed_kmh": 12.7,
+      "heavy_congestion_events": 2,
+      "incidents": 2
+    },
+    {
+      "window_start": "2026-10-01T08:59:00Z",
+      "window_end": "2026-10-01T09:00:00Z",
+      "events": 20,
+      "avg_speed_kmh": 52.8,
+      "min_speed_kmh": 24.8,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:00:00Z",
+      "window_end": "2026-10-01T09:01:00Z",
+      "events": 20,
+      "avg_speed_kmh": 51.9,
+      "min_speed_kmh": 16.9,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:01:00Z",
+      "window_end": "2026-10-01T09:02:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.5,
+      "min_speed_kmh": 23.3,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:02:00Z",
+      "window_end": "2026-10-01T09:03:00Z",
+      "events": 20,
+      "avg_speed_kmh": 49.5,
+      "min_speed_kmh": 21.6,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:03:00Z",
+      "window_end": "2026-10-01T09:04:00Z",
+      "events": 20,
+      "avg_speed_kmh": 49.5,
+      "min_speed_kmh": 8.6,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:04:00Z",
+      "window_end": "2026-10-01T09:05:00Z",
+      "events": 20,
+      "avg_speed_kmh": 54.1,
+      "min_speed_kmh": 22.1,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:05:00Z",
+      "window_end": "2026-10-01T09:06:00Z",
+      "events": 20,
+      "avg_speed_kmh": 56.9,
+      "min_speed_kmh": 19.5,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:06:00Z",
+      "window_end": "2026-10-01T09:07:00Z",
+      "events": 20,
+      "avg_speed_kmh": 51.0,
+      "min_speed_kmh": 7.0,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:07:00Z",
+      "window_end": "2026-10-01T09:08:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.5,
+      "min_speed_kmh": 23.5,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:08:00Z",
+      "window_end": "2026-10-01T09:09:00Z",
+      "events": 20,
+      "avg_speed_kmh": 61.7,
+      "min_speed_kmh": 28.6,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:09:00Z",
+      "window_end": "2026-10-01T09:10:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.9,
+      "min_speed_kmh": 27.8,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:10:00Z",
+      "window_end": "2026-10-01T09:11:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.6,
+      "min_speed_kmh": 30.1,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:11:00Z",
+      "window_end": "2026-10-01T09:12:00Z",
+      "events": 20,
+      "avg_speed_kmh": 56.8,
+      "min_speed_kmh": 22.5,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:12:00Z",
+      "window_end": "2026-10-01T09:13:00Z",
+      "events": 20,
+      "avg_speed_kmh": 61.4,
+      "min_speed_kmh": 33.6,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:13:00Z",
+      "window_end": "2026-10-01T09:14:00Z",
+      "events": 20,
+      "avg_speed_kmh": 53.9,
+      "min_speed_kmh": 22.3,
+      "heavy_congestion_events": 2,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:14:00Z",
+      "window_end": "2026-10-01T09:15:00Z",
+      "events": 20,
+      "avg_speed_kmh": 58.8,
+      "min_speed_kmh": 22.2,
+      "heavy_congestion_events": 1,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:15:00Z",
+      "window_end": "2026-10-01T09:16:00Z",
+      "events": 20,
+      "avg_speed_kmh": 62.3,
+      "min_speed_kmh": 37.5,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:16:00Z",
+      "window_end": "2026-10-01T09:17:00Z",
+      "events": 20,
+      "avg_speed_kmh": 59.8,
+      "min_speed_kmh": 30.0,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:17:00Z",
+      "window_end": "2026-10-01T09:18:00Z",
+      "events": 20,
+      "avg_speed_kmh": 61.0,
+      "min_speed_kmh": 27.6,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:18:00Z",
+      "window_end": "2026-10-01T09:19:00Z",
+      "events": 20,
+      "avg_speed_kmh": 64.5,
+      "min_speed_kmh": 38.9,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:19:00Z",
+      "window_end": "2026-10-01T09:20:00Z",
+      "events": 20,
+      "avg_speed_kmh": 63.8,
+      "min_speed_kmh": 27.1,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:20:00Z",
+      "window_end": "2026-10-01T09:21:00Z",
+      "events": 20,
+      "avg_speed_kmh": 62.4,
+      "min_speed_kmh": 31.3,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:21:00Z",
+      "window_end": "2026-10-01T09:22:00Z",
+      "events": 20,
+      "avg_speed_kmh": 68.3,
+      "min_speed_kmh": 42.1,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:22:00Z",
+      "window_end": "2026-10-01T09:23:00Z",
+      "events": 20,
+      "avg_speed_kmh": 63.6,
+      "min_speed_kmh": 30.9,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:23:00Z",
+      "window_end": "2026-10-01T09:24:00Z",
+      "events": 20,
+      "avg_speed_kmh": 64.1,
+      "min_speed_kmh": 30.2,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:24:00Z",
+      "window_end": "2026-10-01T09:25:00Z",
+      "events": 20,
+      "avg_speed_kmh": 60.3,
+      "min_speed_kmh": 28.5,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:25:00Z",
+      "window_end": "2026-10-01T09:26:00Z",
+      "events": 20,
+      "avg_speed_kmh": 65.3,
+      "min_speed_kmh": 22.9,
+      "heavy_congestion_events": 1,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:26:00Z",
+      "window_end": "2026-10-01T09:27:00Z",
+      "events": 20,
+      "avg_speed_kmh": 68.6,
+      "min_speed_kmh": 36.1,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:27:00Z",
+      "window_end": "2026-10-01T09:28:00Z",
+      "events": 20,
+      "avg_speed_kmh": 66.7,
+      "min_speed_kmh": 28.8,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:28:00Z",
+      "window_end": "2026-10-01T09:29:00Z",
+      "events": 20,
+      "avg_speed_kmh": 63.6,
+      "min_speed_kmh": 29.9,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:29:00Z",
+      "window_end": "2026-10-01T09:30:00Z",
+      "events": 20,
+      "avg_speed_kmh": 66.8,
+      "min_speed_kmh": 32.4,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:30:00Z",
+      "window_end": "2026-10-01T09:31:00Z",
+      "events": 20,
+      "avg_speed_kmh": 65.6,
+      "min_speed_kmh": 29.6,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:31:00Z",
+      "window_end": "2026-10-01T09:32:00Z",
+      "events": 20,
+      "avg_speed_kmh": 65.3,
+      "min_speed_kmh": 38.3,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:32:00Z",
+      "window_end": "2026-10-01T09:33:00Z",
+      "events": 20,
+      "avg_speed_kmh": 67.6,
+      "min_speed_kmh": 30.6,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:33:00Z",
+      "window_end": "2026-10-01T09:34:00Z",
+      "events": 20,
+      "avg_speed_kmh": 64.9,
+      "min_speed_kmh": 34.6,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:34:00Z",
+      "window_end": "2026-10-01T09:35:00Z",
+      "events": 20,
+      "avg_speed_kmh": 69.3,
+      "min_speed_kmh": 33.9,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:35:00Z",
+      "window_end": "2026-10-01T09:36:00Z",
+      "events": 20,
+      "avg_speed_kmh": 70.5,
+      "min_speed_kmh": 38.4,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:36:00Z",
+      "window_end": "2026-10-01T09:37:00Z",
+      "events": 20,
+      "avg_speed_kmh": 66.9,
+      "min_speed_kmh": 31.3,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:37:00Z",
+      "window_end": "2026-10-01T09:38:00Z",
+      "events": 20,
+      "avg_speed_kmh": 63.0,
+      "min_speed_kmh": 29.5,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    },
+    {
+      "window_start": "2026-10-01T09:38:00Z",
+      "window_end": "2026-10-01T09:39:00Z",
+      "events": 20,
+      "avg_speed_kmh": 65.7,
+      "min_speed_kmh": 27.4,
+      "heavy_congestion_events": 0,
+      "incidents": 1
+    },
+    {
+      "window_start": "2026-10-01T09:39:00Z",
+      "window_end": "2026-10-01T09:40:00Z",
+      "events": 20,
+      "avg_speed_kmh": 67.6,
+      "min_speed_kmh": 30.9,
+      "heavy_congestion_events": 0,
+      "incidents": 0
+    }
+  ],
+  "segment_stats": [
+    {
+      "road_segment": "B2-Inbound",
+      "events": 200,
+      "avg_speed_kmh": 36.7,
+      "min_speed_kmh": 12.0,
+      "congestion_ratio": 0.145,
+      "incidents": 2
+    },
+    {
+      "road_segment": "B2-Outbound",
+      "events": 200,
+      "avg_speed_kmh": 38.0,
+      "min_speed_kmh": 12.6,
+      "congestion_ratio": 0.07,
+      "incidents": 0
+    },
+    {
+      "road_segment": "R7-North",
+      "events": 200,
+      "avg_speed_kmh": 44.4,
+      "min_speed_kmh": 4.4,
+      "congestion_ratio": 0.055,
+      "incidents": 5
+    },
+    {
+      "road_segment": "R7-South",
+      "events": 200,
+      "avg_speed_kmh": 44.9,
+      "min_speed_kmh": 8.6,
+      "congestion_ratio": 0.06,
+      "incidents": 5
+    },
+    {
+      "road_segment": "A40-East",
+      "events": 200,
+      "avg_speed_kmh": 52.2,
+      "min_speed_kmh": 7.0,
+      "congestion_ratio": 0.03,
+      "incidents": 5
+    },
+    {
+      "road_segment": "A40-West",
+      "events": 200,
+      "avg_speed_kmh": 52.7,
+      "min_speed_kmh": 8.0,
+      "congestion_ratio": 0.01,
+      "incidents": 1
+    },
+    {
+      "road_segment": "M1-South",
+      "events": 200,
+      "avg_speed_kmh": 70.2,
+      "min_speed_kmh": 10.2,
+      "congestion_ratio": 0.005,
+      "incidents": 2
+    },
+    {
+      "road_segment": "M1-North",
+      "events": 200,
+      "avg_speed_kmh": 70.4,
+      "min_speed_kmh": 22.6,
+      "congestion_ratio": 0.005,
+      "incidents": 3
+    },
+    {
+      "road_segment": "M6-North",
+      "events": 200,
+      "avg_speed_kmh": 77.6,
+      "min_speed_kmh": 13.3,
+      "congestion_ratio": 0.005,
+      "incidents": 4
+    },
+    {
+      "road_segment": "M6-South",
+      "events": 200,
+      "avg_speed_kmh": 78.2,
+      "min_speed_kmh": 13.6,
+      "congestion_ratio": 0.01,
+      "incidents": 7
+    }
+  ],
+  "incidents": [
+    {
+      "event_id": 565,
+      "ts": "2026-10-01T08:28:12Z",
+      "road_segment": "R7-North",
+      "speed_kmh": 4.4,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 1323,
+      "ts": "2026-10-01T09:06:06Z",
+      "road_segment": "A40-East",
+      "speed_kmh": 7.0,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 664,
+      "ts": "2026-10-01T08:33:09Z",
+      "road_segment": "A40-West",
+      "speed_kmh": 8.0,
+      "weather": "rain",
+      "severity": "critical"
+    },
+    {
+      "event_id": 695,
+      "ts": "2026-10-01T08:34:42Z",
+      "road_segment": "R7-North",
+      "speed_kmh": 8.2,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 826,
+      "ts": "2026-10-01T08:41:15Z",
+      "road_segment": "R7-South",
+      "speed_kmh": 8.6,
+      "weather": "clear",
+      "severity": "critical"
+    },
+    {
+      "event_id": 1265,
+      "ts": "2026-10-01T09:03:12Z",
+      "road_segment": "R7-North",
+      "speed_kmh": 8.6,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 93,
+      "ts": "2026-10-01T08:04:36Z",
+      "road_segment": "A40-East",
+      "speed_kmh": 8.7,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 26,
+      "ts": "2026-10-01T08:01:15Z",
+      "road_segment": "R7-South",
+      "speed_kmh": 10.1,
+      "weather": "fog",
+      "severity": "critical"
+    },
+    {
+      "event_id": 912,
+      "ts": "2026-10-01T08:45:33Z",
+      "road_segment": "M1-South",
+      "speed_kmh": 10.2,
+      "weather": "clear",
+      "severity": "critical"
+    },
+    {
+      "event_id": 1053,
+      "ts": "2026-10-01T08:52:36Z",
+      "road_segment": "A40-East",
+      "speed_kmh": 10.4,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 525,
+      "ts": "2026-10-01T08:26:12Z",
+      "road_segment": "R7-North",
+      "speed_kmh": 10.8,
+      "weather": "clear",
+      "severity": "critical"
+    },
+    {
+      "event_id": 477,
+      "ts": "2026-10-01T08:23:48Z",
+      "road_segment": "B2-Inbound",
+      "speed_kmh": 12.0,
+      "weather": "clear",
+      "severity": "critical"
+    },
+    {
+      "event_id": 817,
+      "ts": "2026-10-01T08:40:48Z",
+      "road_segment": "B2-Inbound",
+      "speed_kmh": 12.1,
+      "weather": "clear",
+      "severity": "critical"
+    },
+    {
+      "event_id": 373,
+      "ts": "2026-10-01T08:18:36Z",
+      "road_segment": "A40-East",
+      "speed_kmh": 12.4,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 776,
+      "ts": "2026-10-01T08:38:45Z",
+      "road_segment": "R7-South",
+      "speed_kmh": 12.5,
+      "weather": "snow",
+      "severity": "critical"
+    },
+    {
+      "event_id": 1175,
+      "ts": "2026-10-01T08:58:42Z",
+      "road_segment": "R7-North",
+      "speed_kmh": 12.7,
+      "weather": "clear",
+      "severity": "critical"
+    },
+    {
+      "event_id": 889,
+      "ts": "2026-10-01T08:44:24Z",
+      "road_segment": "M6-North",
+      "speed_kmh": 13.3,
+      "weather": "clear",
+      "severity": "critical"
+    },
+    {
+      "event_id": 1170,
+      "ts": "2026-10-01T08:58:27Z",
+      "road_segment": "M6-South",
+      "speed_kmh": 13.6,
+      "weather": "fog",
+      "severity": "critical"
+    },
+    {
+      "event_id": 576,
+      "ts": "2026-10-01T08:28:45Z",
+      "road_segment": "R7-South",
+      "speed_kmh": 15.4,
+      "weather": "clear",
+      "severity": "high"
+    },
+    {
+      "event_id": 116,
+      "ts": "2026-10-01T08:05:45Z",
+      "road_segment": "R7-South",
+      "speed_kmh": 19.9,
+      "weather": "clear",
+      "severity": "high"
+    },
+    {
+      "event_id": 1483,
+      "ts": "2026-10-01T09:14:06Z",
+      "road_segment": "A40-East",
+      "speed_kmh": 22.2,
+      "weather": "clear",
+      "severity": "high"
+    },
+    {
+      "event_id": 921,
+      "ts": "2026-10-01T08:46:00Z",
+      "road_segment": "M1-North",
+      "speed_kmh": 22.6,
+      "weather": "fog",
+      "severity": "high"
+    },
+    {
+      "event_id": 370,
+      "ts": "2026-10-01T08:18:27Z",
+      "road_segment": "M6-South",
+      "speed_kmh": 24.6,
+      "weather": "rain",
+      "severity": "high"
+    },
+    {
+      "event_id": 690,
+      "ts": "2026-10-01T08:34:27Z",
+      "road_segment": "M6-South",
+      "speed_kmh": 25.8,
+      "weather": "clear",
+      "severity": "high"
+    },
+    {
+      "event_id": 230,
+      "ts": "2026-10-01T08:11:27Z",
+      "road_segment": "M6-South",
+      "speed_kmh": 26.4,
+      "weather": "rain",
+      "severity": "high"
+    },
+    {
+      "event_id": 260,
+      "ts": "2026-10-01T08:12:57Z",
+      "road_segment": "M6-South",
+      "speed_kmh": 27.3,
+      "weather": "fog",
+      "severity": "high"
+    },
+    {
+      "event_id": 1979,
+      "ts": "2026-10-01T09:38:54Z",
+      "road_segment": "M6-North",
+      "speed_kmh": 27.4,
+      "weather": "fog",
+      "severity": "high"
+    },
+    {
+      "event_id": 1691,
+      "ts": "2026-10-01T09:24:30Z",
+      "road_segment": "M1-North",
+      "speed_kmh": 28.5,
+      "weather": "clear",
+      "severity": "high"
+    },
+    {
+      "event_id": 719,
+      "ts": "2026-10-01T08:35:54Z",
+      "road_segment": "M6-North",
+      "speed_kmh": 28.9,
+      "weather": "clear",
+      "severity": "high"
+    },
+    {
+      "event_id": 1652,
+      "ts": "2026-10-01T09:22:33Z",
+      "road_segment": "M1-South",
+      "speed_kmh": 30.9,
+      "weather": "clear",
+      "severity": "high"
+    },
+    {
+      "event_id": 291,
+      "ts": "2026-10-01T08:14:30Z",
+      "road_segment": "M1-North",
+      "speed_kmh": 33.2,
+      "weather": "rain",
+      "severity": "high"
+    },
+    {
+      "event_id": 310,
+      "ts": "2026-10-01T08:15:27Z",
+      "road_segment": "M6-South",
+      "speed_kmh": 34.2,
+      "weather": "rain",
+      "severity": "high"
+    },
+    {
+      "event_id": 1879,
+      "ts": "2026-10-01T09:33:54Z",
+      "road_segment": "M6-North",
+      "speed_kmh": 34.6,
+      "weather": "rain",
+      "severity": "high"
+    },
+    {
+      "event_id": 1780,
+      "ts": "2026-10-01T09:28:57Z",
+      "road_segment": "M6-South",
+      "speed_kmh": 46.1,
+      "weather": "clear",
+      "severity": "high"
+    }
+  ],
+  "overall": {
+    "events": 2000,
+    "avg_speed_kmh": 56.5,
+    "min_speed_kmh": 4.4,
+    "congested_share": 0.04
+  },
+  "headline": "2000 events streamed across 100 time windows"
+}

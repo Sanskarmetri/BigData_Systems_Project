@@ -1,0 +1,11 @@
+# Shared Python environment for the Big Data Systems project.
+#
+# This installs the backend, all five activities, the test suite and the
+# report-generation libraries from the single backend requirements file.
+#
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   python -m pip install --upgrade pip
+#   python -m pip install -r requirements.txt
+
+-r backend/requirements.txt

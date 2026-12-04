@@ -1,0 +1,10 @@
+==============================================================================
+BIG DATA SYSTEMS - BATCH EXECUTION SUMMARY
+==============================================================================
+run id   : 20261202_122958_32619
+requested: 2
+finished : 2026-12-02T12:30:08+05:30
+
+Activity 2  Kafka / Traffic          COMPLETED  exit=0   10.73s  mode=REAL_KAFKA
+
+Overall: 1/1 activities completed

@@ -1,0 +1,166 @@
+{
+  "activities": {
+    "1": {
+      "activity": "Apache Hive / HiveQL - Supermarket Sales Analysis",
+      "short_title": "Hive / HiveQL",
+      "technology": "Apache Hive / HiveQL (DuckDB translation layer)",
+      "mode": "SIMULATED",
+      "mode_class": "SIMULATED",
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "started_at": "2026-12-02T12:32:35+05:30",
+      "finished_at": "2026-12-02T12:32:41+05:30",
+      "duration_sec": 5.479,
+      "run_id": "20261202_123235_32680",
+      "run_dir": "evidence/execution_runs/20261202_123235_32680/Activity_1_Hive",
+      "metrics": {
+        "queries": 9,
+        "result_rows": 90,
+        "failures": 0,
+        "orders": 6000,
+        "customers": 450,
+        "query_slowest_ms": 4.442
+      },
+      "checks": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "screenshots": 8,
+      "screenshot_note": "auto-detected Terminal window 13793 via /dev/ttys009",
+      "error": null
+    },
+    "2": {
+      "activity": "Apache Kafka - Real-Time Traffic Monitoring",
+      "short_title": "Kafka / Traffic",
+      "technology": "Apache Kafka (real broker + kafka-python)",
+      "mode": "REAL_KAFKA",
+      "mode_class": "REAL",
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "started_at": "2026-12-02T12:29:58+05:30",
+      "finished_at": "2026-12-02T12:30:08+05:30",
+      "duration_sec": 10.73,
+      "run_id": "20261202_122958_32619",
+      "run_dir": "evidence/execution_runs/20261202_122958_32619/Activity_2_Kafka",
+      "metrics": {
+        "events_produced": 2000,
+        "events_consumed": 2000,
+        "windows": 100,
+        "incidents": 34,
+        "segments": 10,
+        "topic": "traffic_events_run_20261202_122958_32619",
+        "broker": "localhost:9092",
+        "avg_speed_kmh": 56.5
+      },
+      "checks": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      },
+      "screenshots": 4,
+      "screenshot_note": "screenshot capture unavailable on window 13733: could not create image from window",
+      "error": null
+    },
+    "3": {
+      "activity": "Apache Flink - Real-Time Patient Vitals Monitoring",
+      "short_title": "Flink / Patients",
+      "technology": "Apache Flink DataStream semantics (in-process simulation)",
+      "mode": "SIMULATED",
+      "mode_class": "SIMULATED",
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "started_at": "2026-12-02T12:20:21+05:30",
+      "finished_at": "2026-12-02T12:20:22+05:30",
+      "duration_sec": 0.199,
+      "run_id": "20261202_122014_32320",
+      "run_dir": "evidence/execution_runs/20261202_122014_32320/Activity_3_Flink",
+      "metrics": {
+        "events_processed": 12000,
+        "patients": 10,
+        "windows": 1000,
+        "alerts": 179,
+        "episodes": 8,
+        "alert_counts": {
+          "tachypnea": 46,
+          "tachycardia": 45,
+          "hypoxia": 31,
+          "hypotension": 31,
+          "bradycardia": 26
+        }
+      },
+      "checks": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "screenshots": 0,
+      "screenshot_note": "runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)",
+      "error": null
+    },
+    "4": {
+      "activity": "MongoDB - E-Commerce Product Catalogue",
+      "short_title": "MongoDB / Catalogue",
+      "technology": "MongoDB (real server) + PyMongo",
+      "mode": "REAL_MONGODB",
+      "mode_class": "REAL",
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "started_at": "2026-12-02T12:20:22+05:30",
+      "finished_at": "2026-12-02T12:20:23+05:30",
+      "duration_sec": 1.366,
+      "run_id": "20261202_122014_32320",
+      "run_dir": "evidence/execution_runs/20261202_122014_32320/Activity_4_MongoDB",
+      "metrics": {
+        "products_inserted": 300,
+        "live_documents": 301,
+        "aggregations": 4,
+        "indexes": 4,
+        "update_modified": 15,
+        "engines": "MongoDB 7.0.45"
+      },
+      "checks": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      },
+      "screenshots": 0,
+      "screenshot_note": "runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)",
+      "error": null
+    },
+    "5": {
+      "activity": "Cloud Analytics - Server Log Analysis",
+      "short_title": "Cloud / Log Analytics",
+      "technology": "Python multiprocessing MapReduce (map -> shuffle -> reduce)",
+      "mode": "SIMULATED",
+      "mode_class": "SIMULATED",
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "started_at": "2026-12-02T12:23:17+05:30",
+      "finished_at": "2026-12-02T12:23:22+05:30",
+      "duration_sec": 5.71,
+      "run_id": "20261202_122317_32467",
+      "run_dir": "evidence/execution_runs/20261202_122317_32467/Activity_5_Cloud_Analytics",
+      "metrics": {
+        "log_lines": 10000,
+        "requests": 10000,
+        "intermediate_pairs": 105735,
+        "distinct_metrics": 14,
+        "mappers": 4,
+        "anomalies": 1,
+        "errors": 995,
+        "error_rate_pct": 9.95,
+        "unique_ips": 119
+      },
+      "checks": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "screenshots": 8,
+      "screenshot_note": "auto-detected Terminal window 13605 via /dev/ttys003",
+      "error": null
+    }
+  },
+  "updated_at": "2026-12-02T12:32:41+05:30"
+}

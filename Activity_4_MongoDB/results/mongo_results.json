@@ -1,0 +1,763 @@
+{
+  "activity": "Activity 4 - MongoDB Records",
+  "mode": "REAL_MONGODB",
+  "mode_detail": "Live MongoDB server at mongodb://localhost:27017",
+  "engine": "MongoDB 7.0.45",
+  "database": "hospital_db",
+  "collection": "patients",
+  "generated_at": "2026-11-02T10:09:59+00:00",
+  "operations": {
+    "inserted": 300,
+    "found": 315,
+    "updated": 31,
+    "deleted": 10,
+    "aggregations": 4,
+    "validation_rejected": 0,
+    "notes": [
+      "rejected invalid document: missing required field 'name'; missing required field 'gender'; missing required field 'diagnosis'; missing required field 'doctor'; missing required field 'admission_date'; missing required field 'length_of_stay'; missing required field 'bill_amount'; missing required field 'payment_status'; age must be an int in [0,120], got 'thirty'; ward must be one of ['ICU', 'Cardiology', 'General', 'Pediatrics', 'Emergency']"
+    ]
+  },
+  "reads": {
+    "distinct_wards": [
+      "Cardiology",
+      "Emergency",
+      "General",
+      "ICU",
+      "Pediatrics"
+    ],
+    "count_all": 300,
+    "count_paid": 164
+  },
+  "read_samples": {
+    "icu_sample": [
+      {
+        "patient_id": "PT-0002",
+        "name": "Ravi Garcia",
+        "age": 43,
+        "length_of_stay": 14
+      },
+      {
+        "patient_id": "PT-0009",
+        "name": "Kai Muller",
+        "age": 45,
+        "length_of_stay": 3
+      },
+      {
+        "patient_id": "PT-0010",
+        "name": "Mia Ivanov",
+        "age": 78,
+        "length_of_stay": 2
+      },
+      {
+        "patient_id": "PT-0020",
+        "name": "Ines Silva",
+        "age": 13,
+        "length_of_stay": 1
+      },
+      {
+        "patient_id": "PT-0028",
+        "name": "Ines Nguyen",
+        "age": 33,
+        "length_of_stay": 7
+      }
+    ],
+    "complex_filter_sample": [
+      {
+        "patient_id": "PT-0042",
+        "age": 84,
+        "ward": "Emergency",
+        "bill_amount": 31390.89
+      },
+      {
+        "patient_id": "PT-0060",
+        "age": 77,
+        "ward": "Cardiology",
+        "bill_amount": 1663.86
+      },
+      {
+        "patient_id": "PT-0067",
+        "age": 82,
+        "ward": "Emergency",
+        "bill_amount": 23168.07
+      },
+      {
+        "patient_id": "PT-0144",
+        "age": 68,
+        "ward": "General",
+        "bill_amount": 34181.77
+      },
+      {
+        "patient_id": "PT-0212",
+        "age": 74,
+        "ward": "ICU",
+        "bill_amount": 42555.08
+      }
+    ]
+  },
+  "updates": {
+    "pending_to_insurance": 29,
+    "single_doc_update": 1,
+    "upserted": 1
+  },
+  "deletes": {
+    "demo_doc": 1,
+    "long_stay_discharged": 9
+  },
+  "indexes": [
+    {
+      "name": "_id_",
+      "keys": {
+        "_id": 1
+      }
+    },
+    {
+      "name": "ward_admission",
+      "keys": {
+        "ward": 1,
+        "admission_date": -1
+      }
+    },
+    {
+      "name": "patient_id_unique",
+      "keys": {
+        "patient_id": 1
+      }
+    },
+    {
+      "name": "diagnosis",
+      "keys": {
+        "diagnosis": 1
+      }
+    },
+    {
+      "name": "bill_amount_desc",
+      "keys": {
+        "bill_amount": -1
+      }
+    }
+  ],
+  "aggregations": [
+    {
+      "name": "Average length of stay by ward",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$ward",
+            "avg_los": {
+              "$avg": "$length_of_stay"
+            },
+            "patients": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "avg_los": -1
+          }
+        }
+      ],
+      "rows": [
+        {
+          "label": "Emergency",
+          "value": 4.0,
+          "patients": 49
+        },
+        {
+          "label": "ICU",
+          "value": 4.0,
+          "patients": 40
+        },
+        {
+          "label": "Cardiology",
+          "value": 3.3,
+          "patients": 76
+        },
+        {
+          "label": "General",
+          "value": 3.2,
+          "patients": 94
+        },
+        {
+          "label": "Pediatrics",
+          "value": 2.5,
+          "patients": 32
+        }
+      ]
+    },
+    {
+      "name": "Patients per diagnosis",
+      "pipeline": [
+        {
+          "$unwind": "$diagnosis"
+        },
+        {
+          "$group": {
+            "_id": "$diagnosis",
+            "count": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "count": -1
+          }
+        }
+      ],
+      "rows": [
+        {
+          "label": "Diabetes",
+          "value": 50
+        },
+        {
+          "label": "Migraine",
+          "value": 50
+        },
+        {
+          "label": "Myocardial Infarction",
+          "value": 49
+        },
+        {
+          "label": "Hypertension",
+          "value": 47
+        },
+        {
+          "label": "Appendicitis",
+          "value": 44
+        },
+        {
+          "label": "Sepsis",
+          "value": 44
+        },
+        {
+          "label": "Dehydration",
+          "value": 44
+        },
+        {
+          "label": "Pneumonia",
+          "value": 43
+        },
+        {
+          "label": "Fracture",
+          "value": 42
+        },
+        {
+          "label": "Asthma",
+          "value": 41
+        }
+      ]
+    },
+    {
+      "name": "Patients per age band",
+      "pipeline": [
+        {
+          "$bucket": {
+            "groupBy": "$age",
+            "boundaries": [
+              0,
+              18,
+              35,
+              50,
+              65,
+              80,
+              121
+            ],
+            "default": "other",
+            "output": {
+              "count": {
+                "$sum": 1
+              },
+              "avg_bill": {
+                "$avg": "$bill_amount"
+              }
+            }
+          }
+        }
+      ],
+      "rows": [
+        {
+          "label": "0",
+          "value": 24,
+          "avg_bill": 21990.73
+        },
+        {
+          "label": "18",
+          "value": 61,
+          "avg_bill": 23428.05
+        },
+        {
+          "label": "35",
+          "value": 88,
+          "avg_bill": 22684.76
+        },
+        {
+          "label": "50",
+          "value": 74,
+          "avg_bill": 23364.41
+        },
+        {
+          "label": "65",
+          "value": 38,
+          "avg_bill": 24989.37
+        },
+        {
+          "label": "80",
+          "value": 6,
+          "avg_bill": 21558.53
+        }
+      ]
+    },
+    {
+      "name": "Billing by payment status",
+      "pipeline": [
+        {
+          "$group": {
+            "_id": "$payment_status",
+            "total": {
+              "$sum": "$bill_amount"
+            },
+            "count": {
+              "$sum": 1
+            }
+          }
+        },
+        {
+          "$sort": {
+            "total": -1
+          }
+        }
+      ],
+      "rows": [
+        {
+          "label": "paid",
+          "value": 3893559.48,
+          "count": 159
+        },
+        {
+          "label": "insurance",
+          "value": 2560488.2,
+          "count": 99
+        },
+        {
+          "label": "pending",
+          "value": 307013.39,
+          "count": 33
+        }
+      ]
+    }
+  ],
+  "sample_documents": [
+    {
+      "patient_id": "PT-0001",
+      "name": "Zara Garcia",
+      "age": 35,
+      "gender": "M",
+      "ward": "Pediatrics",
+      "diagnosis": [
+        "Sepsis",
+        "Migraine"
+      ],
+      "doctor": "Dr. Alvarez",
+      "admission_date": "2026-03-26",
+      "discharge_date": "2026-03-29",
+      "length_of_stay": 3,
+      "bill_amount": 18224.4,
+      "payment_status": "pending",
+      "allergies": [],
+      "tags": [
+        "reviewed",
+        "vip"
+      ]
+    },
+    {
+      "patient_id": "PT-0002",
+      "name": "Ravi Garcia",
+      "age": 43,
+      "gender": "M",
+      "ward": "ICU",
+      "diagnosis": [
+        "Asthma",
+        "Sepsis",
+        "Pneumonia"
+      ],
+      "doctor": "Dr. Rossi",
+      "admission_date": "2026-04-29",
+      "discharge_date": "2026-05-13",
+      "length_of_stay": 14,
+      "bill_amount": 1525.01,
+      "payment_status": "pending",
+      "allergies": [],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0003",
+      "name": "Liam Nguyen",
+      "age": 38,
+      "gender": "M",
+      "ward": "Cardiology",
+      "diagnosis": [
+        "Fracture"
+      ],
+      "doctor": "Dr. Novak",
+      "admission_date": "2026-01-11",
+      "discharge_date": "2026-01-14",
+      "length_of_stay": 3,
+      "bill_amount": 10343.39,
+      "payment_status": "insurance",
+      "allergies": [
+        "aspirin",
+        "penicillin"
+      ],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0004",
+      "name": "Nadia Sato",
+      "age": 38,
+      "gender": "F",
+      "ward": "General",
+      "diagnosis": [
+        "Migraine"
+      ],
+      "doctor": "Dr. Tanaka",
+      "admission_date": "2026-09-01",
+      "discharge_date": "2026-09-05",
+      "length_of_stay": 4,
+      "bill_amount": 15548.15,
+      "payment_status": "paid",
+      "allergies": [
+        "penicillin"
+      ],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0005",
+      "name": "Ines Olsen",
+      "age": 46,
+      "gender": "M",
+      "ward": "General",
+      "diagnosis": [
+        "Migraine"
+      ],
+      "doctor": "Dr. Chen",
+      "admission_date": "2026-03-23",
+      "discharge_date": "2026-03-28",
+      "length_of_stay": 5,
+      "bill_amount": 9016.63,
+      "payment_status": "paid",
+      "allergies": [
+        "peanuts"
+      ],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0006",
+      "name": "Sofia Muller",
+      "age": 74,
+      "gender": "M",
+      "ward": "General",
+      "diagnosis": [
+        "Asthma"
+      ],
+      "doctor": "Dr. Novak",
+      "admission_date": "2026-06-06",
+      "discharge_date": null,
+      "length_of_stay": 0,
+      "bill_amount": 19785.76,
+      "payment_status": "insurance",
+      "allergies": [
+        "aspirin",
+        "penicillin"
+      ],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0007",
+      "name": "Noah Nguyen",
+      "age": 75,
+      "gender": "M",
+      "ward": "Pediatrics",
+      "diagnosis": [
+        "Migraine"
+      ],
+      "doctor": "Dr. Weber",
+      "admission_date": "2026-09-09",
+      "discharge_date": "2026-09-13",
+      "length_of_stay": 4,
+      "bill_amount": 3152.56,
+      "payment_status": "paid",
+      "allergies": [
+        "peanuts"
+      ],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0008",
+      "name": "Liam Sato",
+      "age": 38,
+      "gender": "F",
+      "ward": "General",
+      "diagnosis": [
+        "Fracture",
+        "Sepsis"
+      ],
+      "doctor": "Dr. Weber",
+      "admission_date": "2026-05-08",
+      "discharge_date": null,
+      "length_of_stay": 0,
+      "bill_amount": 1766.49,
+      "payment_status": "paid",
+      "allergies": [
+        "latex"
+      ],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0009",
+      "name": "Kai Muller",
+      "age": 45,
+      "gender": "M",
+      "ward": "ICU",
+      "diagnosis": [
+        "Dehydration"
+      ],
+      "doctor": "Dr. Okafor",
+      "admission_date": "2026-08-07",
+      "discharge_date": "2026-08-10",
+      "length_of_stay": 3,
+      "bill_amount": 45810.1,
+      "payment_status": "paid",
+      "allergies": [
+        "peanuts",
+        "latex"
+      ],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0010",
+      "name": "Mia Ivanov",
+      "age": 78,
+      "gender": "F",
+      "ward": "ICU",
+      "diagnosis": [
+        "Fracture",
+        "Dehydration"
+      ],
+      "doctor": "Dr. Weber",
+      "admission_date": "2026-08-04",
+      "discharge_date": "2026-08-06",
+      "length_of_stay": 2,
+      "bill_amount": 37824.79,
+      "payment_status": "paid",
+      "allergies": [],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0011",
+      "name": "Zara Muller",
+      "age": 41,
+      "gender": "M",
+      "ward": "Cardiology",
+      "diagnosis": [
+        "Dehydration",
+        "Fracture"
+      ],
+      "doctor": "Dr. Alvarez",
+      "admission_date": "2026-03-06",
+      "discharge_date": "2026-03-08",
+      "length_of_stay": 2,
+      "bill_amount": 29153.47,
+      "payment_status": "paid",
+      "allergies": [
+        "penicillin",
+        "aspirin"
+      ],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0012",
+      "name": "Ravi Petrov",
+      "age": 67,
+      "gender": "F",
+      "ward": "General",
+      "diagnosis": [
+        "Dehydration"
+      ],
+      "doctor": "Dr. Patel",
+      "admission_date": "2026-02-02",
+      "discharge_date": "2026-02-05",
+      "length_of_stay": 3,
+      "bill_amount": 34969.89,
+      "payment_status": "insurance",
+      "allergies": [
+        "aspirin",
+        "iodine"
+      ],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0013",
+      "name": "Lena Sato",
+      "age": 51,
+      "gender": "M",
+      "ward": "General",
+      "diagnosis": [
+        "Migraine"
+      ],
+      "doctor": "Dr. Novak",
+      "admission_date": "2026-02-20",
+      "discharge_date": null,
+      "length_of_stay": 0,
+      "bill_amount": 3451.99,
+      "payment_status": "insurance",
+      "allergies": [],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0014",
+      "name": "Ava Haddad",
+      "age": 68,
+      "gender": "M",
+      "ward": "General",
+      "diagnosis": [
+        "Sepsis",
+        "Migraine"
+      ],
+      "doctor": "Dr. Tanaka",
+      "admission_date": "2026-06-12",
+      "discharge_date": "2026-06-17",
+      "length_of_stay": 5,
+      "bill_amount": 42084.1,
+      "payment_status": "paid",
+      "allergies": [],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0015",
+      "name": "Ivan Rossi",
+      "age": 50,
+      "gender": "F",
+      "ward": "Cardiology",
+      "diagnosis": [
+        "Asthma"
+      ],
+      "doctor": "Dr. Novak",
+      "admission_date": "2026-08-11",
+      "discharge_date": "2026-08-12",
+      "length_of_stay": 1,
+      "bill_amount": 30482.16,
+      "payment_status": "insurance",
+      "allergies": [],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0016",
+      "name": "Ines Nguyen",
+      "age": 70,
+      "gender": "M",
+      "ward": "General",
+      "diagnosis": [
+        "Dehydration",
+        "Hypertension"
+      ],
+      "doctor": "Dr. Tanaka",
+      "admission_date": "2026-03-30",
+      "discharge_date": "2026-04-03",
+      "length_of_stay": 4,
+      "bill_amount": 39665.64,
+      "payment_status": "insurance",
+      "allergies": [],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0017",
+      "name": "Lena Olsen",
+      "age": 25,
+      "gender": "M",
+      "ward": "Pediatrics",
+      "diagnosis": [
+        "Appendicitis"
+      ],
+      "doctor": "Dr. Weber",
+      "admission_date": "2026-04-14",
+      "discharge_date": "2026-04-16",
+      "length_of_stay": 2,
+      "bill_amount": 47191.5,
+      "payment_status": "insurance",
+      "allergies": [],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0018",
+      "name": "Ava Dubois",
+      "age": 50,
+      "gender": "M",
+      "ward": "Emergency",
+      "diagnosis": [
+        "Appendicitis"
+      ],
+      "doctor": "Dr. Okafor",
+      "admission_date": "2026-04-16",
+      "discharge_date": "2026-04-21",
+      "length_of_stay": 5,
+      "bill_amount": 43228.72,
+      "payment_status": "paid",
+      "allergies": [],
+      "tags": []
+    },
+    {
+      "patient_id": "PT-0019",
+      "name": "Kai Haddad",
+      "age": 41,
+      "gender": "F",
+      "ward": "General",
+      "diagnosis": [
+        "Sepsis"
+      ],
+      "doctor": "Dr. Patel",
+      "admission_date": "2026-05-23",
+      "discharge_date": null,
+      "length_of_stay": 0,
+      "bill_amount": 5128.44,
+      "payment_status": "insurance",
+      "allergies": [],
+      "tags": [
+        "reviewed"
+      ]
+    },
+    {
+      "patient_id": "PT-0020",
+      "name": "Ines Silva",
+      "age": 13,
+      "gender": "M",
+      "ward": "ICU",
+      "diagnosis": [
+        "Sepsis"
+      ],
+      "doctor": "Dr. Patel",
+      "admission_date": "2026-07-08",
+      "discharge_date": "2026-07-09",
+      "length_of_stay": 1,
+      "bill_amount": 9474.6,
+      "payment_status": "paid",
+      "allergies": [],
+      "tags": []
+    }
+  ],
+  "headline": "300 docs inserted, 31 updated, 10 deleted, 4 aggregations"
+}

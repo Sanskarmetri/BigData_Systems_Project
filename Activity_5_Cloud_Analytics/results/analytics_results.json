@@ -1,0 +1,1356 @@
+{
+  "activity": "Activity 5 - Cloud Log Analytics",
+  "mode": "SIMULATED",
+  "mode_detail": "Local MapReduce-style pipeline: 3 phases (map -> shuffle -> reduce) over Python multiprocessing worker processes. Emulates the MapReduce model; NOT executed on a Hadoop/YARN/Spark cluster.",
+  "engine": "Python multiprocessing MapReduce (map -> shuffle -> reduce)",
+  "generated_at": "2026-12-02T06:53:20+00:00",
+  "dataset": {
+    "log_file": "Activity_5_Cloud_Analytics/data/web_access_logs.log",
+    "parsed_file": "Activity_5_Cloud_Analytics/data/parsed_logs.csv",
+    "rows": 10000,
+    "date_range": [
+      "2026-09-24T00",
+      "2026-09-30T23"
+    ]
+  },
+  "totals": {
+    "requests": 10000,
+    "bytes_served": 1507543875,
+    "gb_served": 1.508,
+    "avg_response_bytes": 150754.4,
+    "unique_ips": 119,
+    "unique_urls": 20,
+    "errors": 995,
+    "error_rate_pct": 9.95,
+    "bot_share_pct": 27.5,
+    "api_share_pct": 18.65
+  },
+  "status_distribution": [
+    {
+      "status": 200,
+      "count": 7611,
+      "pct": 76.11
+    },
+    {
+      "status": 304,
+      "count": 808,
+      "pct": 8.08
+    },
+    {
+      "status": 301,
+      "count": 586,
+      "pct": 5.86
+    },
+    {
+      "status": 404,
+      "count": 576,
+      "pct": 5.76
+    },
+    {
+      "status": 401,
+      "count": 126,
+      "pct": 1.26
+    },
+    {
+      "status": 403,
+      "count": 109,
+      "pct": 1.09
+    },
+    {
+      "status": 500,
+      "count": 90,
+      "pct": 0.9
+    },
+    {
+      "status": 503,
+      "count": 84,
+      "pct": 0.84
+    },
+    {
+      "status": 502,
+      "count": 10,
+      "pct": 0.1
+    }
+  ],
+  "status_classes": [
+    {
+      "class": "2xx",
+      "count": 7611,
+      "pct": 76.11
+    },
+    {
+      "class": "3xx",
+      "count": 1394,
+      "pct": 13.94
+    },
+    {
+      "class": "4xx",
+      "count": 811,
+      "pct": 8.11
+    },
+    {
+      "class": "5xx",
+      "count": 184,
+      "pct": 1.84
+    }
+  ],
+  "hourly_traffic": [
+    {
+      "hour": "2026-09-24T00",
+      "requests": 87,
+      "bytes": 11624690,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-24T01",
+      "requests": 62,
+      "bytes": 7964718,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-24T02",
+      "requests": 57,
+      "bytes": 11390833,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-24T03",
+      "requests": 33,
+      "bytes": 5250679,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-24T04",
+      "requests": 33,
+      "bytes": 5643256,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-24T05",
+      "requests": 19,
+      "bytes": 2653281,
+      "errors": 0
+    },
+    {
+      "hour": "2026-09-24T06",
+      "requests": 27,
+      "bytes": 3686079,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-24T07",
+      "requests": 19,
+      "bytes": 4787395,
+      "errors": 0
+    },
+    {
+      "hour": "2026-09-24T08",
+      "requests": 20,
+      "bytes": 826131,
+      "errors": 0
+    },
+    {
+      "hour": "2026-09-24T09",
+      "requests": 10,
+      "bytes": 823517,
+      "errors": 0
+    },
+    {
+      "hour": "2026-09-24T10",
+      "requests": 24,
+      "bytes": 3473156,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-24T11",
+      "requests": 39,
+      "bytes": 5060035,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-24T12",
+      "requests": 66,
+      "bytes": 5685687,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-24T13",
+      "requests": 59,
+      "bytes": 6823820,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-24T14",
+      "requests": 75,
+      "bytes": 10958850,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-24T15",
+      "requests": 68,
+      "bytes": 11710911,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-24T16",
+      "requests": 67,
+      "bytes": 7721879,
+      "errors": 12
+    },
+    {
+      "hour": "2026-09-24T17",
+      "requests": 92,
+      "bytes": 14186565,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-24T18",
+      "requests": 85,
+      "bytes": 12548367,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-24T19",
+      "requests": 88,
+      "bytes": 11977644,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-24T20",
+      "requests": 95,
+      "bytes": 13723795,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-24T21",
+      "requests": 83,
+      "bytes": 14307203,
+      "errors": 11
+    },
+    {
+      "hour": "2026-09-24T22",
+      "requests": 106,
+      "bytes": 16486038,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-24T23",
+      "requests": 67,
+      "bytes": 13304423,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-25T00",
+      "requests": 73,
+      "bytes": 10549754,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-25T01",
+      "requests": 57,
+      "bytes": 10343730,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-25T02",
+      "requests": 47,
+      "bytes": 6371580,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-25T03",
+      "requests": 40,
+      "bytes": 4958787,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-25T04",
+      "requests": 27,
+      "bytes": 4407282,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-25T05",
+      "requests": 21,
+      "bytes": 5449266,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-25T06",
+      "requests": 22,
+      "bytes": 2708244,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-25T07",
+      "requests": 10,
+      "bytes": 2187044,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-25T08",
+      "requests": 26,
+      "bytes": 3898860,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-25T09",
+      "requests": 14,
+      "bytes": 2909922,
+      "errors": 0
+    },
+    {
+      "hour": "2026-09-25T10",
+      "requests": 18,
+      "bytes": 1551630,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-25T11",
+      "requests": 53,
+      "bytes": 10053823,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-25T12",
+      "requests": 43,
+      "bytes": 4996098,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-25T13",
+      "requests": 51,
+      "bytes": 5532838,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-25T14",
+      "requests": 81,
+      "bytes": 13045671,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-25T15",
+      "requests": 81,
+      "bytes": 14042535,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-25T16",
+      "requests": 76,
+      "bytes": 15973405,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-25T17",
+      "requests": 116,
+      "bytes": 18906066,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-25T18",
+      "requests": 97,
+      "bytes": 12563432,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-25T19",
+      "requests": 104,
+      "bytes": 13857925,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-25T20",
+      "requests": 106,
+      "bytes": 16333172,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-25T21",
+      "requests": 99,
+      "bytes": 13338997,
+      "errors": 13
+    },
+    {
+      "hour": "2026-09-25T22",
+      "requests": 81,
+      "bytes": 9980861,
+      "errors": 8
+    },
+    {
+      "hour": "2026-09-25T23",
+      "requests": 95,
+      "bytes": 16223796,
+      "errors": 11
+    },
+    {
+      "hour": "2026-09-26T00",
+      "requests": 70,
+      "bytes": 9590816,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-26T01",
+      "requests": 77,
+      "bytes": 9425627,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-26T02",
+      "requests": 51,
+      "bytes": 7227682,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-26T03",
+      "requests": 46,
+      "bytes": 3995746,
+      "errors": 30
+    },
+    {
+      "hour": "2026-09-26T04",
+      "requests": 28,
+      "bytes": 2351961,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-26T05",
+      "requests": 12,
+      "bytes": 1661958,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-26T06",
+      "requests": 16,
+      "bytes": 2210048,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-26T07",
+      "requests": 11,
+      "bytes": 1358027,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-26T08",
+      "requests": 14,
+      "bytes": 533274,
+      "errors": 0
+    },
+    {
+      "hour": "2026-09-26T09",
+      "requests": 20,
+      "bytes": 4385007,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-26T10",
+      "requests": 26,
+      "bytes": 6752651,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-26T11",
+      "requests": 36,
+      "bytes": 4451126,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-26T12",
+      "requests": 51,
+      "bytes": 9957242,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-26T13",
+      "requests": 59,
+      "bytes": 6598820,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-26T14",
+      "requests": 68,
+      "bytes": 9814873,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-26T15",
+      "requests": 109,
+      "bytes": 20327717,
+      "errors": 11
+    },
+    {
+      "hour": "2026-09-26T16",
+      "requests": 89,
+      "bytes": 15640193,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-26T17",
+      "requests": 84,
+      "bytes": 18560980,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-26T18",
+      "requests": 100,
+      "bytes": 14484817,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-26T19",
+      "requests": 97,
+      "bytes": 13366273,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-26T20",
+      "requests": 118,
+      "bytes": 18204148,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-26T21",
+      "requests": 91,
+      "bytes": 18460210,
+      "errors": 13
+    },
+    {
+      "hour": "2026-09-26T22",
+      "requests": 79,
+      "bytes": 9505467,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-26T23",
+      "requests": 84,
+      "bytes": 11393819,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-27T00",
+      "requests": 75,
+      "bytes": 9560894,
+      "errors": 12
+    },
+    {
+      "hour": "2026-09-27T01",
+      "requests": 55,
+      "bytes": 9550269,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-27T02",
+      "requests": 49,
+      "bytes": 5280083,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-27T03",
+      "requests": 50,
+      "bytes": 9137302,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-27T04",
+      "requests": 28,
+      "bytes": 2016193,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-27T05",
+      "requests": 22,
+      "bytes": 1744508,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-27T06",
+      "requests": 18,
+      "bytes": 737652,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-27T07",
+      "requests": 17,
+      "bytes": 2300435,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-27T08",
+      "requests": 20,
+      "bytes": 4158854,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-27T09",
+      "requests": 26,
+      "bytes": 5043418,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-27T10",
+      "requests": 35,
+      "bytes": 6189608,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-27T11",
+      "requests": 38,
+      "bytes": 4341975,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-27T12",
+      "requests": 48,
+      "bytes": 6038349,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-27T13",
+      "requests": 63,
+      "bytes": 9698249,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-27T14",
+      "requests": 75,
+      "bytes": 10300399,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-27T15",
+      "requests": 87,
+      "bytes": 11854655,
+      "errors": 8
+    },
+    {
+      "hour": "2026-09-27T16",
+      "requests": 83,
+      "bytes": 13671299,
+      "errors": 11
+    },
+    {
+      "hour": "2026-09-27T17",
+      "requests": 102,
+      "bytes": 18261260,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-27T18",
+      "requests": 91,
+      "bytes": 13628933,
+      "errors": 12
+    },
+    {
+      "hour": "2026-09-27T19",
+      "requests": 104,
+      "bytes": 14505564,
+      "errors": 8
+    },
+    {
+      "hour": "2026-09-27T20",
+      "requests": 107,
+      "bytes": 14718443,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-27T21",
+      "requests": 97,
+      "bytes": 14797021,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-27T22",
+      "requests": 81,
+      "bytes": 14606849,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-27T23",
+      "requests": 87,
+      "bytes": 12029164,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-28T00",
+      "requests": 63,
+      "bytes": 11260563,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-28T01",
+      "requests": 59,
+      "bytes": 8542021,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-28T02",
+      "requests": 51,
+      "bytes": 11149221,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-28T03",
+      "requests": 44,
+      "bytes": 6248263,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-28T04",
+      "requests": 32,
+      "bytes": 4530639,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-28T05",
+      "requests": 24,
+      "bytes": 4698542,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-28T06",
+      "requests": 14,
+      "bytes": 3946248,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-28T07",
+      "requests": 19,
+      "bytes": 1727867,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-28T08",
+      "requests": 16,
+      "bytes": 2524882,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-28T09",
+      "requests": 18,
+      "bytes": 4196043,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-28T10",
+      "requests": 33,
+      "bytes": 4254881,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-28T11",
+      "requests": 39,
+      "bytes": 6772047,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-28T12",
+      "requests": 58,
+      "bytes": 6144196,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-28T13",
+      "requests": 47,
+      "bytes": 6135697,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-28T14",
+      "requests": 70,
+      "bytes": 12635458,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-28T15",
+      "requests": 88,
+      "bytes": 14476213,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-28T16",
+      "requests": 82,
+      "bytes": 12770459,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-28T17",
+      "requests": 104,
+      "bytes": 20048219,
+      "errors": 13
+    },
+    {
+      "hour": "2026-09-28T18",
+      "requests": 108,
+      "bytes": 11682001,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-28T19",
+      "requests": 103,
+      "bytes": 15869031,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-28T20",
+      "requests": 115,
+      "bytes": 15021992,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-28T21",
+      "requests": 89,
+      "bytes": 13328227,
+      "errors": 7
+    },
+    {
+      "hour": "2026-09-28T22",
+      "requests": 75,
+      "bytes": 10480625,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-28T23",
+      "requests": 91,
+      "bytes": 12459201,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-29T00",
+      "requests": 72,
+      "bytes": 11425632,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-29T01",
+      "requests": 67,
+      "bytes": 8092178,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-29T02",
+      "requests": 42,
+      "bytes": 4558667,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-29T03",
+      "requests": 36,
+      "bytes": 3782108,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-29T04",
+      "requests": 30,
+      "bytes": 4624863,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-29T05",
+      "requests": 21,
+      "bytes": 914185,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-29T06",
+      "requests": 18,
+      "bytes": 4066489,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-29T07",
+      "requests": 12,
+      "bytes": 2203190,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-29T08",
+      "requests": 17,
+      "bytes": 2849052,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-29T09",
+      "requests": 24,
+      "bytes": 4341082,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-29T10",
+      "requests": 22,
+      "bytes": 3199133,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-29T11",
+      "requests": 39,
+      "bytes": 7138613,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-29T12",
+      "requests": 60,
+      "bytes": 9012762,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-29T13",
+      "requests": 57,
+      "bytes": 7516461,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-29T14",
+      "requests": 71,
+      "bytes": 13607688,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-29T15",
+      "requests": 89,
+      "bytes": 13074312,
+      "errors": 14
+    },
+    {
+      "hour": "2026-09-29T16",
+      "requests": 102,
+      "bytes": 11802783,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-29T17",
+      "requests": 93,
+      "bytes": 12052287,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-29T18",
+      "requests": 112,
+      "bytes": 12809057,
+      "errors": 14
+    },
+    {
+      "hour": "2026-09-29T19",
+      "requests": 88,
+      "bytes": 13364357,
+      "errors": 13
+    },
+    {
+      "hour": "2026-09-29T20",
+      "requests": 104,
+      "bytes": 15253189,
+      "errors": 13
+    },
+    {
+      "hour": "2026-09-29T21",
+      "requests": 86,
+      "bytes": 12859351,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-29T22",
+      "requests": 89,
+      "bytes": 14495625,
+      "errors": 8
+    },
+    {
+      "hour": "2026-09-29T23",
+      "requests": 73,
+      "bytes": 13375881,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-30T00",
+      "requests": 57,
+      "bytes": 10505422,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-30T01",
+      "requests": 69,
+      "bytes": 11740864,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-30T02",
+      "requests": 44,
+      "bytes": 6250394,
+      "errors": 3
+    },
+    {
+      "hour": "2026-09-30T03",
+      "requests": 41,
+      "bytes": 7774055,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-30T04",
+      "requests": 38,
+      "bytes": 5622723,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-30T05",
+      "requests": 28,
+      "bytes": 4624969,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-30T06",
+      "requests": 10,
+      "bytes": 1928825,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-30T07",
+      "requests": 16,
+      "bytes": 1312776,
+      "errors": 0
+    },
+    {
+      "hour": "2026-09-30T08",
+      "requests": 17,
+      "bytes": 3718996,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-30T09",
+      "requests": 15,
+      "bytes": 334759,
+      "errors": 2
+    },
+    {
+      "hour": "2026-09-30T10",
+      "requests": 31,
+      "bytes": 3422928,
+      "errors": 5
+    },
+    {
+      "hour": "2026-09-30T11",
+      "requests": 33,
+      "bytes": 5978973,
+      "errors": 4
+    },
+    {
+      "hour": "2026-09-30T12",
+      "requests": 41,
+      "bytes": 6390513,
+      "errors": 1
+    },
+    {
+      "hour": "2026-09-30T13",
+      "requests": 60,
+      "bytes": 8427685,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-30T14",
+      "requests": 66,
+      "bytes": 12978583,
+      "errors": 9
+    },
+    {
+      "hour": "2026-09-30T15",
+      "requests": 97,
+      "bytes": 12429153,
+      "errors": 11
+    },
+    {
+      "hour": "2026-09-30T16",
+      "requests": 97,
+      "bytes": 16533916,
+      "errors": 6
+    },
+    {
+      "hour": "2026-09-30T17",
+      "requests": 95,
+      "bytes": 16008797,
+      "errors": 11
+    },
+    {
+      "hour": "2026-09-30T18",
+      "requests": 98,
+      "bytes": 15496216,
+      "errors": 11
+    },
+    {
+      "hour": "2026-09-30T19",
+      "requests": 102,
+      "bytes": 15769752,
+      "errors": 10
+    },
+    {
+      "hour": "2026-09-30T20",
+      "requests": 100,
+      "bytes": 16600124,
+      "errors": 8
+    },
+    {
+      "hour": "2026-09-30T21",
+      "requests": 93,
+      "bytes": 13325186,
+      "errors": 14
+    },
+    {
+      "hour": "2026-09-30T22",
+      "requests": 95,
+      "bytes": 15391635,
+      "errors": 8
+    },
+    {
+      "hour": "2026-09-30T23",
+      "requests": 78,
+      "bytes": 10421622,
+      "errors": 10
+    }
+  ],
+  "top_pages": [
+    {
+      "url": "/static/js/app.bundle.js",
+      "hits": 1118,
+      "bytes": 464019044
+    },
+    {
+      "url": "/",
+      "hits": 1013,
+      "bytes": 29505845
+    },
+    {
+      "url": "/static/css/main.css",
+      "hits": 965,
+      "bytes": 409439559
+    },
+    {
+      "url": "/products",
+      "hits": 820,
+      "bytes": 25262929
+    },
+    {
+      "url": "/search",
+      "hits": 698,
+      "bytes": 20475567
+    },
+    {
+      "url": "/api/v1/products",
+      "hits": 657,
+      "bytes": 7365626
+    },
+    {
+      "url": "/static/img/logo.png",
+      "hits": 631,
+      "bytes": 259647925
+    },
+    {
+      "url": "/favicon.ico",
+      "hits": 606,
+      "bytes": 18412772
+    },
+    {
+      "url": "/products/wireless-headphones",
+      "hits": 513,
+      "bytes": 15286408
+    },
+    {
+      "url": "/static/img/hero.jpg",
+      "hits": 481,
+      "bytes": 206188685
+    },
+    {
+      "url": "/products/laptop-pro-14",
+      "hits": 471,
+      "bytes": 13672854
+    },
+    {
+      "url": "/api/v1/cart",
+      "hits": 362,
+      "bytes": 4100403
+    }
+  ],
+  "top_ips": [
+    {
+      "ip": "203.0.113.66",
+      "requests": 120,
+      "errors": 120,
+      "error_rate": 100.0
+    },
+    {
+      "ip": "203.0.113.25",
+      "requests": 102,
+      "errors": 5,
+      "error_rate": 4.9
+    },
+    {
+      "ip": "198.51.100.14",
+      "requests": 102,
+      "errors": 8,
+      "error_rate": 7.84
+    },
+    {
+      "ip": "203.0.113.26",
+      "requests": 100,
+      "errors": 14,
+      "error_rate": 14.0
+    },
+    {
+      "ip": "203.0.113.55",
+      "requests": 100,
+      "errors": 7,
+      "error_rate": 7.0
+    },
+    {
+      "ip": "203.0.113.23",
+      "requests": 99,
+      "errors": 13,
+      "error_rate": 13.13
+    },
+    {
+      "ip": "203.0.113.11",
+      "requests": 99,
+      "errors": 10,
+      "error_rate": 10.1
+    },
+    {
+      "ip": "198.51.100.31",
+      "requests": 99,
+      "errors": 8,
+      "error_rate": 8.08
+    },
+    {
+      "ip": "192.0.2.4",
+      "requests": 98,
+      "errors": 6,
+      "error_rate": 6.12
+    },
+    {
+      "ip": "203.0.113.17",
+      "requests": 97,
+      "errors": 11,
+      "error_rate": 11.34
+    },
+    {
+      "ip": "203.0.113.4",
+      "requests": 97,
+      "errors": 10,
+      "error_rate": 10.31
+    },
+    {
+      "ip": "203.0.113.18",
+      "requests": 97,
+      "errors": 8,
+      "error_rate": 8.25
+    }
+  ],
+  "user_agents": [
+    {
+      "family": "Chrome",
+      "count": 4580,
+      "pct": 45.8
+    },
+    {
+      "family": "Googlebot",
+      "count": 1193,
+      "pct": 11.93
+    },
+    {
+      "family": "Safari",
+      "count": 986,
+      "pct": 9.86
+    },
+    {
+      "family": "Firefox",
+      "count": 903,
+      "pct": 9.03
+    },
+    {
+      "family": "Other",
+      "count": 781,
+      "pct": 7.81
+    },
+    {
+      "family": "curl",
+      "count": 729,
+      "pct": 7.29
+    },
+    {
+      "family": "python-requests",
+      "count": 448,
+      "pct": 4.48
+    },
+    {
+      "family": "Bingbot",
+      "count": 380,
+      "pct": 3.8
+    }
+  ],
+  "asset_mix": [
+    {
+      "asset": "page",
+      "count": 4171,
+      "pct": 41.71
+    },
+    {
+      "asset": "static",
+      "count": 3801,
+      "pct": 38.01
+    },
+    {
+      "asset": "api",
+      "count": 1865,
+      "pct": 18.65
+    },
+    {
+      "asset": "content",
+      "count": 163,
+      "pct": 1.63
+    }
+  ],
+  "anomalies": [
+    {
+      "ip": "203.0.113.66",
+      "failed_requests": 120,
+      "total_requests": 120,
+      "note": "possible credential-guessing or scanning - review access logs / apply rate limiting"
+    }
+  ],
+  "error_peak": {
+    "hour": "2026-09-26T03",
+    "requests": 46,
+    "bytes": 3995746,
+    "errors": 30
+  },
+  "mapreduce": {
+    "framework": "local MapReduce emulation (multiprocessing)",
+    "executor": "multiprocessing",
+    "mappers": 4,
+    "mapper_workers": [
+      "worker-1 (pid chunk)",
+      "worker-2 (pid chunk)",
+      "worker-3 (pid chunk)",
+      "worker-4 (pid chunk)"
+    ],
+    "reducers": 1,
+    "input_splits": 4,
+    "intermediate_records": 105735,
+    "distinct_keys": {
+      "url": 20,
+      "url_bytes": 20,
+      "status": 9,
+      "status_class": 4,
+      "ip": 119,
+      "hour": 168,
+      "hour_bytes": 168,
+      "ua_family": 8,
+      "asset": 4,
+      "method": 2,
+      "bot_ip": 119,
+      "error_ip": 119,
+      "error_status": 6,
+      "hour_errors": 161
+    },
+    "map_ms": 31.36,
+    "shuffle_reduce_ms": 5.68,
+    "wall_time_ms": 37.08,
+    "records_per_sec": 269986.3
+  },
+  "headline": "10000 log lines analysed in 37.08 ms (4 mappers)"
+}

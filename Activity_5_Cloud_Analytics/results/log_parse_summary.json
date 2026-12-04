@@ -1,0 +1,7 @@
+{
+  "lines_read": 10000,
+  "parsed": 10000,
+  "malformed": 0,
+  "input": "data/web_access_logs.log",
+  "output": "data/parsed_logs.csv"
+}

@@ -1,0 +1,105 @@
+==============================================================================
+ACTIVITY 4 - EXECUTION RESULTS
+==============================================================================
+activity        : MongoDB - E-Commerce Product Catalogue
+technology      : MongoDB (real server) + PyMongo
+execution mode  : REAL_MONGODB
+engine          : MongoDB 7.0.45
+status          : COMPLETED
+run id          : 20261202_122014_32320
+started         : 2026-12-02T12:20:22+05:30
+finished        : 2026-12-02T12:20:23+05:30
+duration        : 1.37s
+evidence        : evidence/execution_runs/20261202_122014_32320/Activity_4_MongoDB
+mode detail     : Live MongoDB server at mongodb://localhost:27017
+
+------------------------------------------------------------------------------
+VALIDATION CHECKS
+------------------------------------------------------------------------------
+  STATUS  CHECK                                                           EXPECTED           ACTUAL
+  PASS    Mode is real MongoDB                                            REAL_MONGODB       REAL_MONGODB
+  PASS    MongoDB engine reported                                         MongoDB <version>  MongoDB 7.0.45
+  PASS    Products inserted                                               300                300
+  PASS    Aggregation pipelines                                           4                  4
+  PASS    Indexes created                                                 4                  4
+  PASS    Total indexes including _id                                     5                  5
+  PASS    CRUD read operations present                                    read stats         True
+  PASS    CRUD update operations present                                  update stats       True
+  PASS    CRUD delete operations present                                  delete stats       True
+  PASS    Live product collection has at least the 300 inserted products  >= 300             301
+
+------------------------------------------------------------------------------
+ACTUAL METRICS
+------------------------------------------------------------------------------
+  products_inserted          300
+  live_documents             301
+  aggregations               4
+  indexes                    4
+  update_modified            15
+  engines                    MongoDB 7.0.45
+
+------------------------------------------------------------------------------
+OUTPUT FILES
+------------------------------------------------------------------------------
+  Activity_4_MongoDB/results/product_catalogue_results.json
+  Activity_4_MongoDB/results/product_documents.json
+
+------------------------------------------------------------------------------
+SCREENSHOTS
+------------------------------------------------------------------------------
+  not captured: runner was not started from an interactive terminal; screenshots are skipped (activity still executes normally)
+
+==============================================================================
+COMPLETE TABULAR RESULTS (identical to Terminal output)
+==============================================================================
+========================================================================================================================
+COMPLETE TABULAR RESULTS - ACTIVITY 4 (no rows omitted)
+========================================================================================================================
+
+AGGREGATION: avg_price_and_reviews_by_category
++----------------+----------+--------------------+---------------+
+| _id            | products | avg_price          | total_reviews |
++----------------+----------+--------------------+---------------+
+| Fashion        | 41       | 13859.216829268293 | 22076         |
+| Books          | 40       | 13624.076250000002 | 23084         |
+| Electronics    | 60       | 12616.768166666667 | 38655         |
+| Beauty         | 54       | 12436.524074074076 | 35207         |
+| Sports         | 56       | 11808.848214285714 | 35440         |
+| Home & Kitchen | 50       | 11764.9272         | 27929         |
++----------------+----------+--------------------+---------------+
+Complete result: 6 row(s) - every row shown
+
+AGGREGATION: inventory_by_brand
++----------+----------+--------+--------------------+
+| _id      | products | stock  | avg_rating         |
++----------+----------+--------+--------------------+
+| Orbit    | 57       | 8344   | 3.8438596491228068 |
+| Nimbus   | 59       | 6890   | 3.852542372881356  |
+| Cedar    | 49       | 6617   | 3.9224489795918367 |
+| Solstice | 50       | 6287   | 3.98               |
+| Vertex   | 47       | 5594   | 3.8808510638297875 |
+| Aurora   | 39       | 5249   | 3.958974358974359  |
++----------+----------+--------+--------------------+
+Complete result: 6 row(s) - every row shown
+
+AGGREGATION: warehouse_distribution
++---------+----------+--------------------+
+| _id     | products | avg_price          |
++---------+----------+--------------------+
+| MUM-WH3 | 78       | 12411.91           |
+| HYD-WH4 | 78       | 11487.22076923077  |
+| BLR-WH1 | 77       | 13697.390779220781 |
+| DEL-WH2 | 68       | 12830.586764705882 |
++---------+----------+--------------------+
+Complete result: 4 row(s) - every row shown
+
+AGGREGATION: products_by_price_band
++--------+----------+--------------------+
+| _id    | products | avg_rating         |
++--------+----------+--------------------+
+| 0      | 14       | 3.8214285714285716 |
+| 1000   | 38       | 4.102631578947369  |
+| 5000   | 61       | 3.734426229508197  |
+| 10000  | 188      | 3.921276595744681  |
++--------+----------+--------------------+
+Complete result: 4 row(s) - every row shown
