@@ -3,7 +3,8 @@
 **Student:** Sanskar Metri · **USN:** 1MS24CI106  
 **Department:** Computer Science and Engineering (Artificial Intelligence & Machine Learning), Section B  
 **Institution:** M. S. Ramaiah Institute of Technology, Bengaluru  
-**Course:** Big Data Systems (CI52) · **Academic year:** 2026–2027
+**Course:** Big Data Systems (CI52) · **Academic year:** 2026–2027  
+**Repository:** [github.com/Sanskarmetri/BigData_Systems_Project](https://github.com/Sanskarmetri/BigData_Systems_Project)
 
 A reproducible, evidence-backed implementation of five big-data paradigms — batch
 analytics, real-time messaging, stateful stream processing, document databases and
@@ -205,7 +206,7 @@ backend configuration and report builder all reference those paths.
 ### Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Sanskarmetri/BigData_Systems_Project.git
 cd BigData_Systems_Project
 
 python3 -m venv .venv

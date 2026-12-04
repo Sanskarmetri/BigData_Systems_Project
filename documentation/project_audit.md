@@ -7,7 +7,8 @@ reproducible and free of credentials.
 
 **Audit snapshot:** 4 December 2026  
 **Project root:** `~/Documents/BigData_Systems_Project`  
-**Branch:** `main` (initial commit prepared; no remote configured at audit time)
+**Branch:** `main`  
+**Remote:** [`github.com/Sanskarmetri/BigData_Systems_Project`](https://github.com/Sanskarmetri/BigData_Systems_Project)
 
 ---
 
@@ -44,7 +45,7 @@ rewritten for presentation purposes.
 | No obvious credentials in source/docs | **PASS** | Secret scan over source, config and documentation |
 | README images and relative links | **PASS** | Checked after final documentation edit |
 | Final report regenerated from current JSON | **PASS** | `documentation/Big_Data_Systems_Final_Report.docx` / `.pdf` |
-| Git remote / push | **PENDING AUTHORIZATION** | No remote configured before user approval |
+| Git remote / push | **PASS** | `origin` configured; `main` tracks `origin/main` |
 
 ---
 
