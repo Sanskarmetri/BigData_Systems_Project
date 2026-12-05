@@ -254,11 +254,13 @@ Main endpoint families:
 
 | Layer | Files | Responsibility |
 |---|---|---|
-| Routing | `frontend/App.jsx` | Sidebar layout and six routes |
+| Routing / shell | `frontend/App.jsx` | Responsive sidebar, skip link, mobile drawer and six routes |
+| Top bar | `frontend/src/components/Topbar.jsx` | Page context, API health status and repository link |
 | Pages | `frontend/src/pages/*.jsx` | Overview plus one page per activity |
-| Charts | `frontend/src/charts/*.jsx` | Recharts wrappers for sales, traffic, patient, catalogue and log data |
-| Components | `frontend/src/components/*.jsx` | `ModeBanner`, `StatCard`, `DataTable`, `Loader`, `SectionCard` |
-| API client | `frontend/src/api/client.js` | Axios calls to `/api` |
+| Charts | `frontend/src/charts/*.jsx` | Recharts wrappers with empty states and accessible labels |
+| Components | `frontend/src/components/*.jsx` | `PageHeader`, `ModeBanner`, `StatCard`, `DataTable`, `Loader`, `SectionCard`, `Icon` |
+| API client | `frontend/src/api/client.js` | Axios calls to `/api`, configurable production base URL |
+| Design system | `frontend/src/index.css` | Tokens, layout, responsive breakpoints and state styling |
 
 The Vite dev server proxies `/api` to `http://127.0.0.1:8000`, so the browser
 uses a single origin and no CORS configuration is needed during development.
@@ -343,3 +345,64 @@ BigData_Systems_Project/
 The project never claims that AWS, Azure, GCP, Hadoop or a real Flink cluster
 was deployed. The only real distributed services used are the local Docker
 Kafka broker and MongoDB server.
+
+---
+
+## 11. Deployment topology (prepared, not executed)
+
+The repository includes configuration for a read-only hosted demo, but no public
+deployment has been performed.
+
+```mermaid
+flowchart LR
+    U["Reviewer browser"] --> V["Vercel<br/>React + Vite build"]
+    V -->|"HTTPS · VITE_API_BASE_URL"| R["Render<br/>FastAPI read API"]
+    R --> F["Committed result JSON<br/>evidence/execution_status.json"]
+    A["Local activities<br/>Kafka / MongoDB Docker"] -.->|"results committed"| F
+```
+
+- **Frontend:** Vercel, root directory `frontend`, Vite preset, SPA rewrite.
+- **Backend:** Render blueprint in `render.yaml`, health check at `/api/health`.
+- **CORS:** explicit allow-list from `CORS_ORIGINS`; no wildcard.
+- **Boundary:** hosted infrastructure serves stored results only. It does not
+  run Kafka, MongoDB or any activity.
+- **Status:** prepared; manual authorization is required before deployment. See
+  [deployment.md](deployment.md).
+
+The API exposes `loaded_at` separately from `data_as_of` so the dashboard can
+distinguish when the files were read from when the evidence run finished.
+
+---
+
+## 12. Dashboard design and accessibility
+
+The frontend is a read-only evidence explorer with a persistent desktop sidebar
+and a mobile drawer.
+
+| Concern | Implementation |
+|---|---|
+| Navigation | React Router; `NavLink` supplies active state and `aria-current` |
+| Visual identity | Dark navy surface, cyan/blue accents, SVG brand banner and logo |
+| Responsive layout | Sidebar drawer below 980 px; single-column activity cards below 700 px |
+| Loading | Skeleton blocks with a status role |
+| Errors | Actionable error box with API/result guidance and retry |
+| Empty data | Explicit `not_run` page with the command needed to generate results |
+| Charts | Recharts with accessible labels; empty states when a series has no rows |
+| Tables | Scope attributes, optional captions and horizontal overflow handling |
+| Motion | `prefers-reduced-motion` disables transitions and skeleton animation |
+| Keyboard | Skip link, visible focus rings, button-based query accordions |
+| Provenance | Stored-evidence badges and a real/simulated legend on the overview |
+
+The design deliberately uses the existing API shape. A visual redesign did not
+change endpoint paths, result JSON or the real/simulated disclosures.
+
+---
+
+## 13. Related documents
+
+- [API reference](api.md)
+- [Deployment](deployment.md)
+- [Performance](performance.md)
+- [Troubleshooting](troubleshooting.md)
+- [Roadmap](roadmap.md)
+- [Technical decisions](technical_decisions.md)

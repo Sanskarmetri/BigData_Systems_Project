@@ -34,18 +34,30 @@ command (see `DEMO_COMMANDS.md`) and capture the final screen.
 
 ## Dashboard preview images
 
-The README uses a second set of genuine dashboard captures:
+The README uses a second set of genuine dashboard captures in
+`screenshots/portfolio/`. They are generated from the running dashboard rather
+than captured by hand:
 
 ```text
-screenshots/01_overview.png
-screenshots/02_activity1_hive_sales.png
-screenshots/03_activity2_kafka_traffic.png
-screenshots/04_activity3_flink_patients.png
-screenshots/05_activity4_mongodb_records.png
-screenshots/06_activity5_cloud_analytics.png
+screenshots/portfolio/01_overview.webp
+screenshots/portfolio/02_activity1_hive_sales.webp
+screenshots/portfolio/03_activity2_kafka_traffic.webp
+screenshots/portfolio/04_activity3_flink_patients.webp
+screenshots/portfolio/05_activity4_mongodb_records.webp
+screenshots/portfolio/06_activity5_cloud_analytics.webp
 ```
 
-Replace them in the same way if the dashboard layout changes.
+Regenerate them after a UI change:
+
+```bash
+SCREENSHOT_DIR=screenshots/portfolio \
+SCREENSHOT_FORMAT=webp \
+node scripts/screenshot_dashboard.mjs http://127.0.0.1:8000
+```
+
+`SCREENSHOT_FORMAT=webp` requires `cwebp`; without it the script keeps PNG files.
+The submitted report images (`01_Hive.png` … `06_Dashboard.png`) remain separate
+and are not overwritten by this command.
 
 ## After capturing
 

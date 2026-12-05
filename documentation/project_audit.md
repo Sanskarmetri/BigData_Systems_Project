@@ -38,12 +38,14 @@ rewritten for presentation purposes.
 | Result values match the documented benchmarks | **PASS** | [`results.md`](results.md), [`execution_status.json`](../evidence/execution_status.json) |
 | Automated tests | **PASS** — 30 passed, 1 warning | `.venv/bin/python -m pytest tests/ -q` |
 | Docker Compose configuration | **PASS** | `docker compose config` exit code 0 |
-| Frontend production build | **PASS** — 725 modules transformed | `npm run build` |
+| Frontend production build | **PASS** — 729 modules transformed | `npm run build` |
 | Backend API tests | **PASS** | `tests/test_api.py` via FastAPI TestClient |
 | Mode disclosure on every activity | **PASS** | Result JSON `mode` / `mode_detail`, dashboard badge |
 | No `.env` file committed | **PASS** | Only `.env.example` exists; `.env` is git-ignored |
 | No obvious credentials in source/docs | **PASS** | Secret scan over source, config and documentation |
-| README images and relative links | **PASS** | Checked after final documentation edit |
+| README images and relative links | **PASS** | `scripts/ci/check_markdown_links.py` |
+| GitHub Actions CI | **PASS locally** | `.github/workflows/ci.yml`; first hosted run occurs after the branch is pushed |
+| Deployment configuration | **PREPARED, NOT DEPLOYED** | `frontend/vercel.json`, `render.yaml`, `backend/Dockerfile` |
 | Final report regenerated from current JSON | **PASS** | `documentation/Big_Data_Systems_Final_Report.docx` / `.pdf` |
 | Git remote / push | **PASS** | `origin` configured; `main` tracks `origin/main` |
 
