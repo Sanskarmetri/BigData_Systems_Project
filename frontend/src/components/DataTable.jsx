@@ -1,18 +1,25 @@
 /**
- * Generic data table.
- * columns: [{ key, label, numeric?, format?(value, row)? }]
+ * Generic accessible data table.
+ * columns: [{ key, label, numeric?, mono?, format?(value, row)? }]
  */
-export default function DataTable({ columns, rows, keyPrefix = 'row', empty = 'No rows.' }) {
+export default function DataTable({
+  columns,
+  rows,
+  keyPrefix = 'row',
+  empty = 'No rows.',
+  caption,
+}) {
   if (!rows || rows.length === 0) {
     return <div className="empty">{empty}</div>;
   }
   return (
     <div className="table-wrap">
-      <table className="data">
+      <table className="data" aria-label={caption || undefined}>
+        {caption ? <caption className="sr-only">{caption}</caption> : null}
         <thead>
           <tr>
             {columns.map((col) => (
-              <th key={col.key} className={col.numeric ? 'num' : ''}>
+              <th key={col.key} scope="col" className={col.numeric ? 'num' : ''}>
                 {col.label}
               </th>
             ))}
@@ -37,7 +44,9 @@ export default function DataTable({ columns, rows, keyPrefix = 'row', empty = 'N
 function renderValue(value) {
   if (value === null || value === undefined) return '–';
   if (typeof value === 'number') {
-    return Number.isInteger(value) ? value.toLocaleString() : value.toLocaleString(undefined, { maximumFractionDigits: 2 });
+    return Number.isInteger(value)
+      ? value.toLocaleString()
+      : value.toLocaleString(undefined, { maximumFractionDigits: 2 });
   }
   if (Array.isArray(value)) return value.join(', ');
   return String(value);

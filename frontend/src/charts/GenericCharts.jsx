@@ -3,6 +3,7 @@ import {
   PieChart, Pie, Cell, Legend,
 } from 'recharts';
 import { COLORS, tooltipStyle } from './SalesCharts.jsx';
+import { Empty } from '../components/Loader.jsx';
 
 const num = (v) => Number(v).toLocaleString();
 
@@ -11,10 +12,10 @@ const num = (v) => Number(v).toLocaleString();
  * aggregation endpoints return (and several other list endpoints).
  */
 export function LabelValueBar({ data, color = '#4f9dff', valueName = 'Value', horizontal = false }) {
-  if (!data || data.length === 0) return <div className="empty">No rows.</div>;
+  if (!data || data.length === 0) return <Empty title="No aggregation rows" message="This pipeline returned no rows." />;
   if (horizontal) {
     return (
-      <div className="chart-box">
+      <div className="chart-box" role="img" aria-label={`${valueName} by category`}>
         <ResponsiveContainer>
           <BarChart data={data} layout="vertical" margin={{ top: 8, right: 16, left: 30, bottom: 4 }}>
             <CartesianGrid strokeDasharray="3 3" stroke="#263042" />
@@ -32,7 +33,7 @@ export function LabelValueBar({ data, color = '#4f9dff', valueName = 'Value', ho
     );
   }
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label={`${valueName} by category`}>
       <ResponsiveContainer>
         <BarChart data={data} margin={{ top: 8, right: 12, left: 4, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />
@@ -51,9 +52,9 @@ export function LabelValueBar({ data, color = '#4f9dff', valueName = 'Value', ho
 }
 
 export function LabelValuePie({ data, valueName = 'Value' }) {
-  if (!data || data.length === 0) return <div className="empty">No rows.</div>;
+  if (!data || data.length === 0) return <Empty title="No aggregation rows" message="This pipeline returned no rows." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label={`${valueName} share`}>
       <ResponsiveContainer>
         <PieChart>
           <Pie data={data} dataKey="value" nameKey="label" outerRadius={108}

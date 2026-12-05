@@ -3,18 +3,20 @@ import {
   Legend, ResponsiveContainer, PieChart, Pie, Cell, LabelList,
 } from 'recharts';
 import { COLORS, tooltipStyle } from './SalesCharts.jsx';
+import { Empty } from '../components/Loader.jsx';
 
 const num = (v) => Number(v).toLocaleString();
 
 /** Requests + errors per hour across the 7-day log. */
 export function HourlyArea({ data }) {
+  if (!data?.length) return <Empty title="No hourly traffic" message="No hourly log aggregates are available." />;
   const rows = (data || []).map((h) => ({
     label: String(h.hour).slice(5),       // "09-24T07"
     requests: h.requests,
     errors: h.errors,
   }));
   return (
-    <div className="chart-box tall">
+    <div className="chart-box tall" role="img" aria-label="Requests and errors per hour">
       <ResponsiveContainer>
         <AreaChart data={rows} margin={{ top: 8, right: 12, left: 4, bottom: 4 }}>
           <defs>
@@ -40,9 +42,10 @@ export function HourlyArea({ data }) {
 
 /** HTTP status distribution (donut by status code). */
 export function StatusPie({ data }) {
+  if (!data?.length) return <Empty title="No status data" message="No HTTP status distribution is available." />;
   const rows = (data || []).map((d) => ({ ...d, name: String(d.status) }));
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="HTTP status distribution">
       <ResponsiveContainer>
         <PieChart>
           <Pie data={rows} dataKey="count" nameKey="name" innerRadius={58} outerRadius={104}
@@ -63,9 +66,10 @@ export function StatusPie({ data }) {
 
 /** Most requested pages. */
 export function TopPagesBar({ data }) {
+  if (!data?.length) return <Empty title="No pages" message="No requested-page data is available." />;
   const rows = (data || []).slice(0, 10);
   return (
-    <div className="chart-box tall">
+    <div className="chart-box tall" role="img" aria-label="Most requested pages">
       <ResponsiveContainer>
         <BarChart data={rows} layout="vertical" margin={{ top: 8, right: 20, left: 30, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />
@@ -83,8 +87,9 @@ export function TopPagesBar({ data }) {
 
 /** User-agent families seen in the log. */
 export function UserAgentBar({ data }) {
+  if (!data?.length) return <Empty title="No user agents" message="No user-agent families were parsed." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="Top user-agent families">
       <ResponsiveContainer>
         <BarChart data={data} margin={{ top: 8, right: 12, left: 4, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />

@@ -4,6 +4,8 @@ import StatCard from '../components/StatCard.jsx';
 import ModeBanner from '../components/ModeBanner.jsx';
 import DataTable from '../components/DataTable.jsx';
 import SectionCard from '../components/SectionCard.jsx';
+import PageHeader from '../components/PageHeader.jsx';
+import NotRun from '../components/NotRun.jsx';
 import { Loading, ErrorBox } from '../components/Loader.jsx';
 import { LabelValueBar, LabelValuePie } from '../charts/GenericCharts.jsx';
 
@@ -38,7 +40,15 @@ export default function MongoRecords() {
   if (error) return <ErrorBox message={error} />;
   if (!catalogue) return <Loading what="MongoDB catalogue results" />;
   if (catalogue.status === 'not_run') {
-    return <><h1 className="page-title">Activity 4 — MongoDB</h1><ErrorBox message={catalogue.message} /></>;
+    return (
+      <NotRun
+        eyebrow="Activity 04 · Document database"
+        title="MongoDB product catalogue"
+        subtitle="Schema validation, CRUD, indexes and aggregation pipelines."
+        message={catalogue.message}
+        command="docker compose up -d mongo && ./run_activity.sh 4"
+      />
+    );
   }
 
   const ops = catalogue.operations || {};
@@ -52,15 +62,11 @@ export default function MongoRecords() {
 
   return (
     <div>
-      <div className="page-head">
-        <h1 className="page-title">Activity 4 — MongoDB E-Commerce Product Catalogue</h1>
-        <p className="page-sub">
-          Product documents in <span className="mono">{catalogue.database}.{catalogue.collection}</span>:
-          schema-validated CRUD, unique/compound indexes and four aggregation pipelines
-          ($group, $bucket). A live MongoDB server is used when available; otherwise the
-          mongomock emulator is explicitly labelled SIMULATED.
-        </p>
-      </div>
+      <PageHeader
+        eyebrow="Activity 04 · Document database"
+        title="MongoDB product catalogue"
+        subtitle={<>Product documents in <span className="mono">{catalogue.database}.{catalogue.collection}</span>: schema-validated CRUD, unique/compound indexes and four aggregation pipelines ($group, $bucket). A live MongoDB server is used when available; otherwise the mongomock emulator is explicitly labelled SIMULATED.</>}
+      />
 
       <ModeBanner mode={catalogue.mode} detail={catalogue.mode_detail} />
 

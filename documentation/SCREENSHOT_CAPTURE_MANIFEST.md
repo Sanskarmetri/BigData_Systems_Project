@@ -19,6 +19,11 @@ any image from the friend's report.
 > Automated `screencapture` is blocked here (see `MANUAL_SCREENSHOT_GUIDE.md`).
 > Use ⌘⇧4 then Space and click the Terminal/browser window, or run
 > `bash scripts/capture_terminal.sh <n>` to open a titled Terminal window.
+>
+> The redesigned README uses a separate, script-generated set of dashboard
+> captures in [`screenshots/portfolio/`](../screenshots/portfolio/README.md).
+> Those WebP images are portfolio assets; this manifest continues to track the
+> numbered report figures below.
 
 ---
 

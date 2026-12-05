@@ -2,6 +2,7 @@ import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend,
   ResponsiveContainer, LineChart, Line, PieChart, Pie, Cell,
 } from 'recharts';
+import { Empty } from '../components/Loader.jsx';
 
 export const COLORS = [
   '#4f9dff', '#37d39b', '#ffb454', '#ff6b6b', '#a78bfa',
@@ -12,8 +13,9 @@ const money = (v) => `€${Number(v).toLocaleString(undefined, { maximumFraction
 const axisNum = (v) => Number(v).toLocaleString();
 
 export function CategoryBar({ data }) {
+  if (!data?.length) return <Empty title="No category data" message="Q1 did not return rows." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="Revenue by product category">
       <ResponsiveContainer>
         <BarChart data={data} margin={{ top: 8, right: 12, left: 4, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />
@@ -29,8 +31,9 @@ export function CategoryBar({ data }) {
 }
 
 export function MonthlyRevenueLine({ data }) {
+  if (!data?.length) return <Empty title="No monthly data" message="Q2 did not return rows." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="Monthly revenue trend">
       <ResponsiveContainer>
         <LineChart data={data} margin={{ top: 8, right: 12, left: 4, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />
@@ -46,8 +49,9 @@ export function MonthlyRevenueLine({ data }) {
 }
 
 export function RegionBar({ data }) {
+  if (!data?.length) return <Empty title="No regional data" message="Q4 did not return rows." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="Revenue by region">
       <ResponsiveContainer>
         <BarChart data={data} margin={{ top: 8, right: 12, left: 4, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />
@@ -66,8 +70,9 @@ export function RegionBar({ data }) {
 }
 
 export function ChannelPie({ data }) {
+  if (!data?.length) return <Empty title="No channel data" message="Q7 did not return rows." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="Revenue share by sales channel">
       <ResponsiveContainer>
         <PieChart>
           <Pie data={data} dataKey="revenue" nameKey="channel"
@@ -85,9 +90,9 @@ export function ChannelPie({ data }) {
 }
 
 export const tooltipStyle = {
-  background: '#161d2b',
-  border: '1px solid #263042',
-  borderRadius: 8,
-  color: '#e6edf7',
+  background: '#0f1624',
+  border: '1px solid #223149',
+  borderRadius: 10,
+  color: '#e8eefc',
   fontSize: 12.5,
 };

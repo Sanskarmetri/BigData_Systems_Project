@@ -3,11 +3,13 @@ import {
   Legend, ResponsiveContainer, PieChart, Pie, Cell, ReferenceLine,
 } from 'recharts';
 import { COLORS, tooltipStyle } from './SalesCharts.jsx';
+import { Empty } from '../components/Loader.jsx';
 
 /** Alert windows grouped by clinical alert type. */
 export function AlertsByTypeBar({ data }) {
+  if (!data?.length) return <Empty title="No alerts" message="No clinical alert windows were detected." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="Alert windows by clinical type">
       <ResponsiveContainer>
         <BarChart data={data} margin={{ top: 8, right: 12, left: 4, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />
@@ -27,8 +29,9 @@ export function AlertsByTypeBar({ data }) {
 
 /** Alerts split by severity (warning / critical). */
 export function SeverityPie({ data }) {
+  if (!data?.length) return <Empty title="No severity data" message="No alert severity breakdown is available." />;
   return (
-    <div className="chart-box">
+    <div className="chart-box" role="img" aria-label="Alerts by severity">
       <ResponsiveContainer>
         <PieChart>
           <Pie data={data} dataKey="count" nameKey="severity" outerRadius={105}
@@ -49,12 +52,13 @@ export function SeverityPie({ data }) {
  * 60-second window (produced by the keyed windowed Flink job).
  */
 export function PatientVitalsLine({ data }) {
+  if (!data?.length) return <Empty title="No patient windows" message="Select a patient with windowed vitals." />;
   const rows = (data || []).map((w) => ({
     ...w,
     label: String(w.window_start).slice(11, 16),
   }));
   return (
-    <div className="chart-box tall">
+    <div className="chart-box tall" role="img" aria-label="Windowed heart rate and oxygen saturation for the selected patient">
       <ResponsiveContainer>
         <LineChart data={rows} margin={{ top: 8, right: 12, left: 0, bottom: 4 }}>
           <CartesianGrid strokeDasharray="3 3" stroke="#263042" />

@@ -28,7 +28,7 @@ app = FastAPI(
         "(Hive, Kafka, Flink, MongoDB, Cloud Analytics) and serves them "
         "to the React dashboard."
     ),
-    version="1.0.0",
+    version="1.1.0",
 )
 
 app.add_middleware(
@@ -55,7 +55,14 @@ app.include_router(
 
 @app.get("/api/health", tags=["System"])
 def health() -> dict:
-    return {"status": "ok", "server_time": time.time(), "port": API_PORT}
+    """Liveness probe used by local checks and hosted-platform health checks."""
+    return {
+        "status": "ok",
+        "service": "bigdata-systems-api",
+        "version": app.version,
+        "server_time": time.time(),
+        "port": API_PORT,
+    }
 
 
 @app.get("/api/overview", tags=["System"])

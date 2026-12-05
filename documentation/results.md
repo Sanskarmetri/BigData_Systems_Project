@@ -8,7 +8,7 @@ the evidence column; nothing is hand-entered or estimated.
 > **Central status:** [`evidence/execution_status.json`](../evidence/execution_status.json)  
 > **Test suite:** `30 passed, 1 warning`  
 > **Docker Compose configuration:** valid  
-> **Frontend production build:** succeeded (725 modules)
+> **Frontend production build:** succeeded (729 modules, portfolio build)
 
 ---
 
@@ -265,8 +265,8 @@ docker compose config
 
 # Frontend production build
 cd frontend && npm run build
-# ✓ 725 modules transformed
-# ✓ built in 786ms
+# ✓ 729 modules transformed
+# ✓ built in 765ms
 ```
 
 The API tests exercise all five routers through FastAPI's test client and do not

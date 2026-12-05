@@ -190,12 +190,24 @@ The tests cover:
 
 ```bash
 cd frontend
+npm ci
 npm run build
 cd ..
 ```
 
 The build output goes to `frontend/dist/`, which FastAPI can serve directly.
 It is excluded from Git because it is generated.
+
+For a hosted frontend, set the production API URL before building:
+
+```bash
+cd frontend
+VITE_API_BASE_URL=https://your-api-host/api npm run build
+```
+
+The local development server does not need this variable because Vite proxies
+`/api` to `127.0.0.1:8000`. See [deployment.md](deployment.md) for the Vercel and
+Render configuration.
 
 ---
 

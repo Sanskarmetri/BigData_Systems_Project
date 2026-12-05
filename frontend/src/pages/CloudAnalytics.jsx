@@ -4,6 +4,8 @@ import StatCard from '../components/StatCard.jsx';
 import ModeBanner from '../components/ModeBanner.jsx';
 import DataTable from '../components/DataTable.jsx';
 import SectionCard from '../components/SectionCard.jsx';
+import PageHeader from '../components/PageHeader.jsx';
+import NotRun from '../components/NotRun.jsx';
 import { Loading, ErrorBox } from '../components/Loader.jsx';
 import { HourlyArea, StatusPie, TopPagesBar, UserAgentBar } from '../charts/LogCharts.jsx';
 
@@ -35,7 +37,17 @@ export default function CloudAnalytics() {
 
   if (error) return <ErrorBox message={error} />;
   if (!doc) return <Loading what="log analytics results" />;
-  if (doc.status === 'not_run') return <><h1 className="page-title">Activity 5 — Cloud Logs</h1><ErrorBox message={doc.message} /></>;
+  if (doc.status === 'not_run') {
+    return (
+      <NotRun
+        eyebrow="Activity 05 · Distributed log analysis"
+        title="Cloud log analytics"
+        subtitle="A local multiprocessing implementation of map, shuffle and reduce."
+        message={doc.message}
+        command="./run_activity.sh 5"
+      />
+    );
+  }
 
   const totals = doc.totals || {};
   const mr = doc.mapreduce || {};
@@ -43,14 +55,11 @@ export default function CloudAnalytics() {
 
   return (
     <div>
-      <div className="page-head">
-        <h1 className="page-title">Activity 5 — Cloud Log Analytics</h1>
-        <p className="page-sub">
-          Seven days of web-server access logs ({(dataset.rows ?? 0).toLocaleString()}{' '}
-          lines) analysed with a MapReduce-style pipeline: map workers emit
-          intermediate key/value pairs, the shuffle groups them, reducers aggregate.
-        </p>
-      </div>
+      <PageHeader
+        eyebrow="Activity 05 · Distributed log analysis"
+        title="Cloud log analytics"
+        subtitle={<>Seven days of web-server access logs ({(dataset.rows ?? 0).toLocaleString()} lines) analysed with a MapReduce-style pipeline: map workers emit intermediate key/value pairs, the shuffle groups them, reducers aggregate.</>}
+      />
 
       <ModeBanner mode={doc.mode} detail={doc.mode_detail} />
 
