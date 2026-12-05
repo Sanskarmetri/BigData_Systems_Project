@@ -27,6 +27,7 @@ FLINK_RESULTS = PROJECT_ROOT / "Activity_3_Flink" / "results" / "flink_results.j
 MONGO_RESULTS = PROJECT_ROOT / "Activity_4_MongoDB" / "results" / "mongo_results.json"
 PRODUCT_CATALOGUE_RESULTS = PROJECT_ROOT / "Activity_4_MongoDB" / "results" / "product_catalogue_results.json"
 ANALYTICS_RESULTS = PROJECT_ROOT / "Activity_5_Cloud_Analytics" / "results" / "analytics_results.json"
+EVIDENCE_STATUS = PROJECT_ROOT / "evidence" / "execution_status.json"
 
 HIVE_CSV_RESULTS_DIR = PROJECT_ROOT / "Activity_1_Hive" / "results"
 KAFKA_CSV_RESULTS_DIR = PROJECT_ROOT / "Activity_2_Kafka" / "results"
@@ -47,7 +48,9 @@ CORS_ORIGINS = [
     origin.strip()
     for origin in os.getenv(
         "CORS_ORIGINS",
-        "http://localhost:5173,http://127.0.0.1:5173,http://localhost:4173,http://127.0.0.1:4173",
+        "http://localhost:5173,http://127.0.0.1:5173,"
+        "http://localhost:4173,http://127.0.0.1:4173,"
+        "http://localhost:3000,http://127.0.0.1:3000",
     ).split(",")
     if origin.strip()
 ]

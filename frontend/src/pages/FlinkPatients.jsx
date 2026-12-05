@@ -4,6 +4,8 @@ import StatCard from '../components/StatCard.jsx';
 import ModeBanner from '../components/ModeBanner.jsx';
 import DataTable from '../components/DataTable.jsx';
 import SectionCard from '../components/SectionCard.jsx';
+import PageHeader from '../components/PageHeader.jsx';
+import NotRun from '../components/NotRun.jsx';
 import { Loading, ErrorBox } from '../components/Loader.jsx';
 import { AlertsByTypeBar, SeverityPie, PatientVitalsLine } from '../charts/PatientCharts.jsx';
 
@@ -46,22 +48,28 @@ export default function FlinkPatients() {
 
   if (error) return <ErrorBox message={error} />;
   if (!doc) return <Loading what="Flink job results" />;
-  if (doc.status === 'not_run') return <><h1 className="page-title">Activity 3 — Flink Vitals</h1><ErrorBox message={doc.message} /></>;
+  if (doc.status === 'not_run') {
+    return (
+      <NotRun
+        eyebrow="Activity 03 · Stream processing"
+        title="Flink patient monitoring"
+        subtitle="Keyed event-time windows, watermarks and clinical alert rules."
+        message={doc.message}
+        command="./run_activity.sh 3"
+      />
+    );
+  }
 
   const stream = doc.stream || {};
   const patients = [...new Set((doc.window_stats || []).map((w) => w.patient_id))].sort();
 
   return (
     <div>
-      <div className="page-head">
-        <h1 className="page-title">Activity 3 — Flink Patient Monitoring</h1>
-        <p className="page-sub">
-          Streaming vital signs processed by a keyed, event-time windowed job:{' '}
-          <span className="mono">{doc.job_name}</span> — {doc.window?.type}{' '}
-          {doc.window?.size_sec} s windows fire when the watermark passes the window
-          end, then clinical alert rules evaluate each closed window.
-        </p>
-      </div>
+      <PageHeader
+        eyebrow="Activity 03 · Stream processing"
+        title="Flink patient monitoring"
+        subtitle={<>Streaming vital signs processed by a keyed, event-time windowed job: <span className="mono">{doc.job_name}</span> — {doc.window?.type} {doc.window?.size_sec} s windows fire when the watermark passes the window end, then clinical alert rules evaluate each closed window.</>}
+      />
 
       <ModeBanner mode={doc.mode} detail={doc.mode_detail} />
 

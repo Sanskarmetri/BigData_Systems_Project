@@ -4,6 +4,8 @@ import StatCard from '../components/StatCard.jsx';
 import ModeBanner from '../components/ModeBanner.jsx';
 import DataTable from '../components/DataTable.jsx';
 import SectionCard from '../components/SectionCard.jsx';
+import PageHeader from '../components/PageHeader.jsx';
+import NotRun from '../components/NotRun.jsx';
 import { Loading, ErrorBox } from '../components/Loader.jsx';
 import { WindowSpeedLine, SegmentSpeedBar, CongestionBar } from '../charts/TrafficCharts.jsx';
 
@@ -29,7 +31,17 @@ export default function KafkaTraffic() {
 
   if (error) return <ErrorBox message={error} />;
   if (!doc) return <Loading what="stream results" />;
-  if (doc.status === 'not_run') return <><h1 className="page-title">Activity 2 — Kafka Traffic</h1><ErrorBox message={doc.message} /></>;
+  if (doc.status === 'not_run') {
+    return (
+      <NotRun
+        eyebrow="Activity 02 · Real-time messaging"
+        title="Kafka traffic stream"
+        subtitle="A real Apache Kafka broker with an independent producer and consumer."
+        message={doc.message}
+        command="docker compose up -d kafka && ./run_activity.sh 2"
+      />
+    );
+  }
 
   const p = doc.producer || {};
   const c = doc.consumer || {};
@@ -37,14 +49,11 @@ export default function KafkaTraffic() {
 
   return (
     <div>
-      <div className="page-head">
-        <h1 className="page-title">Activity 2 — Kafka Traffic Stream</h1>
-        <p className="page-sub">
-          A producer publishes vehicle telemetry to the topic{' '}
-          <span className="mono">{doc.topic}</span>; an independent consumer performs
-          tumbling-window aggregation (60 s) and per-segment congestion analysis.
-        </p>
-      </div>
+      <PageHeader
+        eyebrow="Activity 02 · Real-time messaging"
+        title="Kafka traffic stream"
+        subtitle={<>A producer publishes vehicle telemetry to the topic <span className="mono">{doc.topic}</span>; an independent consumer performs tumbling-window aggregation (60 s) and per-segment congestion analysis.</>}
+      />
 
       <ModeBanner mode={doc.mode} detail={doc.mode_detail} />
 

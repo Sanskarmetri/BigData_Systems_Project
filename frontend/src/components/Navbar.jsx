@@ -1,29 +1,44 @@
 import { NavLink } from 'react-router-dom';
+import Icon from './Icon.jsx';
 
-/**
- * Sidebar navigation - kept as a separate component so App.jsx stays declarative.
- */
-export default function Navbar() {
-  const items = [
-    { to: '/', label: 'Overview', end: true },
-    { to: '/hive', label: '1 · Hive Sales' },
-    { to: '/kafka', label: '2 · Kafka Traffic' },
-    { to: '/flink', label: '3 · Flink Vitals' },
-    { to: '/mongo', label: '4 · MongoDB Records' },
-    { to: '/analytics', label: '5 · Cloud Logs' },
-  ];
+const WORKSPACE = [
+  { to: '/', label: 'Overview', icon: 'grid', end: true },
+];
+
+const ACTIVITIES = [
+  { to: '/hive', label: 'Hive Sales', short: '1', icon: 'database' },
+  { to: '/kafka', label: 'Kafka Traffic', short: '2', icon: 'stream' },
+  { to: '/flink', label: 'Flink Vitals', short: '3', icon: 'activity' },
+  { to: '/mongo', label: 'MongoDB Records', short: '4', icon: 'layers' },
+  { to: '/analytics', label: 'Cloud Logs', short: '5', icon: 'cloud' },
+];
+
+function NavItem({ item, onNavigate }) {
   return (
-    <nav className="nav">
-      {items.map((item) => (
-        <NavLink
-          key={item.to}
-          to={item.to}
-          end={item.end}
-          className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}
-        >
-          {item.label}
-        </NavLink>
-      ))}
+    <NavLink
+      to={item.to}
+      end={item.end}
+      onClick={onNavigate}
+      className={({ isActive }) => `nav-link${isActive ? ' active' : ''}`}
+    >
+      <span className="nav-icon"><Icon name={item.icon} size={17} /></span>
+      <span className="nav-label">{item.label}</span>
+      {item.short ? <span className="nav-index">{item.short}</span> : null}
+    </NavLink>
+  );
+}
+
+export default function Navbar({ onNavigate }) {
+  return (
+    <nav className="nav" aria-label="Primary navigation">
+      <div className="nav-group">
+        <span className="nav-group-label">Workspace</span>
+        {WORKSPACE.map((item) => <NavItem key={item.to} item={item} onNavigate={onNavigate} />)}
+      </div>
+      <div className="nav-group">
+        <span className="nav-group-label">Activities</span>
+        {ACTIVITIES.map((item) => <NavItem key={item.to} item={item} onNavigate={onNavigate} />)}
+      </div>
     </nav>
   );
 }

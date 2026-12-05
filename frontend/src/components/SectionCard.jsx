@@ -1,13 +1,16 @@
-export default function SectionCard({ title, extra, children }) {
+export default function SectionCard({ title, subtitle, extra, children, className = '' }) {
   return (
-    <div className="card">
+    <section className={`card${className ? ` ${className}` : ''}`}>
       {(title || extra) && (
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12 }}>
-          {title ? <h3>{title}</h3> : <span />}
-          {extra}
+        <div className="section-head">
+          <div>
+            {title ? <h3>{title}</h3> : null}
+            {subtitle ? <p className="section-subtitle">{subtitle}</p> : null}
+          </div>
+          {extra ? <div className="section-extra">{extra}</div> : null}
         </div>
       )}
       {children}
-    </div>
+    </section>
   );
 }

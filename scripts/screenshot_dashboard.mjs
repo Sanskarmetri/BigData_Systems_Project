@@ -5,14 +5,22 @@
  *   node scripts/screenshot_dashboard.mjs [baseUrl]
  *   (default baseUrl: http://localhost:5173, falls back to http://127.0.0.1:8000)
  *
+ * Environment:
+ *   SCREENSHOT_DIR=screenshots/portfolio   write to a separate folder
+ *   SCREENSHOT_FORMAT=webp                 export WebP when cwebp is installed
+ *
  * Browser resolution order:
  *   1. Playwright's bundled Chromium (npx playwright install chromium)
  *   2. System Brave via executablePath (Chromium-based, no download)
  */
 import { createRequire } from 'node:module';
-import { mkdir } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { mkdir, rm } from 'node:fs/promises';
 import path from 'node:path';
+import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
+
+const execFileAsync = promisify(execFile);
 
 // playwright is installed inside frontend/node_modules -> resolve from there
 const require = createRequire(
@@ -30,8 +38,9 @@ const ROUTES = [
 
 const BRAVE =
   '/Applications/Brave Browser.app/Contents/MacOS/Brave Browser';
-const OUT_DIR = path.join(
-  path.dirname(fileURLToPath(import.meta.url)), '..', 'screenshots');
+const OUT_DIR = process.env.SCREENSHOT_DIR
+  ? path.resolve(process.env.SCREENSHOT_DIR)
+  : path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'screenshots');
 
 async function launch() {
   try {
@@ -66,7 +75,7 @@ for (const [route, name, hasCharts] of ROUTES) {
   const page = await context.newPage();
   try {
     await page.goto(baseUrl + route, { waitUntil: 'networkidle', timeout: 30000 });
-    await page.waitForSelector('.page-title', { timeout: 15000 });
+    await page.waitForSelector('.page-title, .hero-title', { timeout: 15000 });
     // wait until data loaded and (for chart pages) at least one chart rendered
     await page.waitForFunction(
       (needCharts) =>
@@ -78,8 +87,22 @@ for (const [route, name, hasCharts] of ROUTES) {
       { timeout: 25000 },
     );
     await page.waitForTimeout(700); // let chart animations settle
-    const file = path.join(OUT_DIR, `${name}.png`);
-    await page.screenshot({ path: file, fullPage: true });
+    const pngFile = path.join(OUT_DIR, `${name}.png`);
+    await page.screenshot({ path: pngFile, fullPage: true });
+    let file = pngFile;
+
+    // Optional WebP export for README assets. Requires cwebp on PATH.
+    if (process.env.SCREENSHOT_FORMAT === 'webp') {
+      const webpFile = path.join(OUT_DIR, `${name}.webp`);
+      try {
+        await execFileAsync('cwebp', ['-quiet', '-q', '84', pngFile, '-o', webpFile]);
+        await rm(pngFile);
+        file = webpFile;
+      } catch {
+        console.warn('[screenshot] cwebp unavailable; keeping PNG');
+      }
+    }
+
     console.log(`[screenshot] saved ${path.relative(process.cwd(), file)}`);
   } catch (err) {
     failed += 1;

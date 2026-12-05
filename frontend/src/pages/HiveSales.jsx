@@ -4,6 +4,8 @@ import StatCard from '../components/StatCard.jsx';
 import ModeBanner from '../components/ModeBanner.jsx';
 import DataTable from '../components/DataTable.jsx';
 import SectionCard from '../components/SectionCard.jsx';
+import PageHeader from '../components/PageHeader.jsx';
+import NotRun from '../components/NotRun.jsx';
 import { Loading, ErrorBox } from '../components/Loader.jsx';
 import { CategoryBar, MonthlyRevenueLine, RegionBar, ChannelPie } from '../charts/SalesCharts.jsx';
 
@@ -39,21 +41,28 @@ export default function HiveSales() {
 
   if (error) return <ErrorBox message={error} />;
   if (!doc) return <Loading what="Hive results" />;
-  if (doc.status === 'not_run') return <><h1 className="page-title">Activity 1 — Hive Sales</h1><ErrorBox message={doc.message} /></>;
+  if (doc.status === 'not_run') {
+    return (
+      <NotRun
+        eyebrow="Activity 01 · Batch analytics"
+        title="Hive sales analysis"
+        subtitle="HiveQL over a retail star schema, with a clearly labelled DuckDB execution layer."
+        message={doc.message}
+        command="./run_activity.sh 1"
+      />
+    );
+  }
 
   const analytical = queries.filter((q) => q.kind !== 'ddl');
   const timings = doc.timings || {};
 
   return (
     <div>
-      <div className="page-head">
-        <h1 className="page-title">Activity 1 — Hive Sales Analysis</h1>
-        <p className="page-sub">
-          Analytical queries written in HiveQL (<span className="mono">{doc.source_file}</span>)
-          over an external table loaded from CSV — revenue trends, top products,
-          star-schema join and window-function ranking.
-        </p>
-      </div>
+      <PageHeader
+        eyebrow="Activity 01 · Batch analytics"
+        title="Hive sales analysis"
+        subtitle={<>Analytical queries written in HiveQL (<span className="mono">{doc.source_file}</span>) over an external table loaded from CSV — revenue trends, top products, star-schema join and window-function ranking.</>}
+      ></PageHeader>
 
       <ModeBanner mode={doc.mode} detail={doc.mode_detail} />
 
@@ -99,15 +108,21 @@ export default function HiveSales() {
           const rows = toRows(q.columns, q.rows);
           return (
             <div className="query-item" key={q.id}>
-              <div className="query-head" onClick={() => setOpenId(isOpen ? null : q.id)}>
+              <button
+                type="button"
+                className="query-head"
+                onClick={() => setOpenId(isOpen ? null : q.id)}
+                aria-expanded={isOpen}
+                aria-controls={`query-body-${q.id}`}
+              >
                 <span className="query-id">{q.id}</span>
                 <span className="query-title">{q.title}</span>
                 <span className="muted small">{q.row_count} rows</span>
                 <span className="badge info">{q.execution_time_ms.toFixed(2)} ms</span>
-                <span className="muted">{isOpen ? '▾' : '▸'}</span>
-              </div>
+                <span className="muted" aria-hidden="true">{isOpen ? '▾' : '▸'}</span>
+              </button>
               {isOpen && (
-                <div className="query-body">
+                <div className="query-body" id={`query-body-${q.id}`}>
                   <pre className="code">{q.sql}</pre>
                   {q.duckdb_sql && q.duckdb_sql !== q.sql && (
                     <>

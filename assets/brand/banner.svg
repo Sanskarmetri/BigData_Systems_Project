@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+  <title id="title">Big Data Systems project banner</title>
+  <desc id="desc">Five big-data pipelines unified in one evidence-backed FastAPI and React dashboard.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07101E"/>
+      <stop offset="0.55" stop-color="#0B1628"/>
+      <stop offset="1" stop-color="#0B1D2A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="60" x2="700" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F9DFF"/>
+      <stop offset="0.55" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="980" y1="80" x2="1520" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#122039" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0B1728" stop-opacity="0.64"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7DD3FC" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="500" fill="url(#bg)"/>
+  <rect width="1600" height="500" fill="url(#grid)"/>
+  <circle cx="1280" cy="60" r="220" fill="#0EA5E9" opacity="0.10" filter="url(#soft)"/>
+  <circle cx="760" cy="470" r="190" fill="#2DD4BF" opacity="0.08" filter="url(#soft)"/>
+
+  <!-- Brand mark -->
+  <g transform="translate(76 64)">
+    <path d="M40 0 74.6 20v40L40 80 5.4 60V20L40 0Z" fill="#0C1729" stroke="url(#accent)" stroke-width="2"/>
+    <path d="M40 13 60.5 25 40 37 19.5 25 40 13Z" fill="#E8F6FF"/>
+    <path d="M19.5 38 40 50l20.5-12v9L40 59 19.5 47v-9Z" fill="#22D3EE" opacity="0.9"/>
+    <path d="M19.5 54 40 66l20.5-12v7L40 73 19.5 61v-7Z" fill="#2DD4BF" opacity="0.72"/>
+  </g>
+
+  <text x="176" y="104" fill="#DCEBFF" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" letter-spacing="3.2">BIG DATA SYSTEMS</text>
+  <text x="176" y="132" fill="#7890AF" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="15" letter-spacing="1.4">EVIDENCE-BACKED DATA ENGINEERING PORTFOLIO</text>
+
+  <text x="76" y="232" fill="#F4F9FF" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="55" font-weight="750" letter-spacing="-1.7">Five pipelines.</text>
+  <text x="76" y="294" fill="#F4F9FF" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="55" font-weight="750" letter-spacing="-1.7">One dashboard.</text>
+  <text x="78" y="344" fill="#9FB3D1" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="19">Batch analytics, real-time messaging, stream processing,</text>
+  <text x="78" y="372" fill="#9FB3D1" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="19">document storage and distributed log analysis — honestly labelled.</text>
+
+  <g font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="14.5" font-weight="600">
+    <rect x="78" y="408" width="122" height="34" rx="17" fill="#12213A" stroke="#23415F"/>
+    <text x="139" y="430" text-anchor="middle" fill="#9CC8FF">HiveQL</text>
+    <rect x="212" y="408" width="184" height="34" rx="17" fill="#12213A" stroke="#23415F"/>
+    <text x="304" y="430" text-anchor="middle" fill="#9CC8FF">Apache Kafka</text>
+    <rect x="408" y="408" width="194" height="34" rx="17" fill="#12213A" stroke="#23415F"/>
+    <text x="505" y="430" text-anchor="middle" fill="#9CC8FF">Flink semantics</text>
+    <rect x="614" y="408" width="132" height="34" rx="17" fill="#12213A" stroke="#23415F"/>
+    <text x="680" y="430" text-anchor="middle" fill="#9CC8FF">MongoDB</text>
+    <rect x="758" y="408" width="151" height="34" rx="17" fill="#12213A" stroke="#23415F"/>
+    <text x="833" y="430" text-anchor="middle" fill="#9CC8FF">MapReduce</text>
+  </g>
+
+  <!-- Dashboard preview panel -->
+  <g transform="translate(960 70)">
+    <rect width="560" height="360" rx="24" fill="url(#panel)" stroke="#25415F"/>
+    <rect x="1" y="1" width="558" height="54" rx="23" fill="#0D192A" stroke="#20364F"/>
+    <circle cx="28" cy="28" r="5" fill="#2DD4BF"/>
+    <text x="44" y="34" fill="#B8CBE4" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">pipeline overview</text>
+    <rect x="450" y="17" width="86" height="22" rx="11" fill="#12352F" stroke="#28624F"/>
+    <circle cx="463" cy="28" r="3" fill="#2DD4BF"/>
+    <text x="473" y="32" fill="#7CE8C8" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="700">STORED</text>
+
+    <g font-family="Inter, -apple-system, Segoe UI, sans-serif">
+      <rect x="24" y="76" width="118" height="70" rx="12" fill="#101F34" stroke="#203A57"/>
+      <text x="40" y="101" fill="#7188A7" font-size="10.5" letter-spacing="1">ACTIVITIES</text>
+      <text x="40" y="132" fill="#F2F8FF" font-size="28" font-weight="700">5</text>
+
+      <rect x="154" y="76" width="118" height="70" rx="12" fill="#101F34" stroke="#203A57"/>
+      <text x="170" y="101" fill="#7188A7" font-size="10.5" letter-spacing="1">READY</text>
+      <text x="170" y="132" fill="#2DD4BF" font-size="28" font-weight="700">5/5</text>
+
+      <rect x="284" y="76" width="118" height="70" rx="12" fill="#101F34" stroke="#203A57"/>
+      <text x="300" y="101" fill="#7188A7" font-size="10.5" letter-spacing="1">REAL</text>
+      <text x="300" y="132" fill="#4F9DFF" font-size="28" font-weight="700">2</text>
+
+      <rect x="414" y="76" width="118" height="70" rx="12" fill="#101F34" stroke="#203A57"/>
+      <text x="430" y="101" fill="#7188A7" font-size="10.5" letter-spacing="1">TESTS</text>
+      <text x="430" y="132" fill="#F5B65C" font-size="28" font-weight="700">30</text>
+    </g>
+
+    <!-- Pipeline nodes -->
+    <g stroke="#2C4D6B" stroke-width="1.4">
+      <path d="M66 204v22M152 204v22M238 204v22M324 204v22M410 204v22"/>
+      <path d="M66 226h344"/>
+    </g>
+    <g font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="600">
+      <rect x="26" y="184" width="80" height="28" rx="8" fill="#112945" stroke="#2C5B85"/>
+      <text x="66" y="202" text-anchor="middle" fill="#A9D2FF">Hive</text>
+      <rect x="112" y="184" width="80" height="28" rx="8" fill="#112945" stroke="#2C5B85"/>
+      <text x="152" y="202" text-anchor="middle" fill="#A9D2FF">Kafka</text>
+      <rect x="198" y="184" width="80" height="28" rx="8" fill="#112945" stroke="#2C5B85"/>
+      <text x="238" y="202" text-anchor="middle" fill="#A9D2FF">Flink</text>
+      <rect x="284" y="184" width="80" height="28" rx="8" fill="#112945" stroke="#2C5B85"/>
+      <text x="324" y="202" text-anchor="middle" fill="#A9D2FF">Mongo</text>
+      <rect x="370" y="184" width="80" height="28" rx="8" fill="#112945" stroke="#2C5B85"/>
+      <text x="410" y="202" text-anchor="middle" fill="#A9D2FF">Cloud</text>
+    </g>
+
+    <!-- Bars -->
+    <g>
+      <rect x="26" y="252" width="506" height="78" rx="12" fill="#0D1A2C" stroke="#1E354D"/>
+      <rect x="44" y="300" width="36" height="14" rx="4" fill="#3B82F6"/>
+      <rect x="92" y="282" width="36" height="32" rx="4" fill="#22D3EE"/>
+      <rect x="140" y="292" width="36" height="22" rx="4" fill="#2DD4BF"/>
+      <rect x="188" y="270" width="36" height="44" rx="4" fill="#60A5FA"/>
+      <rect x="236" y="288" width="36" height="26" rx="4" fill="#38BDF8"/>
+      <rect x="284" y="278" width="36" height="36" rx="4" fill="#2DD4BF"/>
+      <rect x="332" y="296" width="36" height="18" rx="4" fill="#F5B65C"/>
+      <rect x="380" y="266" width="36" height="48" rx="4" fill="#4F9DFF"/>
+      <rect x="428" y="286" width="36" height="28" rx="4" fill="#22D3EE"/>
+      <rect x="476" y="274" width="36" height="40" rx="4" fill="#2DD4BF"/>
+    </g>
+
+    <text x="26" y="351" fill="#6E87A7" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="11">Evidence run 2026-12-02 · FastAPI + React + Recharts</text>
+  </g>
+</svg>

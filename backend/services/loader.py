@@ -16,6 +16,7 @@ from typing import Any
 try:  # package import: backend.services.loader
     from ..config import (
         ANALYTICS_RESULTS,
+        EVIDENCE_STATUS,
         FLINK_RESULTS,
         HIVE_RESULTS,
         KAFKA_RESULTS,
@@ -25,6 +26,7 @@ try:  # package import: backend.services.loader
 except ImportError:  # direct import: services.loader from the backend folder
     from config import (
         ANALYTICS_RESULTS,
+        EVIDENCE_STATUS,
         FLINK_RESULTS,
         HIVE_RESULTS,
         KAFKA_RESULTS,
@@ -129,6 +131,26 @@ def analytics_results() -> dict:
     )
 
 
+def _evidence_meta() -> dict:
+    """Return the evidence timestamp and selected run IDs, when available."""
+    status = load_json(EVIDENCE_STATUS) or {}
+    activities = status.get("activities", {})
+    runs = {
+        str(meta.get("short_title") or key): meta.get("run_id")
+        for key, meta in activities.items()
+        if isinstance(meta, dict) and meta.get("run_id")
+    }
+    finished = [
+        str(meta.get("finished_at"))
+        for meta in activities.values()
+        if isinstance(meta, dict) and meta.get("finished_at")
+    ]
+    return {
+        "data_as_of": max(finished) if finished else None,
+        "runs": runs,
+    }
+
+
 def overview() -> dict:
     """Compact status of the whole pipeline for the landing page."""
     docs = {
@@ -156,8 +178,13 @@ def overview() -> dict:
         1 for a in activities
         if str(a["mode"]).upper().startswith("REAL") and a["status"] != "not_run"
     )
+    evidence = _evidence_meta()
     return {
         "generated_at": datetime.now().isoformat(timespec="seconds"),
+        "loaded_at": datetime.now().isoformat(timespec="seconds"),
+        "data_as_of": evidence.get("data_as_of"),
+        "runs": evidence.get("runs", {}),
+        "source": "stored_result_json",
         "activities": activities,
         "summary": {
             "total": len(activities),
